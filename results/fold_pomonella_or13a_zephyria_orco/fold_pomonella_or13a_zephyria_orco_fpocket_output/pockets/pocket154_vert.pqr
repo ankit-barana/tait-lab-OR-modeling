@@ -1,0 +1,42 @@
+HEADER
+HEADER This is a pqr format file writen by the programm fpocket.                 
+HEADER It represent the voronoi vertices of a single pocket found by the         
+HEADER algorithm.                                                                
+HEADER                                                                           
+HEADER Information about the pocket   154:
+HEADER 0  - Pocket Score                      : -0.1130
+HEADER 1  - Drug Score                        : 0.0038
+HEADER 2  - Number of V. Vertices             :    20
+HEADER 3  - Mean alpha-sphere radius          : 3.7823
+HEADER 4  - Mean alpha-sphere SA              : 0.4792
+HEADER 5  - Mean B-factor                     : 0.8118
+HEADER 6  - Hydrophobicity Score              : 62.0000
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Volume Score                      : 4.1667
+HEADER 9  - Real volume (approximation)       : 137.4617
+HEADER 10 - Charge Score                      :     0
+HEADER 11 - Local hydrophobic density Score   : 18.0000
+HEADER 12 - Number of apolar alpha sphere     :    19
+HEADER 13 - Proportion of apolar alpha sphere : 0.9500
+ATOM      1    C STP   154     -23.287  12.474  -9.238    0.00     4.11
+ATOM      2    C STP   154     -23.207  12.422  -9.241    0.00     4.12
+ATOM      3    C STP   154     -23.232  12.426  -9.223    0.00     4.12
+ATOM      4    C STP   154     -23.428  12.610  -9.274    0.00     4.07
+ATOM      5    C STP   154     -23.485  12.591  -9.249    0.00     4.07
+ATOM      6    C STP   154     -25.040  14.626 -11.018    0.00     3.65
+ATOM      7    C STP   154     -23.367  13.245  -9.878    0.00     3.72
+ATOM      8    C STP   154     -22.740  11.682  -9.898    0.00     3.62
+ATOM      9    C STP   154     -24.330  14.633 -11.093    0.00     3.55
+ATOM     10    C STP   154     -23.764  14.130 -10.673    0.00     3.49
+ATOM     11    C STP   154     -21.726  12.210  -8.379    0.00     3.81
+ATOM     12    C STP   154     -23.153  12.413  -9.266    0.00     4.11
+ATOM     13    C STP   154     -23.180  12.886  -9.672    0.00     3.83
+ATOM     14    C STP   154     -23.038  12.746  -9.917    0.00     3.62
+ATOM     15    C STP   154     -22.638  11.689  -9.931    0.00     3.64
+ATOM     16    C STP   154     -22.570  11.651 -10.075    0.00     3.54
+ATOM     17    C STP   154     -21.524  12.178  -8.257    0.00     3.83
+ATOM     18    C STP   154     -21.274  12.543  -7.976    0.00     3.49
+ATOM     19    C STP   154     -21.517  12.191  -8.258    0.00     3.82
+ATOM     20    O STP   154     -21.120  12.585  -8.384    0.00     3.44
+TER
+END

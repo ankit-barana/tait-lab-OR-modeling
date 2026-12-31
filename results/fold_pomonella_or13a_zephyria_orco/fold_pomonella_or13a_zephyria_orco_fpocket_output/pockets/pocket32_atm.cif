@@ -1,0 +1,73 @@
+data_pocket32_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket    32:
+0  - Pocket Score                      : 0.0471
+1  - Drug Score                        : 0.0017
+2  - Number of alpha spheres           :    49
+3  - Mean alpha-sphere radius          : 3.9456
+4  - Mean alpha-sphere Solvent Acc.    : 0.4742
+5  - Mean B-factor of pocket residues  : 0.8377
+6  - Hydrophobicity Score              : 24.2500
+7  - Polarity Score                    :     6
+8  - Amino Acid based volume Score     : 3.5000
+9  - Pocket volume (Monte Carlo)       : 363.6566
+10  -Pocket volume (convex hull)       : 45.0646
+11 - Charge Score                      :     1
+12 - Local hydrophobic density Score   : 13.0000
+13 - Number of apolar alpha sphere     :    14
+14 - Proportion of apolar alpha sphere : 0.2857
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    7118     N    N ?  SER      B 441 ?   11.494    4.374   -5.040  -2.19  0 441 B
+ATOM    7103     C   CE ?  LYS      B 438 ?    9.083    6.914    1.401   0.00  0 438 B
+ATOM    7123     O   OG ?  SER      B 441 ?    8.687    5.254   -5.094   0.00  0 441 B
+ATOM    7108     O    O ?  ALA      B 439 ?   10.687    3.181   -1.750  -2.55  0 439 B
+ATOM    7121     O    O ?  SER      B 441 ?   11.308    6.714   -6.460   0.00  0 441 B
+ATOM    7104     N   NZ ?  LYS      B 438 ?    9.497    8.310    1.688   0.00  0 438 B
+ATOM    7102     C   CD ?  LYS      B 438 ?    9.641    5.938    2.442   0.00  0 438 B
+ATOM    7099     O    O ?  LYS      B 438 ?   12.155    2.376    1.135  -3.21  0 438 B
+ATOM    7101     C   CG ?  LYS      B 438 ?    9.502    4.490    1.969   0.00  0 438 B
+ATOM    6339     C  CG1 ?  VAL      B 339 ?   15.456    6.342   -6.523   0.00  0 339 B
+ATOM    6313     C  CG1 ?  VAL      B 336 ?   17.955    7.964   -0.489   0.00  0 336 B
+ATOM    7115     C   CG ?  MET      B 440 ?   15.311    3.798   -2.485   0.00  0 440 B
+ATOM    6311     O    O ?  VAL      B 336 ?   18.424    8.797   -3.635  -1.07  0 336 B
+ATOM    6345     C   CB ?  ALA      B 340 ?   16.579   11.627   -4.431   0.00  0 340 B
+ATOM    6341     N    N ?  ALA      B 340 ?   16.844    9.752   -5.965  -1.09  0 340 B
+ATOM    6342     C   CA ?  ALA      B 340 ?   16.166   11.033   -5.785   0.00  0 340 B
+ATOM    7111     C   CA ?  MET      B 440 ?   12.941    3.425   -3.330   0.00  0 440 B
+ATOM    7114     C   CB ?  MET      B 440 ?   14.426    3.460   -3.689   0.00  0 440 B
+ATOM    7075     O    O ?  GLN      B 435 ?   13.965    2.249    4.148  -2.14  0 435 B
+ATOM    6851     O   OG ?  SER      B 406 ?   14.502    0.285   -1.931  -4.29  0 406 B
+ATOM    7082     C   CA ?  CYS      B 436 ?   14.635   -0.424    3.596   0.00  0 436 B
+ATOM    10636    O  OE1 ?  GLU      C 411 ?   12.564    9.061    1.588  -0.54  0 411 C
+ATOM    10637    O  OE2 ?  GLU      C 411 ?   14.032   10.718    1.495  -2.28  0 411 C
+ATOM    6314     C  CG2 ?  VAL      B 336 ?   18.840    5.675   -0.261   0.00  0 336 B
+ATOM    7080     N  NE2 ?  GLN      B 435 ?   15.797    6.014    4.286  -1.09  0 435 B
+ATOM    7077     C   CG ?  GLN      B 435 ?   16.727    3.883    5.023   0.00  0 435 B
+ATOM    10634    C   CG ?  GLU      C 411 ?   14.257    9.116    3.265   0.00  0 411 C
+ATOM    10635    C   CD ?  GLU      C 411 ?   13.580    9.671    2.007   0.00  0 411 C
+ATOM    6281     N  NE2 ?  HIS      B 332 ?   19.495    1.580    0.800  -3.28  0 332 B
+ATOM    7086     S   SG ?  CYS      B 436 ?   17.303   -1.029    3.173   0.00  0 436 B
+ATOM    6280     C  CE1 ?  HIS      B 332 ?   19.417    2.047    2.047   0.00  0 332 B
+# 

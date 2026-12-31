@@ -1,0 +1,66 @@
+data_pocket78_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket    78:
+0  - Pocket Score                      : -0.0187
+1  - Drug Score                        : 0.0007
+2  - Number of alpha spheres           :    19
+3  - Mean alpha-sphere radius          : 3.9712
+4  - Mean alpha-sphere Solvent Acc.    : 0.6353
+5  - Mean B-factor of pocket residues  : 0.7333
+6  - Hydrophobicity Score              : 26.1667
+7  - Polarity Score                    :     7
+8  - Amino Acid based volume Score     : 4.4167
+9  - Pocket volume (Monte Carlo)       : 347.7237
+10  -Pocket volume (convex hull)       : 19.4349
+11 - Charge Score                      :     1
+12 - Local hydrophobic density Score   : 4.0000
+13 - Number of apolar alpha sphere     :     5
+14 - Proportion of apolar alpha sphere : 0.2632
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    8860     C   CE ?  MET      C 186 ?  -36.141   39.934  -20.541   0.00  0 186 C
+ATOM    8846     O  OD1 ?  ASN      C 184 ?  -37.593   43.063  -15.908  -2.55  0 184 C
+ATOM    8858     C   CG ?  MET      C 186 ?  -35.459   41.808  -18.607   0.00  0 186 C
+ATOM    8859     S   SD ?  MET      C 186 ?  -36.579   41.603  -20.010   0.00  0 186 C
+ATOM    8746     C   CD ?  PRO      C 173 ?  -33.362   38.613  -16.953   0.00  0 173 C
+ATOM    8848     N    N ?  ALA      C 185 ?  -35.724   42.816  -13.369   0.00  0 185 C
+ATOM    8841     C   CA ?  ASN      C 184 ?  -38.103   43.182  -13.182   0.00  0 184 C
+ATOM    8829     O    O ?  TRP      C 183 ?  -37.501   41.504  -11.117   0.00  0 183 C
+ATOM    8745     C   CG ?  PRO      C 173 ?  -33.291   39.788  -15.985   0.00  0 173 C
+ATOM    8852     C   CB ?  ALA      C 185 ?  -33.556   42.006  -12.655   0.00  0 185 C
+ATOM    8807     N    N ?  TYR      C 181 ?  -35.692   37.128   -9.429   0.00  0 181 C
+ATOM    8793     O    O ?  SER      C 179 ?  -33.029   35.519  -11.549  -8.57  0 179 C
+ATOM    8814     C  CD2 ?  TYR      C 181 ?  -32.771   38.954   -9.987   0.00  0 181 C
+ATOM    8810     O    O ?  TYR      C 181 ?  -38.110   38.523   -9.612  -1.48  0 181 C
+ATOM    8620     N   NZ ?  LYS      C 157 ?  -37.378   31.216  -17.632  -2.77  0 157 C
+ATOM    8803     C  CD2 ?  PHE      C 180 ?  -38.322   34.379  -10.104   0.00  0 180 C
+ATOM    7854     C  CD1 ?  LEU      C 62 ?  -39.326   30.876  -10.581   0.00  0 62 C
+ATOM    7833     O  OD1 ?  ASN      C 59 ?  -33.923   31.603  -13.054  -4.29  0 59 C
+ATOM    8811     C   CB ?  TYR      C 181 ?  -35.112   39.507   -9.196   0.00  0 181 C
+ATOM    7863     N  ND2 ?  ASN      C 63 ?  -35.629   29.292  -14.443  -1.09  0 63 C
+ATOM    7852     C   CB ?  LEU      C 62 ?  -38.780   28.823  -11.904   0.00  0 62 C
+ATOM    7862     O  OD1 ?  ASN      C 63 ?  -36.552   29.026  -16.406  -3.21  0 63 C
+ATOM    7851     O    O ?  LEU      C 62 ?  -39.198   26.935  -14.327  -5.09  0 62 C
+ATOM    8797     C   CA ?  PHE      C 180 ?  -35.066   34.798   -9.784   0.00  0 180 C
+# 

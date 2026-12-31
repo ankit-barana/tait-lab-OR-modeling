@@ -1,0 +1,57 @@
+data_pocket113_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket   113:
+0  - Pocket Score                      : -0.0533
+1  - Drug Score                        : 0.0003
+2  - Number of alpha spheres           :    16
+3  - Mean alpha-sphere radius          : 3.9491
+4  - Mean alpha-sphere Solvent Acc.    : 0.4938
+5  - Mean B-factor of pocket residues  : 0.6961
+6  - Hydrophobicity Score              : 37.3333
+7  - Polarity Score                    :     4
+8  - Amino Acid based volume Score     : 5.3333
+9  - Pocket volume (Monte Carlo)       : 182.4937
+10  -Pocket volume (convex hull)       : 2.1264
+11 - Charge Score                      :     2
+12 - Local hydrophobic density Score   : 9.0000
+13 - Number of apolar alpha sphere     :    10
+14 - Proportion of apolar alpha sphere : 0.6250
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    14056    O  OG1 ?  THR      D 369 ?  -33.187    3.344  -14.777  -1.07  0 369 D
+ATOM    14864    C   CG ?  LYS      D 473 ?  -33.761    5.426  -19.752   0.00  0 473 D
+ATOM    14866    C   CE ?  LYS      D 473 ?  -35.744    5.575  -18.248   0.00  0 473 D
+ATOM    14865    C   CD ?  LYS      D 473 ?  -34.250    5.872  -18.380   0.00  0 473 D
+ATOM    14034    C  CE2 ?  TYR      D 366 ?  -32.916   -1.168  -16.418   0.00  0 366 D
+ATOM    14860    C   CA ?  LYS      D 473 ?  -31.750    5.467  -21.290   0.00  0 473 D
+ATOM    14854    O    O ?  LEU      D 472 ?  -30.001    3.840  -22.774   0.00  0 472 D
+ATOM    14863    C   CB ?  LYS      D 473 ?  -32.284    5.801  -19.898   0.00  0 473 D
+ATOM    14830    O    O ?  LEU      D 469 ?  -29.338    4.696  -18.080  -3.62  0 469 D
+ATOM    14834    C  CD2 ?  LEU      D 469 ?  -27.940    0.574  -16.582   0.00  0 469 D
+ATOM    14032    C  CD2 ?  TYR      D 366 ?  -32.024   -0.967  -15.350   0.00  0 366 D
+ATOM    14065    C   CE ?  LYS      D 370 ?  -36.831    0.334  -15.908   0.00  0 370 D
+ATOM    14036    O   OH ?  TYR      D 366 ?  -34.977   -2.078  -17.242  -0.95  0 366 D
+ATOM    14831    C   CB ?  LEU      D 469 ?  -28.216    2.915  -15.625   0.00  0 469 D
+ATOM    14855    C   CB ?  LEU      D 472 ?  -27.535    3.320  -21.186   0.00  0 472 D
+# 

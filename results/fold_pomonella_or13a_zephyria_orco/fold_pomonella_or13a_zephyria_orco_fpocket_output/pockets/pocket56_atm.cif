@@ -1,0 +1,61 @@
+data_pocket56_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket    56:
+0  - Pocket Score                      : 0.0068
+1  - Drug Score                        : 0.0003
+2  - Number of alpha spheres           :    21
+3  - Mean alpha-sphere radius          : 3.7525
+4  - Mean alpha-sphere Solvent Acc.    : 0.5652
+5  - Mean B-factor of pocket residues  : 0.7430
+6  - Hydrophobicity Score              : -7.7500
+7  - Polarity Score                    :     6
+8  - Amino Acid based volume Score     : 4.5000
+9  - Pocket volume (Monte Carlo)       : 204.5828
+10  -Pocket volume (convex hull)       : 6.3295
+11 - Charge Score                      :     2
+12 - Local hydrophobic density Score   : 3.0000
+13 - Number of apolar alpha sphere     :     4
+14 - Proportion of apolar alpha sphere : 0.1905
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    263      C  CD1 ?  LEU      A 31 ?   17.496  -37.024  -18.443   0.00  0 31 A
+ATOM    812      N  NH2 ?  ARG      A 100 ?   14.871  -33.285  -20.515  -2.61  0 100 A
+ATOM    407      O  OD2 ?  ASP      A 48 ?   17.976  -35.338  -22.134   0.00  0 48 A
+ATOM    406      O  OD1 ?  ASP      A 48 ?   15.986  -35.375  -21.197   0.00  0 48 A
+ATOM    846      O  OD1 ?  ASN      A 104 ?   20.460  -28.539  -14.690  -1.88  0 104 A
+ATOM    275      C   CA ?  ARG      A 33 ?   22.848  -34.978  -12.682   0.00  0 33 A
+ATOM    279      C   CG ?  ARG      A 33 ?   22.449  -32.707  -11.589   0.00  0 33 A
+ATOM    260      O    O ?  LEU      A 31 ?   18.422  -35.212  -13.050   0.00  0 31 A
+ATOM    875      C  CD2 ?  HIS      A 107 ?   18.380  -32.934  -10.371   0.00  0 107 A
+ATOM    873      C   CG ?  HIS      A 107 ?   18.194  -31.600  -10.102   0.00  0 107 A
+ATOM    872      C   CB ?  HIS      A 107 ?   17.256  -30.655  -10.799   0.00  0 107 A
+ATOM    834      O    O ?  GLN      A 103 ?   16.017  -29.233  -13.548   0.00  0 103 A
+ATOM    835      C   CB ?  GLN      A 103 ?   15.674  -29.669  -16.715   0.00  0 103 A
+ATOM    261      C   CB ?  LEU      A 31 ?   17.755  -36.686  -15.976   0.00  0 31 A
+ATOM    838      O  OE1 ?  GLN      A 103 ?   14.156  -32.197  -16.376  -2.14  0 103 A
+ATOM    257      N    N ?  LEU      A 31 ?   16.171  -35.366  -14.667  -2.19  0 31 A
+ATOM    254      C   CB ?  PRO      A 30 ?   14.769  -32.910  -12.990   0.00  0 30 A
+ATOM    262      C   CG ?  LEU      A 31 ?   16.792  -37.124  -17.097   0.00  0 31 A
+ATOM    836      C   CG ?  GLN      A 103 ?   14.586  -30.208  -17.655   0.00  0 103 A
+# 

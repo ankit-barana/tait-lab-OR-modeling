@@ -1,0 +1,84 @@
+data_pocket20_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket    20:
+0  - Pocket Score                      : 0.0608
+1  - Drug Score                        : 0.0228
+2  - Number of alpha spheres           :    46
+3  - Mean alpha-sphere radius          : 3.9153
+4  - Mean alpha-sphere Solvent Acc.    : 0.7073
+5  - Mean B-factor of pocket residues  : 0.8412
+6  - Hydrophobicity Score              : 41.3636
+7  - Polarity Score                    :     6
+8  - Amino Acid based volume Score     : 4.0909
+9  - Pocket volume (Monte Carlo)       : 635.6110
+10  -Pocket volume (convex hull)       : 122.4727
+11 - Charge Score                      :     0
+12 - Local hydrophobic density Score   : 14.2857
+13 - Number of apolar alpha sphere     :    28
+14 - Proportion of apolar alpha sphere : 0.6087
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    1194     C   CA ?  CYS      A 147 ?  -13.510  -36.767  -16.065   0.00  0 147 A
+ATOM    1196     O    O ?  CYS      A 147 ?  -14.240  -36.352  -18.302   0.00  0 147 A
+ATOM    1221     C  CG2 ?  THR      A 150 ?  -13.303  -40.769  -19.833   0.00  0 150 A
+ATOM    1198     S   SG ?  CYS      A 147 ?  -14.650  -37.823  -13.779   0.00  0 147 A
+ATOM    1193     N    N ?  CYS      A 147 ?  -12.167  -36.604  -15.513   0.00  0 147 A
+ATOM    1220     O  OG1 ?  THR      A 150 ?  -11.592  -39.631  -18.697  -3.35  0 150 A
+ATOM    1227     C   CG ?  MET      A 151 ?  -17.214  -36.357  -19.888   0.00  0 151 A
+ATOM    1219     C   CB ?  THR      A 150 ?  -12.759  -39.394  -19.452   0.00  0 150 A
+ATOM    153      C   CB ?  VAL      A 18 ?   -0.816  -40.483   -6.681   0.00  0 18 A
+ATOM    1141     N  NE2 ?  GLN      A 139 ?   -4.880  -38.606   -2.627  -0.59  0 139 A
+ATOM    154      C  CG1 ?  VAL      A 18 ?   -1.031  -41.612   -7.687   0.00  0 18 A
+ATOM    155      C  CG2 ?  VAL      A 18 ?   -0.674  -41.131   -5.295   0.00  0 18 A
+ATOM    1138     C   CG ?  GLN      A 139 ?   -5.934  -36.868   -3.974   0.00  0 139 A
+ATOM    1197     C   CB ?  CYS      A 147 ?  -14.563  -36.464  -14.989   0.00  0 147 A
+ATOM    1228     S   SD ?  MET      A 151 ?  -18.227  -35.150  -18.983   0.00  0 151 A
+ATOM    152      O    O ?  VAL      A 18 ?    0.820  -39.621   -9.381  -2.14  0 18 A
+ATOM    156      N    N ?  GLN      A 19 ?   -0.266  -37.852   -8.540   0.00  0 19 A
+ATOM    157      C   CA ?  GLN      A 19 ?   -0.410  -37.099   -9.784   0.00  0 19 A
+ATOM    151      C    C ?  VAL      A 18 ?    0.310  -39.041   -8.426   0.00  0 18 A
+ATOM    164      N  NE2 ?  GLN      A 19 ?   -3.843  -35.834   -6.882  -1.09  0 19 A
+ATOM    1140     O  OE1 ?  GLN      A 139 ?   -6.986  -38.205   -2.241  -3.62  0 139 A
+ATOM    1137     C   CB ?  GLN      A 139 ?   -7.325  -36.451   -4.468   0.00  0 139 A
+ATOM    1139     C   CD ?  GLN      A 139 ?   -5.980  -37.942   -2.886   0.00  0 139 A
+ATOM    1169     C  CG2 ?  VAL      A 143 ?  -10.447  -38.168   -8.805   0.00  0 143 A
+ATOM    1162     O   OG ?  SER      A 142 ?   -6.590  -35.780   -8.900  -1.21  0 142 A
+ATOM    1136     O    O ?  GLN      A 139 ?   -8.895  -35.690   -7.268   0.00  0 139 A
+ATOM    1163     N    N ?  VAL      A 143 ?   -9.452  -35.652  -10.251   0.00  0 143 A
+ATOM    1160     O    O ?  SER      A 142 ?   -8.485  -35.535  -12.261   0.00  0 142 A
+ATOM    1166     O    O ?  VAL      A 143 ?  -11.895  -36.223  -12.655  -1.07  0 143 A
+ATOM    1191     C   CB ?  SER      A 146 ?   -9.271  -37.632  -14.636   0.00  0 146 A
+ATOM    1168     C  CG1 ?  VAL      A 143 ?  -12.616  -37.812   -9.914   0.00  0 143 A
+ATOM    1164     C   CA ?  VAL      A 143 ?  -10.567  -36.500  -10.698   0.00  0 143 A
+ATOM    187      N  NE1 ?  TRP      A 22 ?   -2.112  -39.459  -14.268  -1.93  0 22 A
+ATOM    162      C   CD ?  GLN      A 19 ?   -2.670  -36.057   -7.428   0.00  0 19 A
+ATOM    1159     C    C ?  SER      A 142 ?   -8.514  -35.200  -11.079   0.00  0 142 A
+ATOM    1192     O   OG ?  SER      A 146 ?   -7.988  -37.386  -14.107  -0.54  0 146 A
+ATOM    1190     O    O ?  SER      A 146 ?  -11.124  -37.431  -17.309   0.00  0 146 A
+ATOM    1189     C    C ?  SER      A 146 ?  -11.067  -36.903  -16.201   0.00  0 146 A
+ATOM    1737     C   CZ ?  PHE      A 213 ?   -3.861  -36.302  -13.890   0.00  0 213 A
+ATOM    1736     C  CE2 ?  PHE      A 213 ?   -3.145  -35.843  -12.776   0.00  0 213 A
+ATOM    1161     C   CB ?  SER      A 142 ?   -6.273  -34.923   -9.969   0.00  0 142 A
+ATOM    161      C   CG ?  GLN      A 19 ?   -2.558  -35.893   -8.945   0.00  0 19 A
+# 

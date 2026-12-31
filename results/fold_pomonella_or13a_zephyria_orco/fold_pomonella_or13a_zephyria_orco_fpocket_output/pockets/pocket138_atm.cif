@@ -1,0 +1,57 @@
+data_pocket138_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket   138:
+0  - Pocket Score                      : -0.0821
+1  - Drug Score                        : 0.0003
+2  - Number of alpha spheres           :    17
+3  - Mean alpha-sphere radius          : 3.9956
+4  - Mean alpha-sphere Solvent Acc.    : 0.6362
+5  - Mean B-factor of pocket residues  : 0.7176
+6  - Hydrophobicity Score              : 7.3333
+7  - Polarity Score                    :     4
+8  - Amino Acid based volume Score     : 3.8333
+9  - Pocket volume (Monte Carlo)       : 301.7004
+10  -Pocket volume (convex hull)       : 10.7336
+11 - Charge Score                      :     2
+12 - Local hydrophobic density Score   : 7.0000
+13 - Number of apolar alpha sphere     :     8
+14 - Proportion of apolar alpha sphere : 0.4706
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    11421    C   CD ?  LYS      D 39 ?  -31.348  -28.464   19.901   0.00  0 39 D
+ATOM    11422    C   CE ?  LYS      D 39 ?  -29.818  -28.380   19.856   0.00  0 39 D
+ATOM    11385    C    C ?  GLY      D 35 ?  -33.156  -27.393   24.688   0.00  0 35 D
+ATOM    11423    N   NZ ?  LYS      D 39 ?  -29.203  -29.689   19.522   0.00  0 39 D
+ATOM    11386    O    O ?  GLY      D 35 ?  -33.033  -26.875   23.582  -3.21  0 35 D
+ATOM    11420    C   CG ?  LYS      D 39 ?  -31.960  -27.072   20.075   0.00  0 39 D
+ATOM    11339    N  ND1 ?  HIS      D 28 ?  -30.323  -23.481   20.828  -1.09  0 28 D
+ATOM    11337    C   CB ?  HIS      D 28 ?  -29.313  -22.555   23.005   0.00  0 28 D
+ATOM    11387    N    N ?  LEU      D 36 ?  -34.046  -28.366   24.935  -0.42  0 36 D
+ATOM    11393    C  CD1 ?  LEU      D 36 ?  -35.354  -31.667   22.377   0.00  0 36 D
+ATOM    11384    C   CA ?  GLY      D 35 ?  -32.328  -26.880   25.869   0.00  0 35 D
+ATOM    11388    C   CA ?  LEU      D 36 ?  -34.922  -28.926   23.905   0.00  0 36 D
+ATOM    11391    C   CB ?  LEU      D 36 ?  -35.581  -30.209   24.444   0.00  0 36 D
+ATOM    11349    O  OD1 ?  ASN      D 29 ?  -25.117  -23.714   24.474   0.00  0 29 D
+ATOM    11857    O  OE1 ?  GLN      D 94 ?  -26.047  -23.943   18.611   0.00  0 94 D
+# 

@@ -1,0 +1,67 @@
+data_pocket101_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket   101:
+0  - Pocket Score                      : -0.0393
+1  - Drug Score                        : 0.0001
+2  - Number of alpha spheres           :    27
+3  - Mean alpha-sphere radius          : 4.0205
+4  - Mean alpha-sphere Solvent Acc.    : 0.5821
+5  - Mean B-factor of pocket residues  : 0.6045
+6  - Hydrophobicity Score              : 15.2500
+7  - Polarity Score                    :     4
+8  - Amino Acid based volume Score     : 4.2500
+9  - Pocket volume (Monte Carlo)       : 433.0282
+10  -Pocket volume (convex hull)       : 33.1217
+11 - Charge Score                      :    -1
+12 - Local hydrophobic density Score   : 3.6667
+13 - Number of apolar alpha sphere     :     6
+14 - Proportion of apolar alpha sphere : 0.2222
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    12608    C   CG ?  MET      D 186 ?  -56.935  -10.420   -4.442   0.00  0 186 D
+ATOM    12607    C   CB ?  MET      D 186 ?  -57.859  -10.623   -3.246   0.00  0 186 D
+ATOM    12606    O    O ?  MET      D 186 ?  -58.026   -8.735   -0.656  -0.95  0 186 D
+ATOM    12609    S   SD ?  MET      D 186 ?  -57.864  -10.117   -5.958   0.00  0 186 D
+ATOM    12349    N    N ?  SER      D 155 ?  -52.338   -1.189   -5.574  -0.42  0 155 D
+ATOM    12341    C   CA ?  GLU      D 154 ?  -52.212    1.163   -6.178   0.00  0 154 D
+ATOM    12345    C   CG ?  GLU      D 154 ?  -53.317    2.609   -7.963   0.00  0 154 D
+ATOM    12480    O  OE1 ?  GLU      D 171 ?  -58.187   -3.426   -7.919   0.00  0 171 D
+ATOM    12347    O  OE1 ?  GLU      D 154 ?  -54.492    3.680   -9.726   0.00  0 154 D
+ATOM    12346    C   CD ?  GLU      D 154 ?  -53.645    2.805   -9.448   0.00  0 154 D
+ATOM    12348    O  OE2 ?  GLU      D 154 ?  -53.044    2.100  -10.290  -2.95  0 154 D
+ATOM    12485    O    O ?  ILE      D 172 ?  -53.561   -6.602   -4.783  -2.95  0 172 D
+ATOM    12497    N    N ?  ARG      D 174 ?  -53.114   -6.386   -1.356  -3.28  0 174 D
+ATOM    12501    C   CB ?  ARG      D 174 ?  -53.419   -4.146   -0.418   0.00  0 174 D
+ATOM    12491    C   CA ?  PRO      D 173 ?  -53.401   -8.417   -2.698   0.00  0 173 D
+ATOM    12479    C   CD ?  GLU      D 171 ?  -57.848   -4.543   -8.367   0.00  0 171 D
+ATOM    12481    O  OE2 ?  GLU      D 171 ?  -58.581   -5.560   -8.354  -1.48  0 171 D
+ATOM    12610    C   CE ?  MET      D 186 ?  -56.578   -9.372   -6.987   0.00  0 186 D
+ATOM    12344    C   CB ?  GLU      D 154 ?  -52.478    1.349   -7.676   0.00  0 154 D
+ATOM    12352    O    O ?  SER      D 155 ?  -52.824   -4.175   -6.818  -1.07  0 155 D
+ATOM    12353    C   CB ?  SER      D 155 ?  -52.611   -3.202   -4.193   0.00  0 155 D
+ATOM    12507    N  NH2 ?  ARG      D 174 ?  -54.171    0.749   -2.585   0.00  0 174 D
+ATOM    12504    N   NE ?  ARG      D 174 ?  -53.828   -1.011   -1.180   0.00  0 174 D
+ATOM    12360    C  CG1 ?  VAL      D 156 ?  -52.676   -2.357   -9.936   0.00  0 156 D
+ATOM    12478    C   CG ?  GLU      D 171 ?  -56.426   -4.685   -8.924   0.00  0 171 D
+# 

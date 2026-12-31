@@ -1,0 +1,73 @@
+data_pocket171_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket   171:
+0  - Pocket Score                      : -0.1667
+1  - Drug Score                        : 0.0004
+2  - Number of alpha spheres           :    37
+3  - Mean alpha-sphere radius          : 4.1643
+4  - Mean alpha-sphere Solvent Acc.    : 0.6599
+5  - Mean B-factor of pocket residues  : 0.8658
+6  - Hydrophobicity Score              : 31.7273
+7  - Polarity Score                    :     5
+8  - Amino Acid based volume Score     : 3.7273
+9  - Pocket volume (Monte Carlo)       : 478.6623
+10  -Pocket volume (convex hull)       : 28.4625
+11 - Charge Score                      :     0
+12 - Local hydrophobic density Score   : 11.3846
+13 - Number of apolar alpha sphere     :    13
+14 - Proportion of apolar alpha sphere : 0.3514
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    13811    O    O ?  VAL      D 336 ?   -6.515  -10.852   18.147  -1.07  0 336 D
+ATOM    13845    C   CB ?  ALA      D 340 ?   -7.378  -13.320   15.828   0.00  0 340 D
+ATOM    13839    C  CG1 ?  VAL      D 339 ?   -9.091   -7.801   15.423   0.00  0 339 D
+ATOM    13813    C  CG1 ?  VAL      D 336 ?   -3.304  -10.163   18.006   0.00  0 336 D
+ATOM    2805     C   CA ?  GLN      A 347 ?   -1.201  -15.666    6.111   0.00  0 347 A
+ATOM    2809     C   CG ?  GLN      A 347 ?   -3.596  -15.564    5.436   0.00  0 347 A
+ATOM    2831     C   CB ?  LEU      A 350 ?    0.990  -12.138    8.064   0.00  0 350 A
+ATOM    2833     C  CD1 ?  LEU      A 350 ?   -0.099  -10.870    6.201   0.00  0 350 A
+ATOM    2812     N  NE2 ?  GLN      A 347 ?   -5.764  -14.634    5.960  -1.93  0 347 A
+ATOM    14615    C   CG ?  MET      D 440 ?   -4.913   -5.555   15.831   0.00  0 440 D
+ATOM    14621    O    O ?  SER      D 441 ?   -8.798   -7.551   11.202   0.00  0 441 D
+ATOM    13842    C   CA ?  ALA      D 340 ?   -8.669  -12.582   15.437   0.00  0 340 D
+ATOM    14604    N   NZ ?  LYS      D 438 ?   -0.400   -9.069    8.807  -0.17  0 438 D
+ATOM    2862     O  OG1 ?  THR      A 354 ?    0.216  -11.945   14.338  -4.43  0 354 A
+ATOM    2829     C    C ?  LEU      A 350 ?    1.965  -13.215   10.112   0.00  0 350 A
+ATOM    2830     O    O ?  LEU      A 350 ?    2.245  -12.459   11.042  -2.14  0 350 A
+ATOM    2835     N    N ?  GLU      A 351 ?    1.448  -14.418   10.316  -1.09  0 351 A
+ATOM    2810     C   CD ?  GLN      A 347 ?   -4.934  -15.646    6.127   0.00  0 347 A
+ATOM    2842     O  OE1 ?  GLU      A 351 ?   -2.944  -17.489   11.057  -1.21  0 351 A
+ATOM    2811     O  OE1 ?  GLN      A 347 ?   -5.257  -16.581    6.845  -3.62  0 347 A
+ATOM    14618    N    N ?  SER      D 441 ?   -7.272   -5.363   11.843   0.00  0 441 D
+ATOM    14603    C   CE ?  LYS      D 438 ?   -0.644   -7.616    8.911   0.00  0 438 D
+ATOM    14623    O   OG ?  SER      D 441 ?   -7.220   -5.769    8.931  -0.95  0 441 D
+ATOM    14608    O    O ?  ALA      D 439 ?   -3.838   -4.285   11.423  -0.40  0 439 D
+ATOM    2807     O    O ?  GLN      A 347 ?    0.056  -15.701    8.121  -2.14  0 347 A
+ATOM    2808     C   CB ?  GLN      A 347 ?   -2.533  -16.415    6.120   0.00  0 347 A
+ATOM    13841    N    N ?  ALA      D 340 ?   -8.819  -11.411   16.296  -1.09  0 340 D
+ATOM    14611    C   CA ?  MET      D 440 ?   -5.588   -4.765   13.506   0.00  0 440 D
+ATOM    14614    C   CB ?  MET      D 440 ?   -6.040   -5.010   14.950   0.00  0 440 D
+ATOM    2840     C   CG ?  GLU      A 351 ?   -0.961  -16.203   11.356   0.00  0 351 A
+ATOM    2836     C   CA ?  GLU      A 351 ?    1.252  -14.999   11.645   0.00  0 351 A
+# 

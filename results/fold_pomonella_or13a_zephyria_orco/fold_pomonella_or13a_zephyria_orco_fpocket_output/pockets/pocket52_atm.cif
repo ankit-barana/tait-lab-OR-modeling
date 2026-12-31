@@ -1,0 +1,60 @@
+data_pocket52_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket    52:
+0  - Pocket Score                      : 0.0119
+1  - Drug Score                        : 0.0024
+2  - Number of alpha spheres           :    26
+3  - Mean alpha-sphere radius          : 3.7225
+4  - Mean alpha-sphere Solvent Acc.    : 0.4112
+5  - Mean B-factor of pocket residues  : 0.7440
+6  - Hydrophobicity Score              : 15.4444
+7  - Polarity Score                    :     5
+8  - Amino Acid based volume Score     : 4.3333
+9  - Pocket volume (Monte Carlo)       : 141.4003
+10  -Pocket volume (convex hull)       : 2.6810
+11 - Charge Score                      :     1
+12 - Local hydrophobic density Score   : 13.0000
+13 - Number of apolar alpha sphere     :    14
+14 - Proportion of apolar alpha sphere : 0.5385
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    12537    C   CD ?  LYS      D 178 ?  -44.922   -7.135   -6.305   0.00  0 178 D
+ATOM    12366    C   CB ?  LYS      D 157 ?  -47.995   -7.391  -10.177   0.00  0 157 D
+ATOM    11660    O  OE1 ?  GLU      D 69 ?  -44.563   -7.805   -9.287  -1.07  0 69 D
+ATOM    12368    C   CD ?  LYS      D 157 ?  -48.617   -9.780  -10.704   0.00  0 157 D
+ATOM    12532    C   CA ?  LYS      D 178 ?  -45.257   -9.578   -3.271   0.00  0 178 D
+ATOM    12486    C   CB ?  ILE      D 172 ?  -51.220   -8.170   -6.589   0.00  0 172 D
+ATOM    12543    O    O ?  SER      D 179 ?  -47.822  -13.737   -3.196   0.00  0 179 D
+ATOM    12496    C   CD ?  PRO      D 173 ?  -52.795  -10.100   -4.286   0.00  0 173 D
+ATOM    12540    N    N ?  SER      D 179 ?  -45.774  -11.920   -2.810  -1.09  0 179 D
+ATOM    12493    O    O ?  PRO      D 173 ?  -51.324   -7.230   -2.413  -3.21  0 173 D
+ATOM    12488    C  CG2 ?  ILE      D 172 ?  -50.814   -8.864   -7.895   0.00  0 172 D
+ATOM    12489    C  CD1 ?  ILE      D 172 ?  -49.038   -6.853   -6.276   0.00  0 172 D
+ATOM    12526    O    O ?  ILE      D 177 ?  -45.916   -9.758   -0.577  -1.07  0 177 D
+ATOM    12514    C  CD1 ?  LEU      D 175 ?  -50.505  -10.722    0.659   0.00  0 175 D
+ATOM    12512    C   CB ?  LEU      D 175 ?  -49.402   -8.479    0.874   0.00  0 175 D
+ATOM    12495    C   CG ?  PRO      D 173 ?  -53.270  -10.798   -3.019   0.00  0 173 D
+ATOM    11583    O  OD1 ?  ASN      D 59 ?  -45.794  -13.112   -6.904  -9.64  0 59 D
+ATOM    12535    C   CB ?  LYS      D 178 ?  -44.826   -9.012   -4.631   0.00  0 178 D
+# 

@@ -1,0 +1,58 @@
+data_pocket126_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket   126:
+0  - Pocket Score                      : -0.0677
+1  - Drug Score                        : 0.0004
+2  - Number of alpha spheres           :    19
+3  - Mean alpha-sphere radius          : 3.8567
+4  - Mean alpha-sphere Solvent Acc.    : 0.4624
+5  - Mean B-factor of pocket residues  : 0.6834
+6  - Hydrophobicity Score              : 30.5714
+7  - Polarity Score                    :     5
+8  - Amino Acid based volume Score     : 5.1429
+9  - Pocket volume (Monte Carlo)       : 241.2750
+10  -Pocket volume (convex hull)       : 3.0095
+11 - Charge Score                      :     2
+12 - Local hydrophobic density Score   : 8.0000
+13 - Number of apolar alpha sphere     :     9
+14 - Proportion of apolar alpha sphere : 0.4737
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    11110    C   CA ?  LYS      C 473 ?  -23.866   11.017  -28.031   0.00  0 473 C
+ATOM    14849    O  OE1 ?  GLN      D 471 ?  -26.243   11.062  -20.671   0.00  0 471 D
+ATOM    11080    O    O ?  LEU      C 469 ?  -21.433   11.098  -24.741  -2.14  0 469 C
+ATOM    11113    C   CB ?  LYS      C 473 ?  -23.053   12.287  -27.757   0.00  0 473 C
+ATOM    11104    O    O ?  LEU      C 472 ?  -25.117    8.805  -26.838   0.00  0 472 C
+ATOM    11114    C   CG ?  LYS      C 473 ?  -23.875   13.551  -28.025   0.00  0 473 C
+ATOM    10284    C  CE2 ?  TYR      C 366 ?  -25.934   15.165  -21.136   0.00  0 366 C
+ATOM    10315    C   CE ?  LYS      C 370 ?  -26.327   18.531  -23.677   0.00  0 370 C
+ATOM    11116    C   CE ?  LYS      C 473 ?  -23.784   16.039  -28.118   0.00  0 473 C
+ATOM    11105    C   CB ?  LEU      C 472 ?  -23.457    7.878  -24.537   0.00  0 472 C
+ATOM    11084    C  CD2 ?  LEU      C 469 ?  -22.651   11.103  -20.307   0.00  0 469 C
+ATOM    10282    C  CD2 ?  TYR      C 366 ?  -24.773   15.126  -20.344   0.00  0 366 C
+ATOM    11081    C   CB ?  LEU      C 469 ?  -20.647   11.818  -21.684   0.00  0 469 C
+ATOM    10286    O   OH ?  TYR      C 366 ?  -27.949   16.282  -21.784   0.00  0 366 C
+ATOM    10306    O  OG1 ?  THR      C 369 ?  -22.047   16.254  -23.720  -4.29  0 369 C
+ATOM    11115    C   CD ?  LYS      C 473 ?  -22.990   14.774  -27.807   0.00  0 473 C
+# 

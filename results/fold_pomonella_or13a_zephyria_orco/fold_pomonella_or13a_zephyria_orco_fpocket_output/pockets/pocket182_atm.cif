@@ -1,0 +1,79 @@
+data_pocket182_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket   182:
+0  - Pocket Score                      : -0.3028
+1  - Drug Score                        : 0.0441
+2  - Number of alpha spheres           :    47
+3  - Mean alpha-sphere radius          : 4.1138
+4  - Mean alpha-sphere Solvent Acc.    : 0.5769
+5  - Mean B-factor of pocket residues  : 0.8660
+6  - Hydrophobicity Score              : 76.6154
+7  - Polarity Score                    :     2
+8  - Amino Acid based volume Score     : 4.7692
+9  - Pocket volume (Monte Carlo)       : 707.5441
+10  -Pocket volume (convex hull)       : 121.2519
+11 - Charge Score                      :     0
+12 - Local hydrophobic density Score   : 36.6667
+13 - Number of apolar alpha sphere     :    39
+14 - Proportion of apolar alpha sphere : 0.8298
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    13951    C  CD1 ?  LEU      D 355 ?  -19.954  -13.799   -2.063   0.00  0 355 D
+ATOM    13918    C  CD2 ?  LEU      D 351 ?  -16.436  -14.840    1.051   0.00  0 351 D
+ATOM    14666    C   CZ ?  PHE      D 447 ?  -12.641  -15.511   -1.861   0.00  0 447 D
+ATOM    13917    C  CD1 ?  LEU      D 351 ?  -16.631  -12.505    0.254   0.00  0 351 D
+ATOM    14664    C  CE1 ?  PHE      D 447 ?  -12.217  -14.431   -2.658   0.00  0 447 D
+ATOM    13952    C  CD2 ?  LEU      D 355 ?  -19.747  -12.136   -3.884   0.00  0 355 D
+ATOM    13948    O    O ?  LEU      D 355 ?  -23.631   -9.577   -3.628   0.00  0 355 D
+ATOM    13978    C  CG1 ?  ILE      D 359 ?  -25.034   -9.958   -6.760   0.00  0 359 D
+ATOM    13972    C  CG2 ?  THR      D 358 ?  -21.450   -5.832   -5.966   0.00  0 358 D
+ATOM    13970    C   CB ?  THR      D 358 ?  -22.064   -6.398   -4.690   0.00  0 358 D
+ATOM    13971    O  OG1 ?  THR      D 358 ?  -21.158   -6.117   -3.649  -0.40  0 358 D
+ATOM    3431     C  CE1 ?  PHE      A 425 ?  -12.998  -17.078   -6.953   0.00  0 425 A
+ATOM    3438     C   CB ?  SER      A 426 ?  -12.291  -11.119   -5.997   0.00  0 426 A
+ATOM    3435     C   CA ?  SER      A 426 ?  -11.974  -11.891   -7.288   0.00  0 426 A
+ATOM    3429     C  CD1 ?  PHE      A 425 ?  -11.904  -16.296   -6.553   0.00  0 425 A
+ATOM    13944    C   CE ?  MET      D 354 ?  -19.312   -4.662    0.396   0.00  0 354 D
+ATOM    14750    C  CG2 ?  VAL      D 458 ?  -19.142   -1.651   -1.384   0.00  0 458 D
+ATOM    14720    C  CD1 ?  LEU      D 454 ?  -15.456   -3.316    0.583   0.00  0 454 D
+ATOM    3456     C   CB ?  MET      A 429 ?  -14.263  -13.781  -10.579   0.00  0 429 A
+ATOM    3437     O    O ?  SER      A 426 ?  -12.728  -10.757   -9.262  -0.14  0 426 A
+ATOM    14673    C  CD1 ?  PHE      D 448 ?  -14.746   -8.538    0.927   0.00  0 448 D
+ATOM    13941    C   CB ?  MET      D 354 ?  -19.695   -7.840    0.892   0.00  0 354 D
+ATOM    14675    C  CE1 ?  PHE      D 448 ?  -15.932   -9.093    1.431   0.00  0 448 D
+ATOM    14660    C   CB ?  PHE      D 447 ?  -12.589  -11.501   -0.248   0.00  0 447 D
+ATOM    3439     O   OG ?  SER      A 426 ?  -11.371  -10.089   -5.725   0.00  0 426 A
+ATOM    14671    C   CB ?  PHE      D 448 ?  -12.826   -6.884    1.059   0.00  0 448 D
+ATOM    14659    O    O ?  PHE      D 447 ?  -10.632   -8.942   -0.552  -2.95  0 447 D
+ATOM    3486     C   CE ?  MET      A 433 ?  -20.274  -13.196  -12.094   0.00  0 433 A
+ATOM    13980    C  CD1 ?  ILE      D 359 ?  -25.230  -11.442   -6.418   0.00  0 359 D
+ATOM    13940    O    O ?  MET      D 354 ?  -21.867   -7.703   -1.561   0.00  0 354 D
+ATOM    13946    C   CA ?  LEU      D 355 ?  -21.878  -10.414   -2.224   0.00  0 355 D
+ATOM    13950    C   CG ?  LEU      D 355 ?  -20.150  -12.327   -2.423   0.00  0 355 D
+ATOM    3457     C   CG ?  MET      A 429 ?  -13.873  -15.214  -10.197   0.00  0 429 A
+ATOM    13945    N    N ?  LEU      D 355 ?  -21.491   -9.824   -0.939  -1.09  0 355 D
+ATOM    14662    C  CD1 ?  PHE      D 447 ?  -12.196  -13.136   -2.129   0.00  0 447 D
+ATOM    14661    C   CG ?  PHE      D 447 ?  -12.605  -12.903   -0.799   0.00  0 447 D
+ATOM    13939    C    C ?  MET      D 354 ?  -21.531   -8.510   -0.700   0.00  0 354 D
+# 

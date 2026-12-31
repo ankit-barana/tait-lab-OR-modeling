@@ -1,0 +1,57 @@
+data_pocket89_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket    89:
+0  - Pocket Score                      : -0.0286
+1  - Drug Score                        : 0.0001
+2  - Number of alpha spheres           :    16
+3  - Mean alpha-sphere radius          : 3.8477
+4  - Mean alpha-sphere Solvent Acc.    : 0.3943
+5  - Mean B-factor of pocket residues  : 0.6055
+6  - Hydrophobicity Score              : 7.8333
+7  - Polarity Score                    :     5
+8  - Amino Acid based volume Score     : 5.6667
+9  - Pocket volume (Monte Carlo)       : 217.5258
+10  -Pocket volume (convex hull)       : 9.1463
+11 - Charge Score                      :     0
+12 - Local hydrophobic density Score   : 0.0000
+13 - Number of apolar alpha sphere     :     1
+14 - Proportion of apolar alpha sphere : 0.0625
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    13626    N   NE ?  ARG      D 315 ?   16.531   -8.522   42.993  -4.79  0 315 D
+ATOM    13656    O  OE2 ?  GLU      D 318 ?   16.401   -4.406   38.460   0.00  0 318 D
+ATOM    13689    N  NH1 ?  ARG      D 322 ?   14.192   -8.884   36.112  -3.28  0 322 D
+ATOM    13624    C   CG ?  ARG      D 315 ?   15.851   -6.153   42.757   0.00  0 315 D
+ATOM    2068     O  OE2 ?  GLU      A 256 ?   18.691  -12.815   36.571   0.00  0 256 A
+ATOM    13664    C   CE ?  MET      D 319 ?   12.174   -9.463   42.375   0.00  0 319 D
+ATOM    13662    C   CG ?  MET      D 319 ?   11.127   -7.224   41.142   0.00  0 319 D
+ATOM    13652    C   CB ?  GLU      D 318 ?   13.845   -3.429   38.415   0.00  0 318 D
+ATOM    13657    N    N ?  MET      D 319 ?   11.135   -4.499   39.528   0.00  0 319 D
+ATOM    13622    O    O ?  ARG      D 315 ?   13.164   -4.493   41.841   0.00  0 315 D
+ATOM    13690    N  NH2 ?  ARG      D 322 ?   15.356   -7.363   34.964   0.00  0 322 D
+ATOM    2067     O  OE1 ?  GLU      A 256 ?   17.225  -12.464   34.955  -1.07  0 256 A
+ATOM    13629    N  NH2 ?  ARG      D 315 ?   16.993  -10.740   42.778  -6.56  0 315 D
+ATOM    3123     C   CB ?  TYR      A 388 ?   12.687  -13.102   38.960   0.00  0 388 A
+ATOM    3122     O    O ?  TYR      A 388 ?   15.289  -13.868   37.625  -3.21  0 388 A
+# 

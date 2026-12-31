@@ -1,0 +1,56 @@
+data_pocket43_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket    43:
+0  - Pocket Score                      : 0.0212
+1  - Drug Score                        : 0.0002
+2  - Number of alpha spheres           :    16
+3  - Mean alpha-sphere radius          : 3.9199
+4  - Mean alpha-sphere Solvent Acc.    : 0.6933
+5  - Mean B-factor of pocket residues  : 0.0799
+6  - Hydrophobicity Score              : 34.3333
+7  - Polarity Score                    :     2
+8  - Amino Acid based volume Score     : 4.3333
+9  - Pocket volume (Monte Carlo)       : 137.2844
+10  -Pocket volume (convex hull)       : 0.2891
+11 - Charge Score                      :     0
+12 - Local hydrophobic density Score   : 6.0000
+13 - Number of apolar alpha sphere     :     7
+14 - Proportion of apolar alpha sphere : 0.4375
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    13517    C   CG ?  GLN      D 300 ?   18.681    2.512   59.666   0.00  0 300 D
+ATOM    13516    C   CB ?  GLN      D 300 ?   18.919    2.518   58.147   0.00  0 300 D
+ATOM    13524    O    O ?  THR      D 301 ?   23.764    2.330   55.874  -1.21  0 301 D
+ATOM    13518    C   CD ?  GLN      D 300 ?   18.426    1.121   60.242   0.00  0 300 D
+ATOM    13526    O  OG1 ?  THR      D 301 ?   23.951    4.911   57.118   0.00  0 301 D
+ATOM    13519    O  OE1 ?  GLN      D 300 ?   18.108    0.164   59.559  -3.21  0 300 D
+ATOM    13536    C  CE1 ?  PHE      D 302 ?   20.328   -2.956   56.413   0.00  0 302 D
+ATOM    13538    C   CZ ?  PHE      D 302 ?   19.214   -2.415   57.077   0.00  0 302 D
+ATOM    13537    C  CE2 ?  PHE      D 302 ?   18.709   -1.161   56.690   0.00  0 302 D
+ATOM    13521    N    N ?  THR      D 301 ?   21.353    4.380   56.426   0.00  0 301 D
+ATOM    13513    C   CA ?  GLN      D 300 ?   19.369    3.906   57.669   0.00  0 300 D
+ATOM    13534    C  CD1 ?  PHE      D 302 ?   20.934   -2.242   55.366   0.00  0 302 D
+ATOM    13535    C  CD2 ?  PHE      D 302 ?   19.317   -0.453   55.640   0.00  0 302 D
+ATOM    13533    C   CG ?  PHE      D 302 ?   20.428   -0.991   54.968   0.00  0 302 D
+# 

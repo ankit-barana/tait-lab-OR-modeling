@@ -1,0 +1,69 @@
+HEADER
+HEADER This is a pqr format file writen by the programm fpocket.                 
+HEADER It represent the voronoi vertices of a single pocket found by the         
+HEADER algorithm.                                                                
+HEADER                                                                           
+HEADER Information about the pocket   162:
+HEADER 0  - Pocket Score                      : -0.1362
+HEADER 1  - Drug Score                        : 0.0000
+HEADER 2  - Number of V. Vertices             :    47
+HEADER 3  - Mean alpha-sphere radius          : 4.0097
+HEADER 4  - Mean alpha-sphere SA              : 0.4600
+HEADER 5  - Mean B-factor                     : 0.5169
+HEADER 6  - Hydrophobicity Score              : 18.6429
+HEADER 7  - Polarity Score                    :     8
+HEADER 8  - Volume Score                      : 4.2857
+HEADER 9  - Real volume (approximation)       : 652.2828
+HEADER 10 - Charge Score                      :     2
+HEADER 11 - Local hydrophobic density Score   : 4.5000
+HEADER 12 - Number of apolar alpha sphere     :     8
+HEADER 13 - Proportion of apolar alpha sphere : 0.1702
+ATOM      1    C STP   162      -8.426  44.302  22.021    0.00     4.66
+ATOM      2    O STP   162     -10.474  44.211  22.235    0.00     4.60
+ATOM      3    C STP   162      -9.652  45.894  21.917    0.00     4.49
+ATOM      4    O STP   162      -8.833  46.652  14.154    0.00     4.29
+ATOM      5    C STP   162      -6.145  45.075  18.156    0.00     3.98
+ATOM      6    O STP   162      -6.665  44.516  19.716    0.00     3.96
+ATOM      7    O STP   162      -4.928  43.874  18.157    0.00     3.70
+ATOM      8    O STP   162      -5.796  44.405  18.033    0.00     4.02
+ATOM      9    O STP   162      -6.344  44.285  19.139    0.00     3.94
+ATOM     10    O STP   162      -6.384  44.302  19.152    0.00     3.96
+ATOM     11    O STP   162      -6.353  44.317  19.069    0.00     3.96
+ATOM     12    O STP   162      -9.161  47.102  21.292    0.00     4.55
+ATOM     13    O STP   162      -7.361  45.018  21.091    0.00     4.39
+ATOM     14    O STP   162      -7.722  44.926  21.526    0.00     4.53
+ATOM     15    O STP   162      -7.340  45.051  21.058    0.00     4.38
+ATOM     16    O STP   162      -7.662  45.385  21.337    0.00     4.47
+ATOM     17    O STP   162      -7.444  45.526  21.052    0.00     4.40
+ATOM     18    O STP   162      -6.220  43.366  14.962    0.00     3.81
+ATOM     19    O STP   162      -8.156  44.144  13.167    0.00     4.01
+ATOM     20    O STP   162      -8.201  44.014  13.054    0.00     3.97
+ATOM     21    O STP   162      -8.164  44.091  13.163    0.00     4.00
+ATOM     22    O STP   162      -6.956  46.168  13.327    0.00     4.27
+ATOM     23    O STP   162      -7.259  45.948  13.862    0.00     4.54
+ATOM     24    C STP   162      -7.076  42.585  13.908    0.00     3.44
+ATOM     25    C STP   162      -7.367  42.953  13.770    0.00     3.53
+ATOM     26    O STP   162      -6.558  43.141  14.671    0.00     3.69
+ATOM     27    O STP   162      -7.495  43.357  13.813    0.00     3.66
+ATOM     28    O STP   162      -8.192  42.762  19.989    0.00     3.45
+ATOM     29    O STP   162      -8.242  42.821  20.593    0.00     3.83
+ATOM     30    O STP   162      -8.809  41.286  21.420    0.00     4.08
+ATOM     31    O STP   162      -9.324  46.216  14.429    0.00     3.73
+ATOM     32    O STP   162      -9.263  47.435  14.290    0.00     4.54
+ATOM     33    O STP   162      -9.314  47.744  14.351    0.00     4.69
+ATOM     34    O STP   162      -9.110  43.231  11.866    0.00     3.47
+ATOM     35    C STP   162      -9.052  43.139  12.069    0.00     3.47
+ATOM     36    O STP   162      -8.203  44.005  13.044    0.00     3.97
+ATOM     37    C STP   162      -7.697  43.185  13.367    0.00     3.56
+ATOM     38    O STP   162      -8.211  43.999  13.036    0.00     3.96
+ATOM     39    C STP   162      -8.706  43.427  12.527    0.00     3.60
+ATOM     40    O STP   162      -4.838  43.826  18.119    0.00     3.69
+ATOM     41    O STP   162      -3.921  43.621  18.094    0.00     3.41
+ATOM     42    O STP   162      -5.363  44.299  16.882    0.00     4.25
+ATOM     43    O STP   162      -5.297  44.365  16.594    0.00     4.34
+ATOM     44    O STP   162      -5.809  43.295  15.586    0.00     3.92
+ATOM     45    O STP   162      -5.878  43.174  15.586    0.00     3.86
+ATOM     46    O STP   162      -5.935  43.103  15.759    0.00     3.76
+ATOM     47    O STP   162      -6.295  42.998  15.148    0.00     3.67
+TER
+END

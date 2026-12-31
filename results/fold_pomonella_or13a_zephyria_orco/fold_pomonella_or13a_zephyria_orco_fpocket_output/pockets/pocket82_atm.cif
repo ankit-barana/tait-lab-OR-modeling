@@ -1,0 +1,58 @@
+data_pocket82_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket    82:
+0  - Pocket Score                      : -0.0221
+1  - Drug Score                        : 0.0001
+2  - Number of alpha spheres           :    18
+3  - Mean alpha-sphere radius          : 3.7873
+4  - Mean alpha-sphere Solvent Acc.    : 0.4714
+5  - Mean B-factor of pocket residues  : 0.7070
+6  - Hydrophobicity Score              : 25.1250
+7  - Polarity Score                    :     4
+8  - Amino Acid based volume Score     : 4.3750
+9  - Pocket volume (Monte Carlo)       : 158.9564
+10  -Pocket volume (convex hull)       : 1.9068
+11 - Charge Score                      :    -1
+12 - Local hydrophobic density Score   : 1.0000
+13 - Number of apolar alpha sphere     :     2
+14 - Proportion of apolar alpha sphere : 0.1111
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    4125     C   CB ?  ASP      B 65 ?  -15.298   18.128  -42.050   0.00  0 65 B
+ATOM    4129     N    N ?  GLU      B 66 ?  -14.478   15.227  -40.812  -1.09  0 66 B
+ATOM    4107     C   CA ?  ASN      B 63 ?   -9.476   17.847  -41.838   0.00  0 63 B
+ATOM    4121     N    N ?  ASP      B 65 ?  -13.619   17.854  -40.281   0.00  0 65 B
+ATOM    4887     N    N ?  PHE      B 160 ?  -15.453   14.788  -45.550  -3.28  0 160 B
+ATOM    4886     C   CB ?  ALA      B 159 ?  -12.860   14.587  -47.545   0.00  0 159 B
+ATOM    4890     O    O ?  PHE      B 160 ?  -17.078   16.814  -46.884  -3.62  0 160 B
+ATOM    4128     O  OD2 ?  ASP      B 65 ?  -15.027   20.069  -43.412  -4.43  0 65 B
+ATOM    4112     O  OD1 ?  ASN      B 63 ?   -8.377   16.848  -44.722  -4.29  0 63 B
+ATOM    4101     O    O ?  LEU      B 62 ?   -9.706   20.272  -43.234  -2.69  0 62 B
+ATOM    4870     N   NZ ?  LYS      B 157 ?   -8.035   16.678  -47.361   0.00  0 157 B
+ATOM    4883     C   CA ?  ALA      B 159 ?  -13.328   13.842  -46.290   0.00  0 159 B
+ATOM    4874     O    O ?  PHE      B 158 ?  -11.163   12.775  -44.817  -1.07  0 158 B
+ATOM    4110     C   CB ?  ASN      B 63 ?   -8.586   16.688  -42.321   0.00  0 63 B
+ATOM    4133     C   CB ?  GLU      B 66 ?  -14.191   13.125  -42.046   0.00  0 66 B
+ATOM    4109     O    O ?  ASN      B 63 ?  -10.244   16.387  -40.071   0.00  0 63 B
+# 

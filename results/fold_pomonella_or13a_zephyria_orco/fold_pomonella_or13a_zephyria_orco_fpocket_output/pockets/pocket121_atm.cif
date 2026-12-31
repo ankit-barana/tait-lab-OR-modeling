@@ -1,0 +1,57 @@
+data_pocket121_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket   121:
+0  - Pocket Score                      : -0.0637
+1  - Drug Score                        : 0.0003
+2  - Number of alpha spheres           :    16
+3  - Mean alpha-sphere radius          : 4.0163
+4  - Mean alpha-sphere Solvent Acc.    : 0.6295
+5  - Mean B-factor of pocket residues  : 0.7029
+6  - Hydrophobicity Score              : 7.3333
+7  - Polarity Score                    :     4
+8  - Amino Acid based volume Score     : 3.8333
+9  - Pocket volume (Monte Carlo)       : 295.7168
+10  -Pocket volume (convex hull)       : 10.6584
+11 - Charge Score                      :     2
+12 - Local hydrophobic density Score   : 7.0000
+13 - Number of apolar alpha sphere     :     8
+14 - Proportion of apolar alpha sphere : 0.5000
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    7641     C   CB ?  LEU      C 36 ?  -22.359   43.393   20.212   0.00  0 36 C
+ATOM    7637     N    N ?  LEU      C 36 ?  -20.159   42.419   19.778   0.00  0 36 C
+ATOM    7643     C  CD1 ?  LEU      C 36 ?  -24.480   41.996   20.320   0.00  0 36 C
+ATOM    7638     C   CA ?  LEU      C 36 ?  -21.531   42.496   19.277   0.00  0 36 C
+ATOM    7671     C   CD ?  LYS      C 39 ?  -22.069   37.195   18.438   0.00  0 39 C
+ATOM    7673     N   NZ ?  LYS      C 39 ?  -22.178   35.333   20.104   0.00  0 39 C
+ATOM    7587     C   CB ?  HIS      C 28 ?  -15.339   37.260   16.581   0.00  0 28 C
+ATOM    7589     N  ND1 ?  HIS      C 28 ?  -17.705   36.738   15.711  -2.19  0 28 C
+ATOM    8107     O  OE1 ?  GLN      C 94 ?  -17.464   32.033   16.766  -2.28  0 94 C
+ATOM    7599     O  OD1 ?  ASN      C 29 ?  -13.416   34.902   19.998   0.00  0 29 C
+ATOM    7635     C    C ?  GLY      C 35 ?  -19.256   41.534   19.316   0.00  0 35 C
+ATOM    7636     O    O ?  GLY      C 35 ?  -19.513   40.746   18.409  -1.07  0 35 C
+ATOM    7672     C   CE ?  LYS      C 39 ?  -21.373   35.965   19.024   0.00  0 39 C
+ATOM    7634     C   CA ?  GLY      C 35 ?  -17.853   41.585   19.914   0.00  0 35 C
+ATOM    7670     C   CG ?  LYS      C 39 ?  -21.295   37.739   17.235   0.00  0 39 C
+# 

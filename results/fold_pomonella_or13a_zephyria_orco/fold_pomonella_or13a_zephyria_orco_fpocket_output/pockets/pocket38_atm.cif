@@ -1,0 +1,60 @@
+data_pocket38_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket    38:
+0  - Pocket Score                      : 0.0290
+1  - Drug Score                        : 0.0027
+2  - Number of alpha spheres           :    19
+3  - Mean alpha-sphere radius          : 4.1020
+4  - Mean alpha-sphere Solvent Acc.    : 0.6117
+5  - Mean B-factor of pocket residues  : 0.7232
+6  - Hydrophobicity Score              : 51.2000
+7  - Polarity Score                    :     4
+8  - Amino Acid based volume Score     : 6.0000
+9  - Pocket volume (Monte Carlo)       : 272.1923
+10  -Pocket volume (convex hull)       : 3.0601
+11 - Charge Score                      :     1
+12 - Local hydrophobic density Score   : 15.0000
+13 - Number of apolar alpha sphere     :    16
+14 - Proportion of apolar alpha sphere : 0.8421
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    1568     C  CZ3 ?  TRP      A 192 ?   -1.381  -44.018  -41.931   0.00  0 192 A
+ATOM    1518     C  CE2 ?  TYR      A 186 ?   -4.170  -36.851  -41.301   0.00  0 186 A
+ATOM    1611     O  OG1 ?  THR      A 197 ?   -5.059  -38.432  -38.378  -4.29  0 197 A
+ATOM    1520     O   OH ?  TYR      A 186 ?   -3.313  -36.329  -39.113  -2.69  0 186 A
+ATOM    1602     C   CB ?  LEU      A 196 ?   -3.002  -42.806  -37.181   0.00  0 196 A
+ATOM    1605     C  CD2 ?  LEU      A 196 ?   -0.807  -43.493  -36.127   0.00  0 196 A
+ATOM    1604     C  CD1 ?  LEU      A 196 ?   -1.520  -44.547  -38.247   0.00  0 196 A
+ATOM    1519     C   CZ ?  TYR      A 186 ?   -3.316  -36.102  -40.467   0.00  0 186 A
+ATOM    1569     C  CH2 ?  TRP      A 192 ?   -1.157  -43.684  -43.277   0.00  0 192 A
+ATOM    1575     C   CG ?  ARG      A 193 ?   -4.746  -41.831  -43.387   0.00  0 193 A
+ATOM    1574     C   CB ?  ARG      A 193 ?   -5.653  -41.334  -42.261   0.00  0 193 A
+ATOM    1516     C  CD2 ?  TYR      A 186 ?   -4.176  -36.604  -42.683   0.00  0 186 A
+ATOM    1571     C   CA ?  ARG      A 193 ?   -5.571  -42.181  -40.982   0.00  0 193 A
+ATOM    1573     O    O ?  ARG      A 193 ?   -5.900  -40.884  -39.020   0.00  0 193 A
+ATOM    1576     C   CD ?  ARG      A 193 ?   -4.865  -40.887  -44.589   0.00  0 193 A
+ATOM    1577     N   NE ?  ARG      A 193 ?   -4.086  -41.377  -45.746  -2.19  0 193 A
+ATOM    1513     C   CB ?  TYR      A 186 ?   -3.380  -35.325  -44.727   0.00  0 186 A
+ATOM    1514     C   CG ?  TYR      A 186 ?   -3.346  -35.614  -43.239   0.00  0 186 A
+# 

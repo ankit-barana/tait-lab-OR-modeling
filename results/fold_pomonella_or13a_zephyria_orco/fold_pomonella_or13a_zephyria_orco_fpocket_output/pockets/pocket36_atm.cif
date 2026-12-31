@@ -1,0 +1,73 @@
+data_pocket36_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket    36:
+0  - Pocket Score                      : 0.0308
+1  - Drug Score                        : 0.0164
+2  - Number of alpha spheres           :    52
+3  - Mean alpha-sphere radius          : 3.6727
+4  - Mean alpha-sphere Solvent Acc.    : 0.4438
+5  - Mean B-factor of pocket residues  : 0.6565
+6  - Hydrophobicity Score              : 23.0000
+7  - Polarity Score                    :     6
+8  - Amino Acid based volume Score     : 4.0000
+9  - Pocket volume (Monte Carlo)       : 277.2070
+10  -Pocket volume (convex hull)       : 28.3152
+11 - Charge Score                      :     0
+12 - Local hydrophobic density Score   : 21.9167
+13 - Number of apolar alpha sphere     :    24
+14 - Proportion of apolar alpha sphere : 0.4615
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    5695     C   CB ?  LEU      B 258 ?   31.958  -14.171   -4.501   0.00  0 258 B
+ATOM    5697     C  CD1 ?  LEU      B 258 ?   30.895  -13.236   -2.431   0.00  0 258 B
+ATOM    4550     O   OG ?  SER      B 116 ?   30.397   -7.137   -4.338  -3.21  0 116 B
+ATOM    4573     N  NH1 ?  ARG      B 119 ?   30.078  -12.830   -7.821  -1.09  0 119 B
+ATOM    5698     C  CD2 ?  LEU      B 258 ?   29.441  -14.058   -4.254   0.00  0 258 B
+ATOM    4570     C   CD ?  ARG      B 119 ?   30.955  -10.422   -9.166   0.00  0 119 B
+ATOM    4569     C   CG ?  ARG      B 119 ?   31.042   -9.261  -10.154   0.00  0 119 B
+ATOM    4568     C   CB ?  ARG      B 119 ?   31.953   -8.150   -9.605   0.00  0 119 B
+ATOM    5723     O   OG ?  SER      B 262 ?   33.297  -13.844  -11.256  -0.54  0 262 B
+ATOM    4543     O  OE1 ?  GLU      B 115 ?   37.267  -11.422   -6.993  -3.62  0 115 B
+ATOM    5700     C   CA ?  SER      B 259 ?   34.870  -14.768   -8.023   0.00  0 259 B
+ATOM    4546     C   CA ?  SER      B 116 ?   32.483   -6.831   -5.542   0.00  0 116 B
+ATOM    5693     C    C ?  LEU      B 258 ?   32.838  -15.086   -6.698   0.00  0 258 B
+ATOM    5699     N    N ?  SER      B 259 ?   34.165  -15.042   -6.764   0.00  0 259 B
+ATOM    5694     O    O ?  LEU      B 258 ?   32.130  -14.881   -7.682   0.00  0 258 B
+ATOM    5666     O    O ?  PHE      B 255 ?   35.604  -14.223   -3.697  -1.07  0 255 B
+ATOM    5669     C  CD1 ?  PHE      B 255 ?   35.297  -10.765   -0.415   0.00  0 255 B
+ATOM    4544     O  OE2 ?  GLU      B 115 ?   37.722  -10.600   -5.002  -1.07  0 115 B
+ATOM    4541     C   CG ?  GLU      B 115 ?   36.784   -9.108   -6.647   0.00  0 115 B
+ATOM    4539     O    O ?  GLU      B 115 ?   34.381   -6.873   -7.556   0.00  0 115 B
+ATOM    4584     C  CE2 ?  TYR      B 120 ?   27.644   -7.913   -6.400   0.00  0 120 B
+ATOM    4586     O   OH ?  TYR      B 120 ?   26.074   -9.731   -6.267  -3.21  0 120 B
+ATOM    4542     C   CD ?  GLU      B 115 ?   37.301  -10.478   -6.173   0.00  0 115 B
+ATOM    5493     C   CA ?  GLY      B 232 ?   26.318   -9.090   -1.907   0.00  0 232 B
+ATOM    5495     O    O ?  GLY      B 232 ?   27.874   -9.908   -0.282  -4.43  0 232 B
+ATOM    4545     N    N ?  SER      B 116 ?   33.934   -6.795   -5.368  -2.19  0 116 B
+ATOM    4540     C   CB ?  GLU      B 115 ?   36.852   -8.006   -5.573   0.00  0 115 B
+ATOM    5526     C   CG ?  PRO      B 236 ?   30.983  -10.715    1.928   0.00  0 236 B
+ATOM    4549     C   CB ?  SER      B 116 ?   31.794   -6.979   -4.180   0.00  0 116 B
+ATOM    5502     C  CG2 ?  ILE      B 233 ?   30.119   -6.063   -0.922   0.00  0 233 B
+ATOM    5671     C  CE1 ?  PHE      B 255 ?   34.755   -9.821    0.480   0.00  0 255 B
+# 

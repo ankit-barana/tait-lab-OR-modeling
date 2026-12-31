@@ -1,0 +1,56 @@
+data_pocket103_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket   103:
+0  - Pocket Score                      : -0.0414
+1  - Drug Score                        : 0.0017
+2  - Number of alpha spheres           :    15
+3  - Mean alpha-sphere radius          : 4.0404
+4  - Mean alpha-sphere Solvent Acc.    : 0.7456
+5  - Mean B-factor of pocket residues  : 0.8448
+6  - Hydrophobicity Score              : 77.7500
+7  - Polarity Score                    :     1
+8  - Amino Acid based volume Score     : 4.7500
+9  - Pocket volume (Monte Carlo)       : 213.2975
+10  -Pocket volume (convex hull)       : 3.0698
+11 - Charge Score                      :     0
+12 - Local hydrophobic density Score   : 11.0000
+13 - Number of apolar alpha sphere     :    12
+14 - Proportion of apolar alpha sphere : 0.8000
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    1598     N    N ?  LEU      A 196 ?   -5.316  -43.219  -36.466   0.00  0 196 A
+ATOM    1595     C    C ?  ALA      A 195 ?   -6.352  -43.367  -35.625   0.00  0 195 A
+ATOM    1597     C   CB ?  ALA      A 195 ?   -7.605  -45.425  -36.438   0.00  0 195 A
+ATOM    1603     C   CG ?  LEU      A 196 ?   -2.019  -43.967  -36.932   0.00  0 196 A
+ATOM    1631     C  CG2 ?  VAL      A 199 ?   -5.679  -43.987  -31.351   0.00  0 199 A
+ATOM    1559     O    O ?  TRP      A 192 ?   -5.307  -44.335  -39.205  -1.07  0 192 A
+ATOM    1604     C  CD1 ?  LEU      A 196 ?   -1.520  -44.547  -38.247   0.00  0 196 A
+ATOM    1560     C   CB ?  TRP      A 192 ?   -5.216  -46.777  -41.312   0.00  0 192 A
+ATOM    1557     C   CA ?  TRP      A 192 ?   -6.327  -45.949  -40.653   0.00  0 192 A
+ATOM    1629     C   CB ?  VAL      A 199 ?   -4.622  -42.875  -31.368   0.00  0 199 A
+ATOM    1605     C  CD2 ?  LEU      A 196 ?   -0.807  -43.493  -36.127   0.00  0 196 A
+ATOM    1630     C  CG1 ?  VAL      A 199 ?   -3.562  -43.265  -30.329   0.00  0 199 A
+ATOM    1599     C   CA ?  LEU      A 196 ?   -4.026  -42.660  -36.036   0.00  0 196 A
+ATOM    1596     O    O ?  ALA      A 195 ?   -6.288  -43.043  -34.441  -1.07  0 195 A
+# 

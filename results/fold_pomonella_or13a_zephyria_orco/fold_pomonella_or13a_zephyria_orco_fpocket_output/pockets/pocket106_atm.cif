@@ -1,0 +1,57 @@
+data_pocket106_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket   106:
+0  - Pocket Score                      : -0.0439
+1  - Drug Score                        : 0.0002
+2  - Number of alpha spheres           :    18
+3  - Mean alpha-sphere radius          : 3.9462
+4  - Mean alpha-sphere Solvent Acc.    : 0.5732
+5  - Mean B-factor of pocket residues  : 0.7942
+6  - Hydrophobicity Score              : 13.6667
+7  - Polarity Score                    :     2
+8  - Amino Acid based volume Score     : 5.0000
+9  - Pocket volume (Monte Carlo)       : 170.9751
+10  -Pocket volume (convex hull)       : 1.0944
+11 - Charge Score                      :     1
+12 - Local hydrophobic density Score   : 9.0000
+13 - Number of apolar alpha sphere     :    10
+14 - Proportion of apolar alpha sphere : 0.5556
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    7100     C   CB ?  LYS      B 438 ?   10.175    3.529    2.959   0.00  0 438 B
+ATOM    7097     C   CA ?  LYS      B 438 ?   10.170    2.080    2.445   0.00  0 438 B
+ATOM    10840    O    O ?  GLN      C 437 ?    5.482    5.251    7.249  -8.57  0 437 C
+ATOM    7101     C   CG ?  LYS      B 438 ?    9.502    4.490    1.969   0.00  0 438 B
+ATOM    10842    C   CG ?  GLN      C 437 ?    8.879    3.103    9.142   0.00  0 437 C
+ATOM    10838    C   CA ?  GLN      C 437 ?    7.291    5.050    8.813   0.00  0 437 C
+ATOM    10841    C   CB ?  GLN      C 437 ?    7.436    3.593    9.263   0.00  0 437 C
+ATOM    7089     C    C ?  GLN      B 437 ?   10.215   -0.076    3.621   0.00  0 437 B
+ATOM    7096     N    N ?  LYS      B 438 ?   10.640    1.180    3.493  -1.09  0 438 B
+ATOM    7091     C   CB ?  GLN      B 437 ?   10.346   -0.764    6.021   0.00  0 437 B
+ATOM    10628    C   CE ?  MET      C 410 ?   11.466    5.282    5.951   0.00  0 410 C
+ATOM    7090     O    O ?  GLN      B 437 ?    9.293   -0.536    2.952  -3.35  0 437 B
+ATOM    10844    O  OE1 ?  GLN      C 437 ?    8.143    1.083   10.229   0.00  0 437 C
+ATOM    10843    C   CD ?  GLN      C 437 ?    9.055    1.701    9.712   0.00  0 437 C
+ATOM    7094     O  OE1 ?  GLN      B 437 ?    9.839   -0.597    8.777  -2.14  0 437 B
+# 

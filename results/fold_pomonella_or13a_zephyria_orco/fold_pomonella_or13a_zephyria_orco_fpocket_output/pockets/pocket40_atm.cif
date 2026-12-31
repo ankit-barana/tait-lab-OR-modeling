@@ -1,0 +1,84 @@
+data_pocket40_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket    40:
+0  - Pocket Score                      : 0.0266
+1  - Drug Score                        : 0.7766
+2  - Number of alpha spheres           :    88
+3  - Mean alpha-sphere radius          : 4.0188
+4  - Mean alpha-sphere Solvent Acc.    : 0.4935
+5  - Mean B-factor of pocket residues  : 0.9091
+6  - Hydrophobicity Score              : 53.7692
+7  - Polarity Score                    :     6
+8  - Amino Acid based volume Score     : 4.3846
+9  - Pocket volume (Monte Carlo)       : 472.0994
+10  -Pocket volume (convex hull)       : 50.8419
+11 - Charge Score                      :     0
+12 - Local hydrophobic density Score   : 64.6176
+13 - Number of apolar alpha sphere     :    68
+14 - Proportion of apolar alpha sphere : 0.7727
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    8503     O   OG ?  SER      C 142 ?  -10.440   32.953  -10.736  -3.35  0 142 C
+ATOM    10443    C  CD2 ?  TYR      C 387 ?  -12.038   29.505   -9.584   0.00  0 387 C
+ATOM    10437    C   CA ?  TYR      C 387 ?  -11.798   26.555  -11.155   0.00  0 387 C
+ATOM    10465    C   CB ?  ALA      C 390 ?   -7.951   25.590   -9.682   0.00  0 390 C
+ATOM    8478     C  CG2 ?  THR      C 138 ?   -6.462   32.191   -9.385   0.00  0 138 C
+ATOM    10436    N    N ?  TYR      C 387 ?  -11.694   26.045  -12.525   0.00  0 387 C
+ATOM    10389    O    O ?  THR      C 380 ?  -17.385   27.709  -17.542  -2.14  0 380 C
+ATOM    10419    C  CD2 ?  TYR      C 384 ?  -19.315   27.650  -14.813   0.00  0 384 C
+ATOM    8526     C   CG ?  TRP      C 146 ?  -18.541   34.343  -13.238   0.00  0 146 C
+ATOM    10392    C  CG2 ?  THR      C 380 ?  -20.211   29.552  -18.170   0.00  0 380 C
+ATOM    10421    C  CE2 ?  TYR      C 384 ?  -20.334   28.507  -14.364   0.00  0 384 C
+ATOM    10411    O    O ?  GLY      C 383 ?  -13.614   27.499  -14.310   0.00  0 383 C
+ATOM    8502     C   CB ?  SER      C 142 ?  -11.698   33.585  -10.598   0.00  0 142 C
+ATOM    8499     C   CA ?  SER      C 142 ?  -11.744   34.870  -11.430   0.00  0 142 C
+ATOM    8520     C   CB ?  ALA      C 145 ?  -12.453   36.085  -15.459   0.00  0 145 C
+ATOM    8501     O    O ?  SER      C 142 ?  -13.948   35.380  -12.213  -1.48  0 142 C
+ATOM    10440    C   CB ?  TYR      C 387 ?  -12.863   27.654  -11.101   0.00  0 387 C
+ATOM    8533     C  CZ3 ?  TRP      C 146 ?  -18.774   31.554  -10.570   0.00  0 146 C
+ATOM    10413    C   CA ?  TYR      C 384 ?  -16.115   26.283  -14.126   0.00  0 384 C
+ATOM    7984     C  CE2 ?  PHE      C 79 ?  -16.904   28.165   -8.684   0.00  0 79 C
+ATOM    8531     C  CE3 ?  TRP      C 146 ?  -18.166   32.592  -11.286   0.00  0 146 C
+ATOM    7985     C   CZ ?  PHE      C 79 ?  -17.030   29.454   -8.149   0.00  0 79 C
+ATOM    10441    C   CG ?  TYR      C 387 ?  -12.879   28.389   -9.776   0.00  0 387 C
+ATOM    9036     C   CE ?  MET      C 206 ?  -14.177   32.818   -8.315   0.00  0 206 C
+ATOM    10410    C    C ?  GLY      C 383 ?  -14.378   27.584  -15.272   0.00  0 383 C
+ATOM    8525     C   CB ?  TRP      C 146 ?  -17.266   35.137  -13.270   0.00  0 146 C
+ATOM    10412    N    N ?  TYR      C 384 ?  -15.596   27.051  -15.266   0.00  0 384 C
+ATOM    10418    C  CD1 ?  TYR      C 384 ?  -18.922   26.903  -12.531   0.00  0 384 C
+ATOM    10409    C   CA ?  GLY      C 383 ?  -13.901   28.248  -16.566   0.00  0 383 C
+ATOM    8522     C   CA ?  TRP      C 146 ?  -16.917   35.833  -14.589   0.00  0 146 C
+ATOM    8528     C  CD2 ?  TRP      C 146 ?  -18.868   33.247  -12.331   0.00  0 146 C
+ATOM    10387    C   CA ?  THR      C 380 ?  -17.959   29.226  -19.300   0.00  0 380 C
+ATOM    10378    O    O ?  PHE      C 379 ?  -15.189   29.240  -19.638  -1.62  0 379 C
+ATOM    8527     C  CD1 ?  TRP      C 146 ?  -19.628   34.499  -14.025   0.00  0 146 C
+ATOM    8529     N  NE1 ?  TRP      C 146 ?  -20.611   33.585  -13.663  -3.28  0 146 C
+ATOM    10417    C   CG ?  TYR      C 384 ?  -18.608   26.842  -13.903   0.00  0 384 C
+ATOM    8521     N    N ?  TRP      C 146 ?  -15.512   36.256  -14.558   0.00  0 146 C
+ATOM    8530     C  CE2 ?  TRP      C 146 ?  -20.183   32.804  -12.620   0.00  0 146 C
+ATOM    8555     C  CG2 ?  ILE      C 149 ?  -18.475   34.988  -18.305   0.00  0 149 C
+ATOM    8556     C  CD1 ?  ILE      C 149 ?  -16.723   33.496  -20.440   0.00  0 149 C
+ATOM    8519     O    O ?  ALA      C 145 ?  -15.465   36.920  -16.701  -1.07  0 145 C
+ATOM    8518     C    C ?  ALA      C 145 ?  -14.892   36.769  -15.625   0.00  0 145 C
+# 

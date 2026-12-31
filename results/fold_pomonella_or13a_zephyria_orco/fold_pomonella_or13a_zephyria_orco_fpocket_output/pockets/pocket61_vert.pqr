@@ -1,0 +1,42 @@
+HEADER
+HEADER This is a pqr format file writen by the programm fpocket.                 
+HEADER It represent the voronoi vertices of a single pocket found by the         
+HEADER algorithm.                                                                
+HEADER                                                                           
+HEADER Information about the pocket    61:
+HEADER 0  - Pocket Score                      : -0.0006
+HEADER 1  - Drug Score                        : 0.0011
+HEADER 2  - Number of V. Vertices             :    20
+HEADER 3  - Mean alpha-sphere radius          : 4.0204
+HEADER 4  - Mean alpha-sphere SA              : 0.6288
+HEADER 5  - Mean B-factor                     : 0.7418
+HEADER 6  - Hydrophobicity Score              : 26.1667
+HEADER 7  - Polarity Score                    :     7
+HEADER 8  - Volume Score                      : 4.4167
+HEADER 9  - Real volume (approximation)       : 344.3098
+HEADER 10 - Charge Score                      :     1
+HEADER 11 - Local hydrophobic density Score   : 4.0000
+HEADER 12 - Number of apolar alpha sphere     :     5
+HEADER 13 - Proportion of apolar alpha sphere : 0.2500
+ATOM      1    C STP    61     -54.518 -13.519  -6.892    0.00     4.63
+ATOM      2    C STP    61     -55.536 -13.314  -6.951    0.00     4.08
+ATOM      3    C STP    61     -54.585 -13.209  -5.755    0.00     3.88
+ATOM      4    O STP    61     -50.598 -14.969  -5.746    0.00     3.97
+ATOM      5    O STP    61     -52.020 -14.563  -5.539    0.00     4.70
+ATOM      6    O STP    61     -51.767 -14.396  -5.353    0.00     4.54
+ATOM      7    C STP    61     -51.799 -14.329  -3.299    0.00     3.80
+ATOM      8    O STP    61     -51.590 -14.185  -3.395    0.00     3.80
+ATOM      9    C STP    61     -51.792 -14.306  -3.318    0.00     3.82
+ATOM     10    O STP    61     -48.758 -15.156  -8.887    0.00     4.11
+ATOM     11    O STP    61     -48.725 -15.151  -8.908    0.00     4.09
+ATOM     12    O STP    61     -49.475 -14.517  -6.693    0.00     3.95
+ATOM     13    O STP    61     -52.071 -14.508  -3.503    0.00     3.90
+ATOM     14    O STP    61     -52.235 -14.650  -4.641    0.00     4.31
+ATOM     15    O STP    61     -54.326 -14.856  -4.718    0.00     3.69
+ATOM     16    O STP    61     -52.645 -14.402  -3.525    0.00     3.69
+ATOM     17    O STP    61     -52.076 -14.493  -3.531    0.00     3.92
+ATOM     18    O STP    61     -53.753 -14.492  -5.160    0.00     4.30
+ATOM     19    O STP    61     -48.035 -15.399 -11.927    0.00     3.48
+ATOM     20    O STP    61     -48.378 -15.371  -9.893    0.00     3.76
+TER
+END

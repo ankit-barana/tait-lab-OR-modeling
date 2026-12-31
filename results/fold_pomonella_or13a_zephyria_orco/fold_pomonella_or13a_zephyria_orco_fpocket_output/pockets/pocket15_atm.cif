@@ -1,0 +1,65 @@
+data_pocket15_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket    15:
+0  - Pocket Score                      : 0.0667
+1  - Drug Score                        : 0.0009
+2  - Number of alpha spheres           :    24
+3  - Mean alpha-sphere radius          : 3.9698
+4  - Mean alpha-sphere Solvent Acc.    : 0.6557
+5  - Mean B-factor of pocket residues  : 0.8368
+6  - Hydrophobicity Score              : 2.7500
+7  - Polarity Score                    :     6
+8  - Amino Acid based volume Score     : 3.5000
+9  - Pocket volume (Monte Carlo)       : 363.1997
+10  -Pocket volume (convex hull)       : 27.5251
+11 - Charge Score                      :     2
+12 - Local hydrophobic density Score   : 9.2727
+13 - Number of apolar alpha sphere     :    11
+14 - Proportion of apolar alpha sphere : 0.4583
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    1032     O   OG ?  SER      A 126 ?    0.860  -32.039   15.562  -2.55  0 126 A
+ATOM    1030     O    O ?  SER      A 126 ?   -1.008  -32.554   12.042  -0.54  0 126 A
+ATOM    1031     C   CB ?  SER      A 126 ?   -0.286  -32.806   15.238   0.00  0 126 A
+ATOM    1913     N   NZ ?  LYS      A 235 ?    0.991  -28.570   17.586  -1.51  0 235 A
+ATOM    1039     C  CG2 ?  VAL      A 127 ?    2.611  -29.542   12.811   0.00  0 127 A
+ATOM    1034     C   CA ?  VAL      A 127 ?    1.362  -31.195   11.353   0.00  0 127 A
+ATOM    1064     C   CB ?  ALA      A 130 ?   -2.592  -30.550    9.559   0.00  0 130 A
+ATOM    1033     N    N ?  VAL      A 127 ?    1.149  -32.108   12.485   0.00  0 127 A
+ATOM    1878     N  ND2 ?  ASN      A 231 ?    0.449  -24.538    9.618   0.00  0 231 A
+ATOM    1029     C    C ?  SER      A 126 ?   -0.009  -32.701   12.745   0.00  0 126 A
+ATOM    1038     C  CG1 ?  VAL      A 127 ?    2.858  -29.412   10.352   0.00  0 127 A
+ATOM    2872     C  CE1 ?  HIS      A 355 ?    1.031  -18.981   16.687   0.00  0 355 A
+ATOM    1910     C   CG ?  LYS      A 235 ?    3.098  -25.396   17.675   0.00  0 235 A
+ATOM    1938     O  OD2 ?  ASP      A 238 ?    2.354  -20.716   19.384   0.00  0 238 A
+ATOM    1912     C   CE ?  LYS      A 235 ?    1.324  -27.140   17.716   0.00  0 235 A
+ATOM    1877     O  OD1 ?  ASN      A 231 ?    0.702  -22.981   11.116   0.00  0 231 A
+ATOM    1875     C   CB ?  ASN      A 231 ?    2.230  -24.804   11.262   0.00  0 231 A
+ATOM    1876     C   CG ?  ASN      A 231 ?    1.078  -24.027   10.649   0.00  0 231 A
+ATOM    1899     C   CB ?  HIS      A 234 ?    3.784  -20.855   14.632   0.00  0 234 A
+ATOM    2873     N  NE2 ?  HIS      A 355 ?    0.970  -18.657   15.392  -1.51  0 355 A
+ATOM    1905     N    N ?  LYS      A 235 ?    4.934  -22.922   16.663   0.00  0 235 A
+ATOM    1874     O    O ?  ASN      A 231 ?    4.006  -24.394   13.983  -0.40  0 231 A
+ATOM    1901     N  ND1 ?  HIS      A 234 ?    2.597  -20.194   12.462   0.00  0 234 A
+# 

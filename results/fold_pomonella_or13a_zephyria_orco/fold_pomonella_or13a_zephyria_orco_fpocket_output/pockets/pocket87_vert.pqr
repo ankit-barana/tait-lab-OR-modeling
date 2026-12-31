@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pqr format file writen by the programm fpocket.                 
+HEADER It represent the voronoi vertices of a single pocket found by the         
+HEADER algorithm.                                                                
+HEADER                                                                           
+HEADER Information about the pocket    87:
+HEADER 0  - Pocket Score                      : -0.0271
+HEADER 1  - Drug Score                        : 0.0012
+HEADER 2  - Number of V. Vertices             :    15
+HEADER 3  - Mean alpha-sphere radius          : 4.1155
+HEADER 4  - Mean alpha-sphere SA              : 0.5402
+HEADER 5  - Mean B-factor                     : 0.8159
+HEADER 6  - Hydrophobicity Score              : 70.5000
+HEADER 7  - Polarity Score                    :     1
+HEADER 8  - Volume Score                      : 4.6667
+HEADER 9  - Real volume (approximation)       : 261.3252
+HEADER 10 - Charge Score                      :     0
+HEADER 11 - Local hydrophobic density Score   : 14.0000
+HEADER 12 - Number of apolar alpha sphere     :    15
+HEADER 13 - Proportion of apolar alpha sphere : 1.0000
+ATOM      1    C STP    87     -15.952  34.452 -28.235    0.00     4.50
+ATOM      2    C STP    87     -15.944  33.950 -27.893    0.00     4.03
+ATOM      3    C STP    87     -15.917  34.556 -28.374    0.00     4.62
+ATOM      4    C STP    87     -16.209  36.045 -25.852    0.00     3.75
+ATOM      5    C STP    87     -14.914  35.968 -25.404    0.00     4.36
+ATOM      6    C STP    87     -15.440  35.736 -25.714    0.00     4.31
+ATOM      7    C STP    87     -15.405  35.726 -25.985    0.00     4.36
+ATOM      8    C STP    87     -15.747  35.498 -24.423    0.00     4.07
+ATOM      9    C STP    87     -14.073  36.307 -24.427    0.00     4.61
+ATOM     10    C STP    87     -16.037  34.131 -27.033    0.00     3.79
+ATOM     11    C STP    87     -15.989  33.608 -27.104    0.00     3.51
+ATOM     12    C STP    87     -16.467  34.213 -23.836    0.00     3.42
+ATOM     13    C STP    87     -15.791  35.454 -24.270    0.00     4.06
+ATOM     14    C STP    87     -14.875  35.883 -23.898    0.00     4.29
+ATOM     15    C STP    87     -15.742  35.490 -24.260    0.00     4.07
+TER
+END

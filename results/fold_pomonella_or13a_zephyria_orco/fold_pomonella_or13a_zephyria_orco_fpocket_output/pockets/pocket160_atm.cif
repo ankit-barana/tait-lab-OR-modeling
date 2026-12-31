@@ -1,0 +1,64 @@
+data_pocket160_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket   160:
+0  - Pocket Score                      : -0.1341
+1  - Drug Score                        : 0.0002
+2  - Number of alpha spheres           :    24
+3  - Mean alpha-sphere radius          : 4.0104
+4  - Mean alpha-sphere Solvent Acc.    : 0.5979
+5  - Mean B-factor of pocket residues  : 0.7415
+6  - Hydrophobicity Score              : 37.0714
+7  - Polarity Score                    :     6
+8  - Amino Acid based volume Score     : 4.3571
+9  - Pocket volume (Monte Carlo)       : 311.0240
+10  -Pocket volume (convex hull)       : 23.9632
+11 - Charge Score                      :     0
+12 - Local hydrophobic density Score   : 2.0000
+13 - Number of apolar alpha sphere     :     3
+14 - Proportion of apolar alpha sphere : 0.1250
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    8593     O    O ?  GLU      C 154 ?  -26.673   35.302  -23.953   0.00  0 154 C
+ATOM    8788     C   CE ?  LYS      C 178 ?  -28.646   31.249  -18.187   0.00  0 178 C
+ATOM    8600     C   CA ?  SER      C 155 ?  -28.462   36.977  -22.635   0.00  0 155 C
+ATOM    8608     O    O ?  VAL      C 156 ?  -29.813   32.511  -21.723  -4.69  0 156 C
+ATOM    8739     C  CD1 ?  ILE      C 172 ?  -30.693   34.347  -18.741   0.00  0 172 C
+ATOM    8604     O   OG ?  SER      C 155 ?  -28.833   38.062  -20.516  -3.21  0 155 C
+ATOM    8560     O    O ?  THR      C 150 ?  -23.023   39.116  -20.391  -2.55  0 150 C
+ATOM    8558     C   CA ?  THR      C 150 ?  -21.531   38.173  -18.771   0.00  0 150 C
+ATOM    8578     O    O ?  PHE      C 152 ?  -22.023   37.021  -23.543  -3.21  0 152 C
+ATOM    8552     O    O ?  ILE      C 149 ?  -19.996   37.004  -20.820  -1.07  0 149 C
+ATOM    8761     O    O ?  LEU      C 175 ?  -25.730   37.175  -15.718  -4.02  0 175 C
+ATOM    8743     O    O ?  PRO      C 173 ?  -29.670   38.514  -17.464  -2.14  0 173 C
+ATOM    8786     C   CG ?  LYS      C 178 ?  -28.847   32.321  -15.884   0.00  0 178 C
+ATOM    8562     O  OG1 ?  THR      C 150 ?  -21.482   38.009  -16.351   0.00  0 150 C
+ATOM    8563     C  CG2 ?  THR      C 150 ?  -23.482   38.839  -17.272   0.00  0 150 C
+ATOM    8769     O    O ?  PRO      C 176 ?  -23.519   34.778  -13.997   0.00  0 176 C
+ATOM    8555     C  CG2 ?  ILE      C 149 ?  -18.475   34.988  -18.305   0.00  0 149 C
+ATOM    10391    O  OG1 ?  THR      C 380 ?  -19.603   30.820  -20.058   0.00  0 380 C
+ATOM    10392    C  CG2 ?  THR      C 380 ?  -20.211   29.552  -18.170   0.00  0 380 C
+ATOM    8529     N  NE1 ?  TRP      C 146 ?  -20.611   33.585  -13.663  -3.28  0 146 C
+ATOM    10356    C  CG1 ?  VAL      C 376 ?  -20.232   33.467  -23.236   0.00  0 376 C
+ATOM    8527     C  CD1 ?  TRP      C 146 ?  -19.628   34.499  -14.025   0.00  0 146 C
+# 

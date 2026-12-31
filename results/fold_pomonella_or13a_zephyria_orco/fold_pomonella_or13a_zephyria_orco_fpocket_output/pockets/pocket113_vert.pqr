@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pqr format file writen by the programm fpocket.                 
+HEADER It represent the voronoi vertices of a single pocket found by the         
+HEADER algorithm.                                                                
+HEADER                                                                           
+HEADER Information about the pocket   113:
+HEADER 0  - Pocket Score                      : -0.0533
+HEADER 1  - Drug Score                        : 0.0003
+HEADER 2  - Number of V. Vertices             :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.9491
+HEADER 4  - Mean alpha-sphere SA              : 0.4938
+HEADER 5  - Mean B-factor                     : 0.6961
+HEADER 6  - Hydrophobicity Score              : 37.3333
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Volume Score                      : 5.3333
+HEADER 9  - Real volume (approximation)       : 182.4937
+HEADER 10 - Charge Score                      :     2
+HEADER 11 - Local hydrophobic density Score   : 9.0000
+HEADER 12 - Number of apolar alpha sphere     :    10
+HEADER 13 - Proportion of apolar alpha sphere : 0.6250
+ATOM      1    C STP   113     -34.285   2.255 -18.062    0.00     3.63
+ATOM      2    C STP   113     -32.271   1.298 -19.999    0.00     4.40
+ATOM      3    C STP   113     -31.966   1.543 -19.593    0.00     4.28
+ATOM      4    O STP   113     -30.985   0.998 -19.645    0.00     4.34
+ATOM      5    O STP   113     -31.776   1.487 -19.622    0.00     4.31
+ATOM      6    C STP   113     -31.850   1.553 -19.551    0.00     4.28
+ATOM      7    C STP   113     -31.976   1.715 -19.249    0.00     4.15
+ATOM      8    O STP   113     -32.247   2.136 -18.347    0.00     3.88
+ATOM      9    C STP   113     -31.166   1.718 -17.497    0.00     3.54
+ATOM     10    O STP   113     -31.323   1.844 -17.390    0.00     3.54
+ATOM     11    C STP   113     -34.489   1.537 -18.964    0.00     4.03
+ATOM     12    C STP   113     -34.347   2.084 -18.127    0.00     3.76
+ATOM     13    C STP   113     -34.225   1.961 -18.192    0.00     3.83
+ATOM     14    C STP   113     -31.124   1.837 -17.208    0.00     3.48
+ATOM     15    O STP   113     -31.148   1.863 -17.178    0.00     3.48
+ATOM     16    O STP   113     -30.779   1.054 -19.684    0.00     4.23
+TER
+END

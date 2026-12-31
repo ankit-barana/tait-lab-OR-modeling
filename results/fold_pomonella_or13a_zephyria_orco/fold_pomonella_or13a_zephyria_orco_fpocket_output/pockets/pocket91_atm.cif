@@ -1,0 +1,65 @@
+data_pocket91_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket    91:
+0  - Pocket Score                      : -0.0291
+1  - Drug Score                        : 0.0206
+2  - Number of alpha spheres           :    33
+3  - Mean alpha-sphere radius          : 3.9012
+4  - Mean alpha-sphere Solvent Acc.    : 0.5766
+5  - Mean B-factor of pocket residues  : 0.9074
+6  - Hydrophobicity Score              : 72.2500
+7  - Polarity Score                    :     2
+8  - Amino Acid based volume Score     : 4.7500
+9  - Pocket volume (Monte Carlo)       : 294.0321
+10  -Pocket volume (convex hull)       : 20.0814
+11 - Charge Score                      :     0
+12 - Local hydrophobic density Score   : 30.0000
+13 - Number of apolar alpha sphere     :    31
+14 - Proportion of apolar alpha sphere : 0.9394
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    5293     C  CG2 ?  VAL      B 207 ?   16.371    7.030  -33.651   0.00  0 207 B
+ATOM    5271     C  CE2 ?  PHE      B 204 ?   18.259   11.502  -38.482   0.00  0 204 B
+ATOM    5259     C   CG ?  LEU      B 203 ?   15.676    7.246  -38.084   0.00  0 203 B
+ATOM    5269     C  CD2 ?  PHE      B 204 ?   16.968   11.636  -37.939   0.00  0 204 B
+ATOM    3766     C  CD2 ?  LEU      B 19 ?   21.836    6.196  -30.772   0.00  0 19 B
+ATOM    4712     S   SD ?  MET      B 136 ?   18.817    4.544  -30.023   0.00  0 136 B
+ATOM    4742     C  CG2 ?  VAL      B 140 ?   17.414    2.530  -35.945   0.00  0 140 B
+ATOM    3765     C  CD1 ?  LEU      B 19 ?   23.366    7.357  -32.303   0.00  0 19 B
+ATOM    5260     C  CD1 ?  LEU      B 203 ?   15.352    5.843  -37.578   0.00  0 203 B
+ATOM    5261     C  CD2 ?  LEU      B 203 ?   16.702    7.124  -39.210   0.00  0 203 B
+ATOM    5272     C   CZ ?  PHE      B 204 ?   19.348   12.123  -37.849   0.00  0 204 B
+ATOM    3796     N    N ?  SER      B 23 ?   22.138   12.866  -32.734   0.00  0 23 B
+ATOM    3786     C    C ?  TYR      B 22 ?   23.125   13.293  -33.490   0.00  0 22 B
+ATOM    5292     C  CG1 ?  VAL      B 207 ?   17.696    8.418  -32.119   0.00  0 207 B
+ATOM    3800     C   CB ?  SER      B 23 ?   19.858   12.061  -32.285   0.00  0 23 B
+ATOM    5270     C  CE1 ?  PHE      B 204 ?   19.146   12.860  -36.670   0.00  0 204 B
+ATOM    5268     C  CD1 ?  PHE      B 204 ?   17.854   12.981  -36.127   0.00  0 204 B
+ATOM    5267     C   CG ?  PHE      B 204 ?   16.753   12.376  -36.763   0.00  0 204 B
+ATOM    3788     C   CB ?  TYR      B 22 ?   25.231   11.913  -33.383   0.00  0 22 B
+ATOM    3797     C   CA ?  SER      B 23 ?   20.725   13.028  -33.094   0.00  0 23 B
+ATOM    4710     C   CB ?  MET      B 136 ?   19.398    1.838  -30.734   0.00  0 136 B
+ATOM    5291     C   CB ?  VAL      B 207 ?   16.309    8.268  -32.747   0.00  0 207 B
+ATOM    3787     O    O ?  TYR      B 22 ?   22.933   13.815  -34.583  -1.88  0 22 B
+# 

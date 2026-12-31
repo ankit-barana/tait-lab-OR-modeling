@@ -1,0 +1,63 @@
+data_pocket59_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket    59:
+0  - Pocket Score                      : 0.0023
+1  - Drug Score                        : 0.0006
+2  - Number of alpha spheres           :    23
+3  - Mean alpha-sphere radius          : 3.9489
+4  - Mean alpha-sphere Solvent Acc.    : 0.6564
+5  - Mean B-factor of pocket residues  : 0.3217
+6  - Hydrophobicity Score              : 12.6667
+7  - Polarity Score                    :     3
+8  - Amino Acid based volume Score     : 3.0000
+9  - Pocket volume (Monte Carlo)       : 344.7310
+10  -Pocket volume (convex hull)       : 14.9061
+11 - Charge Score                      :     1
+12 - Local hydrophobic density Score   : 5.0000
+13 - Number of apolar alpha sphere     :     6
+14 - Proportion of apolar alpha sphere : 0.2609
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    5649     C   CB ?  ALA      B 252 ?   41.333  -15.589    2.308   0.00  0 252 B
+ATOM    5684     N  NH2 ?  ARG      B 256 ?   44.522  -17.004   -3.044   0.00  0 256 B
+ATOM    5683     N  NH1 ?  ARG      B 256 ?   43.485  -18.982   -2.936   0.00  0 256 B
+ATOM    5682     C   CZ ?  ARG      B 256 ?   43.412  -17.685   -3.067   0.00  0 256 B
+ATOM    5654     C   CB ?  ALA      B 253 ?   37.957  -19.798    1.629   0.00  0 253 B
+ATOM    5638     N  ND2 ?  ASN      B 250 ?   42.550  -19.679    6.105   0.00  0 250 B
+ATOM    5653     O    O ?  ALA      B 253 ?   36.266  -18.272   -0.756  -0.40  0 253 B
+ATOM    5651     C   CA ?  ALA      B 253 ?   38.026  -18.469    0.869   0.00  0 253 B
+ATOM    5678     C   CB ?  ARG      B 256 ?   38.450  -17.379   -3.477   0.00  0 256 B
+ATOM    5681     N   NE ?  ARG      B 256 ?   42.248  -17.062   -3.218   0.00  0 256 B
+ATOM    5650     N    N ?  ALA      B 253 ?   38.672  -17.471    1.722  -1.09  0 253 B
+ATOM    5635     C   CB ?  ASN      B 250 ?   40.149  -19.447    5.859   0.00  0 250 B
+ATOM    5647     C    C ?  ALA      B 252 ?   39.156  -16.323    1.251   0.00  0 252 B
+ATOM    5680     C   CD ?  ARG      B 256 ?   40.918  -17.698   -3.245   0.00  0 256 B
+ATOM    5648     O    O ?  ALA      B 252 ?   39.095  -16.047    0.051  -2.14  0 252 B
+ATOM    5685     N    N ?  SER      B 257 ?   35.241  -17.743   -3.620  -1.09  0 257 B
+ATOM    5677     O    O ?  ARG      B 256 ?   36.059  -17.235   -5.632  -1.07  0 256 B
+ATOM    5676     C    C ?  ARG      B 256 ?   36.135  -17.171   -4.410   0.00  0 256 B
+ATOM    5686     C   CA ?  SER      B 257 ?   34.105  -18.511   -4.153   0.00  0 257 B
+ATOM    5709     C   CB ?  ALA      B 260 ?   35.294  -19.599   -8.346   0.00  0 260 B
+ATOM    5689     C   CB ?  SER      B 257 ?   33.354  -19.216   -3.016   0.00  0 257 B
+# 

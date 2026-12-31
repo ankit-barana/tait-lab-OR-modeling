@@ -1,0 +1,56 @@
+data_pocket76_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket    76:
+0  - Pocket Score                      : -0.0181
+1  - Drug Score                        : 0.0010
+2  - Number of alpha spheres           :    16
+3  - Mean alpha-sphere radius          : 4.1315
+4  - Mean alpha-sphere Solvent Acc.    : 0.5667
+5  - Mean B-factor of pocket residues  : 0.8040
+6  - Hydrophobicity Score              : 70.5000
+7  - Polarity Score                    :     1
+8  - Amino Acid based volume Score     : 4.6667
+9  - Pocket volume (Monte Carlo)       : 265.4005
+10  -Pocket volume (convex hull)       : 5.9220
+11 - Charge Score                      :     0
+12 - Local hydrophobic density Score   : 15.0000
+13 - Number of apolar alpha sphere     :    16
+14 - Proportion of apolar alpha sphere : 1.0000
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    6594     C   CA ?  ASN      B 375 ?   -5.806   -5.216  -43.336   0.00  0 375 B
+ATOM    6607     C  CG2 ?  VAL      B 376 ?   -2.544   -2.272  -45.894   0.00  0 376 B
+ATOM    6601     N    N ?  VAL      B 376 ?   -4.374   -3.291  -43.790   0.00  0 376 B
+ATOM    6634     C  CE2 ?  PHE      B 379 ?   -1.357   -7.175  -41.570   0.00  0 379 B
+ATOM    6595     C    C ?  ASN      B 375 ?   -4.738   -4.197  -42.892   0.00  0 375 B
+ATOM    6632     C  CD2 ?  PHE      B 379 ?   -1.402   -5.785  -41.365   0.00  0 379 B
+ATOM    4832     C  CD2 ?  PHE      B 152 ?    3.302   -2.650  -47.506   0.00  0 152 B
+ATOM    4830     C   CG ?  PHE      B 152 ?    2.056   -2.921  -48.099   0.00  0 152 B
+ATOM    4804     C  CG1 ?  ILE      B 149 ?    1.631   -0.862  -43.016   0.00  0 149 B
+ATOM    6589     O    O ?  VAL      B 374 ?   -6.234   -7.976  -43.607   0.00  0 374 B
+ATOM    4829     C   CB ?  PHE      B 152 ?    0.869   -2.018  -47.836   0.00  0 152 B
+ATOM    6602     C   CA ?  VAL      B 376 ?   -3.370   -2.246  -43.502   0.00  0 376 B
+ATOM    4831     C  CD1 ?  PHE      B 152 ?    1.929   -4.038  -48.948   0.00  0 152 B
+ATOM    4833     C  CE1 ?  PHE      B 152 ?    3.027   -4.870  -49.191   0.00  0 152 B
+# 

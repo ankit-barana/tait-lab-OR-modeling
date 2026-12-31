@@ -1,0 +1,63 @@
+data_pocket31_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket    31:
+0  - Pocket Score                      : 0.0483
+1  - Drug Score                        : 0.0153
+2  - Number of alpha spheres           :    22
+3  - Mean alpha-sphere radius          : 3.7528
+4  - Mean alpha-sphere Solvent Acc.    : 0.6842
+5  - Mean B-factor of pocket residues  : 0.8948
+6  - Hydrophobicity Score              : 53.0000
+7  - Polarity Score                    :     2
+8  - Amino Acid based volume Score     : 4.5000
+9  - Pocket volume (Monte Carlo)       : 276.2863
+10  -Pocket volume (convex hull)       : 10.6869
+11 - Charge Score                      :     1
+12 - Local hydrophobic density Score   : 13.8750
+13 - Number of apolar alpha sphere     :    16
+14 - Proportion of apolar alpha sphere : 0.7273
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    3955     O   OG ?  SER      B 43 ?   19.762   25.971  -31.474  -4.02  0 43 B
+ATOM    3924     N    N ?  ILE      B 40 ?   24.105   25.292  -32.525   0.00  0 40 B
+ATOM    3919     C   CB ?  LYS      B 39 ?   24.331   25.928  -29.414   0.00  0 39 B
+ATOM    3917     C    C ?  LYS      B 39 ?   23.375   24.887  -31.476   0.00  0 39 B
+ATOM    3930     C  CG2 ?  ILE      B 40 ?   24.053   26.227  -36.247   0.00  0 40 B
+ATOM    3927     O    O ?  ILE      B 40 ?   21.807   24.212  -34.857   0.00  0 40 B
+ATOM    3954     C   CB ?  SER      B 43 ?   19.289   25.702  -32.780   0.00  0 43 B
+ATOM    3961     C   CG ?  MET      B 44 ?   20.288   24.296  -38.138   0.00  0 44 B
+ATOM    3929     C  CG1 ?  ILE      B 40 ?   24.932   27.593  -34.309   0.00  0 40 B
+ATOM    3988     C  CG2 ?  VAL      B 47 ?   14.662   26.054  -35.749   0.00  0 47 B
+ATOM    3986     C   CB ?  VAL      B 47 ?   14.344   24.915  -36.728   0.00  0 47 B
+ATOM    3987     C  CG1 ?  VAL      B 47 ?   13.614   25.543  -37.921   0.00  0 47 B
+ATOM    3994     C   CG ?  LEU      B 48 ?   15.289   20.750  -40.009   0.00  0 48 B
+ATOM    3963     C   CE ?  MET      B 44 ?   20.421   23.377  -40.783   0.00  0 44 B
+ATOM    3996     C  CD2 ?  LEU      B 48 ?   14.652   21.043  -41.362   0.00  0 48 B
+ATOM    3925     C   CA ?  ILE      B 40 ?   23.528   25.532  -33.855   0.00  0 40 B
+ATOM    3959     O    O ?  MET      B 44 ?   16.608   21.999  -37.136  -1.07  0 44 B
+ATOM    3957     C   CA ?  MET      B 44 ?   18.563   23.247  -36.594   0.00  0 44 B
+ATOM    3953     O    O ?  SER      B 43 ?   16.993   24.096  -34.453  -1.07  0 43 B
+ATOM    3952     C    C ?  SER      B 43 ?   18.201   24.012  -34.275   0.00  0 43 B
+ATOM    3956     N    N ?  MET      B 44 ?   19.038   23.640  -35.264   0.00  0 44 B
+# 

@@ -1,0 +1,55 @@
+data_pocket120_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket   120:
+0  - Pocket Score                      : -0.0631
+1  - Drug Score                        : 0.0001
+2  - Number of alpha spheres           :    19
+3  - Mean alpha-sphere radius          : 4.1487
+4  - Mean alpha-sphere Solvent Acc.    : 0.4932
+5  - Mean B-factor of pocket residues  : 0.5478
+6  - Hydrophobicity Score              : 8.1429
+7  - Polarity Score                    :     6
+8  - Amino Acid based volume Score     : 4.5714
+9  - Pocket volume (Monte Carlo)       : 209.5124
+10  -Pocket volume (convex hull)       : 3.9013
+11 - Charge Score                      :    -1
+12 - Local hydrophobic density Score   : 6.0000
+13 - Number of apolar alpha sphere     :     7
+14 - Proportion of apolar alpha sphere : 0.3684
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    2537     N   NZ ?  LYS      A 314 ?  -32.194  -17.668  -27.723   0.00  0 314 A
+ATOM    3580     C   CG ?  GLU      A 444 ?  -28.077  -10.837  -27.100   0.00  0 444 A
+ATOM    3609     O  OE2 ?  GLU      A 447 ?  -30.425  -15.183  -30.197  -1.62  0 447 A
+ATOM    3582     O  OE1 ?  GLU      A 444 ?  -28.546  -10.703  -24.758  -0.81  0 444 A
+ATOM    2516     C  CG1 ?  VAL      A 311 ?  -26.539  -17.302  -21.460   0.00  0 311 A
+ATOM    2514     O    O ?  VAL      A 311 ?  -27.627  -19.685  -23.348   0.00  0 311 A
+ATOM    3545     N  NE2 ?  GLN      A 440 ?  -26.914  -13.217  -22.166   0.00  0 440 A
+ATOM    2524     C  CG2 ?  THR      A 312 ?  -24.796  -17.321  -26.032   0.00  0 312 A
+ATOM    2536     C   CE ?  LYS      A 314 ?  -31.854  -18.681  -26.675   0.00  0 314 A
+ATOM    3571     C  CE1 ?  TYR      A 443 ?  -27.006  -16.359  -29.009   0.00  0 443 A
+ATOM    3569     C  CD1 ?  TYR      A 443 ?  -26.176  -15.277  -28.674   0.00  0 443 A
+ATOM    2519     C   CA ?  THR      A 312 ?  -26.085  -19.461  -25.658   0.00  0 312 A
+ATOM    3542     C   CG ?  GLN      A 440 ?  -25.166  -12.449  -23.669   0.00  0 440 A
+# 

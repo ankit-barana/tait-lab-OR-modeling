@@ -1,0 +1,72 @@
+data_pocket30_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket    30:
+0  - Pocket Score                      : 0.0483
+1  - Drug Score                        : 0.0159
+2  - Number of alpha spheres           :    51
+3  - Mean alpha-sphere radius          : 3.6893
+4  - Mean alpha-sphere Solvent Acc.    : 0.4148
+5  - Mean B-factor of pocket residues  : 0.6624
+6  - Hydrophobicity Score              : 29.1667
+7  - Polarity Score                    :     6
+8  - Amino Acid based volume Score     : 4.0833
+9  - Pocket volume (Monte Carlo)       : 290.0670
+10  -Pocket volume (convex hull)       : 32.4951
+11 - Charge Score                      :     0
+12 - Local hydrophobic density Score   : 21.4783
+13 - Number of apolar alpha sphere     :    23
+14 - Proportion of apolar alpha sphere : 0.4510
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    8300     O   OG ?  SER      C 116 ?   17.216   24.705   12.127  -1.07  0 116 C
+ATOM    8323     N  NH1 ?  ARG      C 119 ?   20.043   27.302    6.650  -1.09  0 119 C
+ATOM    8299     C   CB ?  SER      C 116 ?   17.797   25.490   13.149   0.00  0 116 C
+ATOM    9445     C   CB ?  LEU      C 258 ?   23.690   26.471    9.034   0.00  0 258 C
+ATOM    8293     O  OE1 ?  GLU      C 115 ?   22.595   31.363   12.307  -0.40  0 115 C
+ATOM    9443     C    C ?  LEU      C 258 ?   23.904   28.802    8.052   0.00  0 258 C
+ATOM    9444     O    O ?  LEU      C 258 ?   23.008   29.135    7.278  -1.07  0 258 C
+ATOM    9473     O   OG ?  SER      C 262 ?   21.259   32.577    7.061  -3.35  0 262 C
+ATOM    9450     C   CA ?  SER      C 259 ?   24.047   31.071    8.976   0.00  0 259 C
+ATOM    8320     C   CD ?  ARG      C 119 ?   17.990   28.815    8.000   0.00  0 119 C
+ATOM    8318     C   CB ?  ARG      C 119 ?   16.480   29.727    9.799   0.00  0 119 C
+ATOM    9447     C  CD1 ?  LEU      C 258 ?   23.320   24.120    9.837   0.00  0 258 C
+ATOM    9448     C  CD2 ?  LEU      C 258 ?   22.542   24.744    7.577   0.00  0 258 C
+ATOM    8334     C  CE2 ?  TYR      C 120 ?   15.676   24.485    8.954   0.00  0 120 C
+ATOM    8336     O   OH ?  TYR      C 120 ?   16.436   23.402    6.949  -5.36  0 120 C
+ATOM    8296     C   CA ?  SER      C 116 ?   17.424   26.965   12.972   0.00  0 116 C
+ATOM    9245     O    O ?  GLY      C 232 ?   19.947   20.041   10.901  -1.48  0 232 C
+ATOM    9276     C   CG ?  PRO      C 236 ?   22.962   20.422   13.377   0.00  0 236 C
+ATOM    9252     C  CG2 ?  ILE      C 233 ?   17.720   21.891   14.346   0.00  0 233 C
+ATOM    9421     C  CE1 ?  PHE      C 255 ?   23.542   23.986   15.694   0.00  0 255 C
+ATOM    8291     C   CG ?  GLU      C 115 ?   20.707   30.674   13.598   0.00  0 115 C
+ATOM    8292     C   CD ?  GLU      C 115 ?   22.216   30.707   13.301   0.00  0 115 C
+ATOM    8289     O    O ?  GLU      C 115 ?   17.482   29.731   13.082  -2.14  0 115 C
+ATOM    9243     C   CA ?  GLY      C 232 ?   17.900   20.246    9.683   0.00  0 232 C
+ATOM    9419     C  CD1 ?  PHE      C 255 ?   24.168   25.083   15.078   0.00  0 255 C
+ATOM    9416     O    O ?  PHE      C 255 ?   25.731   28.075   11.690   0.00  0 255 C
+ATOM    8294     O  OE2 ?  GLU      C 115 ?   23.002   30.075   14.046  -3.21  0 115 C
+ATOM    8265     O    O ?  LEU      C 112 ?   21.391   25.309   17.948  -4.29  0 112 C
+ATOM    8295     N    N ?  SER      C 116 ?   18.133   27.780   13.962  -1.09  0 116 C
+ATOM    8290     C   CB ?  GLU      C 115 ?   20.333   29.882   14.864   0.00  0 115 C
+# 

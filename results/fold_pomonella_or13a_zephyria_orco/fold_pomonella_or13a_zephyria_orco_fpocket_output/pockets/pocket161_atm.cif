@@ -1,0 +1,119 @@
+data_pocket161_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket   161:
+0  - Pocket Score                      : -0.1361
+1  - Drug Score                        : 0.0006
+2  - Number of alpha spheres           :   120
+3  - Mean alpha-sphere radius          : 3.9197
+4  - Mean alpha-sphere Solvent Acc.    : 0.5038
+5  - Mean B-factor of pocket residues  : 0.4642
+6  - Hydrophobicity Score              : 22.1429
+7  - Polarity Score                    :    11
+8  - Amino Acid based volume Score     : 4.0952
+9  - Pocket volume (Monte Carlo)       : 1351.3586
+10  -Pocket volume (convex hull)       : 894.8785
+11 - Charge Score                      :     1
+12 - Local hydrophobic density Score   : 19.8400
+13 - Number of apolar alpha sphere     :    50
+14 - Proportion of apolar alpha sphere : 0.4167
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    5637     O  OD1 ?  ASN      B 250 ?   41.610  -17.926    7.020   0.00  0 250 B
+ATOM    5609     C  CE1 ?  TYR      B 247 ?   38.860  -23.753   12.903   0.00  0 247 B
+ATOM    5636     C   CG ?  ASN      B 250 ?   41.491  -18.951    6.380   0.00  0 250 B
+ATOM    5612     O   OH ?  TYR      B 247 ?   41.123  -23.910   13.741   0.00  0 247 B
+ATOM    5638     N  ND2 ?  ASN      B 250 ?   42.550  -19.679    6.105   0.00  0 250 B
+ATOM    5581     O    O ?  LEU      B 244 ?   36.271  -18.230   17.087  -1.88  0 244 B
+ATOM    5585     C  CD2 ?  LEU      B 244 ?   39.107  -15.350   15.639   0.00  0 244 B
+ATOM    5610     C  CE2 ?  TYR      B 247 ?   39.382  -23.132   15.211   0.00  0 247 B
+ATOM    5608     C  CD2 ?  TYR      B 247 ?   38.029  -22.832   15.429   0.00  0 247 B
+ATOM    5631     N    N ?  ASN      B 250 ?   37.975  -19.801    6.861  -2.19  0 250 B
+ATOM    6144     C   CG ?  GLN      B 317 ?   39.097   -8.344   14.615   0.00  0 317 B
+ATOM    5556     O    O ?  LEU      B 240 ?   34.338   -9.185   12.275  -4.69  0 240 B
+ATOM    6140     C   CA ?  GLN      B 317 ?   38.458   -5.878   14.418   0.00  0 317 B
+ATOM    5560     C  CD2 ?  LEU      B 240 ?   36.389   -8.586    8.361   0.00  0 240 B
+ATOM    6143     C   CB ?  GLN      B 317 ?   38.117   -7.239   15.038   0.00  0 317 B
+ATOM    5644     O   OG ?  SER      B 251 ?   39.245  -13.907    6.441   0.00  0 251 B
+ATOM    4519     C  CD2 ?  LEU      B 112 ?   38.892   -7.079    3.623   0.00  0 112 B
+ATOM    5649     C   CB ?  ALA      B 252 ?   41.333  -15.589    2.308   0.00  0 252 B
+ATOM    5646     C   CA ?  ALA      B 252 ?   39.823  -15.342    2.239   0.00  0 252 B
+ATOM    6142     O    O ?  GLN      B 317 ?   36.611   -4.698   13.496  -1.07  0 317 B
+ATOM    5645     N    N ?  ALA      B 252 ?   39.292  -15.423    3.597  -1.09  0 252 B
+ATOM    6169     C   CB ?  MET      B 320 ?   38.072   -4.219   10.438   0.00  0 320 B
+ATOM    6171     S   SD ?  MET      B 320 ?   40.058   -5.768    9.266   0.00  0 320 B
+ATOM    5635     C   CB ?  ASN      B 250 ?   40.149  -19.447    5.859   0.00  0 250 B
+ATOM    5617     C   CB ?  ARG      B 248 ?   33.614  -18.241   10.841   0.00  0 248 B
+ATOM    5550     C   CD ?  GLU      B 239 ?   30.886  -14.913    6.053   0.00  0 239 B
+ATOM    5552     O  OE2 ?  GLU      B 239 ?   31.887  -14.580    5.382  -3.21  0 239 B
+ATOM    5627     O    O ?  PRO      B 249 ?   36.262  -18.478    7.456  -0.40  0 249 B
+ATOM    5613     N    N ?  ARG      B 248 ?   34.631  -19.926   12.359  -1.09  0 248 B
+ATOM    5616     O    O ?  ARG      B 248 ?   36.493  -19.631   10.340   0.00  0 248 B
+ATOM    5602     C   CA ?  TYR      B 247 ?   35.152  -21.283   14.321   0.00  0 247 B
+ATOM    5606     C   CG ?  TYR      B 247 ?   37.085  -22.987   14.396   0.00  0 247 B
+ATOM    5607     C  CD1 ?  TYR      B 247 ?   37.507  -23.446   13.135   0.00  0 247 B
+ATOM    5611     C   CZ ?  TYR      B 247 ?   39.797  -23.601   13.948   0.00  0 247 B
+ATOM    5625     C   CA ?  PRO      B 249 ?   36.067  -20.852    7.886   0.00  0 249 B
+ATOM    5570     O    O ?  ALA      B 242 ?   33.742  -12.467   15.037  -4.69  0 242 B
+ATOM    5547     O    O ?  GLU      B 239 ?   33.009  -12.302   10.617  -4.02  0 239 B
+ATOM    5548     C   CB ?  GLU      B 239 ?   31.667  -13.162    7.764   0.00  0 239 B
+ATOM    5549     C   CG ?  GLU      B 239 ?   30.604  -14.200    7.374   0.00  0 239 B
+ATOM    5629     C   CG ?  PRO      B 249 ?   33.905  -21.126    6.871   0.00  0 249 B
+ATOM    5551     O  OE1 ?  GLU      B 239 ?   30.080  -15.801    5.691  -7.50  0 239 B
+ATOM    5662     C  CD2 ?  LEU      B 254 ?   31.596  -17.122    2.500   0.00  0 254 B
+ATOM    5520     N   NZ ?  LYS      B 235 ?   26.614  -17.526    3.096   0.00  0 235 B
+ATOM    5618     C   CG ?  ARG      B 248 ?   32.200  -18.177   11.442   0.00  0 248 B
+ATOM    6930     C  CE1 ?  HIS      B 417 ?   25.785  -17.670    7.556   0.00  0 417 B
+ATOM    5630     C   CD ?  PRO      B 249 ?   33.721  -20.870    8.359   0.00  0 249 B
+ATOM    6931     N  NE2 ?  HIS      B 417 ?   25.140  -18.418    8.456   0.00  0 417 B
+ATOM    5620     N   NE ?  ARG      B 248 ?   30.154  -16.781   11.614   0.00  0 248 B
+ATOM    5519     C   CE ?  LYS      B 235 ?   27.023  -16.357    3.906   0.00  0 235 B
+ATOM    5623     N  NH2 ?  ARG      B 248 ?   28.053  -15.928   11.736   0.00  0 248 B
+ATOM    6965     O  OD2 ?  ASP      B 420 ?   26.546  -17.312   13.616   0.00  0 420 B
+ATOM    6929     C  CD2 ?  HIS      B 417 ?   24.931  -17.621    9.571   0.00  0 417 B
+ATOM    5598     C   CB ?  THR      B 246 ?   31.180  -18.869   15.803   0.00  0 246 B
+ATOM    5619     C   CD ?  ARG      B 248 ?   31.545  -16.835   11.131   0.00  0 248 B
+ATOM    5571     C   CB ?  ALA      B 242 ?   31.336  -13.724   13.353   0.00  0 242 B
+ATOM    5579     C   CA ?  LEU      B 244 ?   36.252  -15.846   17.148   0.00  0 244 B
+ATOM    5670     C  CD2 ?  PHE      B 255 ?   36.405  -11.886    1.427   0.00  0 255 B
+ATOM    5672     C  CE2 ?  PHE      B 255 ?   35.864  -10.949    2.326   0.00  0 255 B
+ATOM    5632     C   CA ?  ASN      B 250 ?   38.924  -18.755    6.504   0.00  0 250 B
+ATOM    5524     O    O ?  PRO      B 236 ?   31.972   -9.851    6.388  -2.14  0 236 B
+ATOM    5558     C   CG ?  LEU      B 240 ?   34.914   -8.503    7.970   0.00  0 240 B
+ATOM    5553     N    N ?  LEU      B 240 ?   32.793  -10.490    9.309   0.00  0 240 B
+ATOM    5643     C   CB ?  SER      B 251 ?   37.857  -14.042    6.159   0.00  0 251 B
+ATOM    5642     O    O ?  SER      B 251 ?   37.217  -14.786    3.037   0.00  0 251 B
+ATOM    5546     C    C ?  GLU      B 239 ?   32.447  -11.722    9.693   0.00  0 239 B
+ATOM    5554     C   CA ?  LEU      B 240 ?   33.813   -9.688    9.991   0.00  0 240 B
+ATOM    5621     C   CZ ?  ARG      B 248 ?   29.254  -15.884   11.259   0.00  0 248 B
+ATOM    6928     N  ND1 ?  HIS      B 417 ?   26.006  -16.448    8.052   0.00  0 417 B
+ATOM    5661     C  CD1 ?  LEU      B 254 ?   33.244  -17.223    4.389   0.00  0 254 B
+ATOM    5660     C   CG ?  LEU      B 254 ?   33.065  -17.285    2.882   0.00  0 254 B
+ATOM    5639     N    N ?  SER      B 251 ?   38.244  -16.452    6.040  -1.51  0 251 B
+ATOM    5597     O    O ?  THR      B 246 ?   33.858  -18.759   14.603  -2.14  0 246 B
+ATOM    6147     N  NE2 ?  GLN      B 317 ?   38.941  -10.769   14.916   0.00  0 317 B
+ATOM    5583     C   CG ?  LEU      B 244 ?   38.443  -14.543   16.763   0.00  0 244 B
+ATOM    5640     C   CA ?  SER      B 251 ?   37.588  -15.324    5.360   0.00  0 251 B
+ATOM    5575     O    O ?  SER      B 243 ?   33.503  -15.719   16.506   0.00  0 243 B
+ATOM    5641     C    C ?  SER      B 251 ?   38.026  -15.128    3.901   0.00  0 251 B
+# 

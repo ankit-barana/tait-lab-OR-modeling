@@ -1,0 +1,119 @@
+data_pocket179_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket   179:
+0  - Pocket Score                      : -0.2091
+1  - Drug Score                        : 0.0002
+2  - Number of alpha spheres           :   125
+3  - Mean alpha-sphere radius          : 3.8877
+4  - Mean alpha-sphere Solvent Acc.    : 0.4484
+5  - Mean B-factor of pocket residues  : 0.5896
+6  - Hydrophobicity Score              : -6.6087
+7  - Polarity Score                    :    17
+8  - Amino Acid based volume Score     : 3.6522
+9  - Pocket volume (Monte Carlo)       : 1388.3428
+10  -Pocket volume (convex hull)       : 670.6812
+11 - Charge Score                      :    -1
+12 - Local hydrophobic density Score   : 9.5789
+13 - Number of apolar alpha sphere     :    19
+14 - Proportion of apolar alpha sphere : 0.1520
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    13077    O   OG ?  SER      D 243 ?   16.651    8.898   35.793  -7.50  0 243 D
+ATOM    13099    O  OG1 ?  THR      D 246 ?   13.842   11.990   35.976  -1.07  0 246 D
+ATOM    13100    C  CG2 ?  THR      D 246 ?   14.870   13.931   35.119   0.00  0 246 D
+ATOM    14464    O  OD1 ?  ASP      D 420 ?   14.188   12.239   30.358  -6.43  0 420 D
+ATOM    9936     C   CD ?  ARG      C 322 ?   20.026   11.787   29.518   0.00  0 322 C
+ATOM    9914     C   CE ?  MET      C 319 ?   23.067   15.540   34.918   0.00  0 319 C
+ATOM    9912     C   CG ?  MET      C 319 ?   23.343   15.674   32.171   0.00  0 319 C
+ATOM    9966     C   CD ?  LYS      C 326 ?   13.341   16.912   28.183   0.00  0 326 C
+ATOM    9968     N   NZ ?  LYS      C 326 ?   12.227   17.337   30.358  -6.31  0 326 C
+ATOM    9934     C   CB ?  ARG      C 322 ?   19.588   13.643   27.891   0.00  0 322 C
+ATOM    9908     C   CA ?  MET      C 319 ?   23.140   15.628   29.634   0.00  0 319 C
+ATOM    9910     O    O ?  MET      C 319 ?   21.587   16.789   28.237  -3.21  0 319 C
+ATOM    9940     N  NH2 ?  ARG      C 322 ?   21.236    8.520   30.571   0.00  0 322 C
+ATOM    9834     N  ND2 ?  ASN      C 309 ?   27.384    6.972   28.075  -0.17  0 309 C
+ATOM    10739    C   CB ?  GLU      C 424 ?   21.605    7.576   24.632   0.00  0 424 C
+ATOM    10743    O  OE2 ?  GLU      C 424 ?   21.631    9.410   26.820  -2.14  0 424 C
+ATOM    13089    O    O ?  ASP      D 245 ?   16.676   14.320   39.199   0.00  0 245 D
+ATOM    13090    C   CB ?  ASP      D 245 ?   18.657   11.819   38.779   0.00  0 245 D
+ATOM    13088    C    C ?  ASP      D 245 ?   16.520   13.134   38.913   0.00  0 245 D
+ATOM    13094    N    N ?  THR      D 246 ?   15.598   12.765   38.032   0.00  0 246 D
+ATOM    13589    C   CB ?  PRO      D 310 ?   23.402    1.356   34.002   0.00  0 310 D
+ATOM    9833     O  OD1 ?  ASN      C 309 ?   28.401    5.072   27.719   0.00  0 309 C
+ATOM    9832     C   CG ?  ASN      C 309 ?   28.402    6.165   28.256   0.00  0 309 C
+ATOM    9841     C   CD ?  PRO      C 310 ?   29.825    2.855   28.603   0.00  0 310 C
+ATOM    9849     N  ND2 ?  ASN      C 311 ?   27.113    5.377   24.646  -2.19  0 311 C
+ATOM    10735    N    N ?  GLU      C 424 ?   22.551    5.813   23.250  -1.09  0 424 C
+ATOM    9872     O    O ?  ARG      C 315 ?   26.507   14.487   31.363   0.00  0 315 C
+ATOM    9906     O  OE2 ?  GLU      C 318 ?   26.078    9.866   30.765   0.00  0 318 C
+ATOM    9874     C   CG ?  ARG      C 315 ?   27.112   12.875   34.192   0.00  0 315 C
+ATOM    9902     C   CB ?  GLU      C 318 ?   25.524   11.877   28.994   0.00  0 318 C
+ATOM    14483    O  OE1 ?  GLU      D 423 ?   19.475    2.366   27.353   0.00  0 423 D
+ATOM    10740    C   CG ?  GLU      C 424 ?   20.318    8.149   25.237   0.00  0 424 C
+ATOM    14507    N   NZ ?  LYS      D 426 ?   17.551    5.704   27.316  -3.28  0 426 D
+ATOM    13588    O    O ?  PRO      D 310 ?   22.022    4.087   35.008   0.00  0 310 D
+ATOM    9819     O    O ?  GLY      C 307 ?   31.807    6.832   33.367  -1.48  0 307 C
+ATOM    9831     C   CB ?  ASN      C 309 ?   29.553    6.676   29.119   0.00  0 309 C
+ATOM    14469    O    O ?  GLY      D 421 ?   15.105    5.042   30.354   0.00  0 421 D
+ATOM    14449    O    O ?  TYR      D 419 ?   15.416    9.094   28.115  -1.07  0 419 D
+ATOM    14461    O    O ?  ASP      D 420 ?   13.914    7.759   32.184  -2.14  0 420 D
+ATOM    13595    O    O ?  ASN      D 311 ?   17.977    4.861   36.507  -4.29  0 311 D
+ATOM    13091    C   CG ?  ASP      D 245 ?   19.855   11.338   39.605   0.00  0 245 D
+ATOM    13603    O    O ?  GLY      D 312 ?   17.685    4.501   40.549  -1.21  0 312 D
+ATOM    13601    C   CA ?  GLY      D 312 ?   19.409    4.395   38.877   0.00  0 312 D
+ATOM    13092    O  OD1 ?  ASP      D 245 ?   19.751   11.299   40.848  -1.88  0 245 D
+ATOM    10730    C   CB ?  GLU      C 423 ?   24.195    3.058   23.409   0.00  0 423 C
+ATOM    9840     C   CG ?  PRO      C 310 ?   29.419    1.896   27.494   0.00  0 310 C
+ATOM    10731    C   CG ?  GLU      C 423 ?   25.224    1.970   23.054   0.00  0 423 C
+ATOM    14459    C   CA ?  ASP      D 420 ?   13.751    9.337   30.369   0.00  0 420 D
+ATOM    14462    C   CB ?  ASP      D 420 ?   12.908   10.355   31.163   0.00  0 420 D
+ATOM    10742    O  OE1 ?  GLU      C 424 ?   19.686    8.665   27.498  -1.07  0 424 C
+ATOM    9939     N  NH1 ?  ARG      C 322 ?   20.496   10.157   31.919   0.00  0 322 C
+ATOM    9876     N   NE ?  ARG      C 315 ?   25.929   12.464   36.340   0.00  0 315 C
+ATOM    9879     N  NH2 ?  ARG      C 315 ?   24.475   11.976   38.037   0.00  0 315 C
+ATOM    9907     N    N ?  MET      C 319 ?   24.235   14.717   29.293   0.00  0 319 C
+ATOM    9937     N   NE ?  ARG      C 322 ?   20.503   10.407   29.630   0.00  0 322 C
+ATOM    9904     C   CD ?  GLU      C 318 ?   26.701    9.733   29.683   0.00  0 318 C
+ATOM    9938     C   CZ ?  ARG      C 322 ?   20.738    9.706   30.714   0.00  0 322 C
+ATOM    14470    N    N ?  SER      D 422 ?   13.894    3.656   31.651   0.00  0 422 D
+ATOM    13596    C   CB ?  ASN      D 311 ?   18.097    2.605   34.585   0.00  0 311 D
+ATOM    13093    O  OD2 ?  ASP      D 245 ?   20.907   11.067   38.979  -2.14  0 245 D
+ATOM    13600    N    N ?  GLY      D 312 ?   19.671    3.822   37.550   0.00  0 312 D
+ATOM    13594    C    C ?  ASN      D 311 ?   18.948    4.103   36.454   0.00  0 311 D
+ATOM    13086    N    N ?  ASP      D 245 ?   16.634   10.767   39.735   0.00  0 245 D
+ATOM    13082    C   CB ?  LEU      D 244 ?   15.235    8.604   41.875   0.00  0 244 D
+ATOM    13078    N    N ?  LEU      D 244 ?   15.123    8.374   39.443  -1.09  0 244 D
+ATOM    9933     O    O ?  ARG      C 322 ?   17.498   15.138   25.848  -2.14  0 322 C
+ATOM    9942     C   CA ?  SER      C 323 ?   18.404   17.707   26.393   0.00  0 323 C
+ATOM    9941     N    N ?  SER      C 323 ?   19.169   16.469   26.556   0.00  0 323 C
+ATOM    13593    C   CA ?  ASN      D 311 ?   19.294    3.407   35.113   0.00  0 311 D
+ATOM    10741    C   CD ?  GLU      C 424 ?   20.561    8.800   26.611   0.00  0 424 C
+ATOM    14481    C   CG ?  GLU      D 423 ?   19.145    0.665   29.003   0.00  0 423 D
+ATOM    13598    O  OD1 ?  ASN      D 311 ?   18.944    2.599   32.334  -6.17  0 311 D
+ATOM    13590    C   CG ?  PRO      D 310 ?   22.823   -0.040   33.805   0.00  0 310 D
+ATOM    13076    C   CB ?  SER      D 243 ?   16.577    7.724   36.570   0.00  0 243 D
+ATOM    9932     C    C ?  ARG      C 322 ?   18.649   15.269   26.254   0.00  0 322 C
+ATOM    13072    N    N ?  SER      D 243 ?   14.177    7.439   36.087   0.00  0 243 D
+ATOM    13064    O    O ?  SER      D 241 ?   12.671    4.448   34.479  -1.07  0 241 D
+# 

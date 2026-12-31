@@ -1,0 +1,28 @@
+              _             
+             (_)            
+   __ _ _ __  _ _ __   __ _ 
+  / _` | '_ \| | '_ \ / _` |
+ | (_| | | | | | | | | (_| |
+  \__, |_| |_|_|_| |_|\__,_|
+   __/ |                    
+  |___/                     
+
+gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.
+gnina is based on smina and AutoDock Vina.
+Please cite appropriately.
+
+Commandline: /usr/local/bin/gnina --no_gpu -r receptors/pdbs/fold_pomonella_or13a_zephyria_orco_H.pdb -l ligands/protonated_sdfs/citral_H.sdf --autobox_ligand results/fold_pomonella_or13a_zephyria_orco/fold_pomonella_or13a_zephyria_orco_fpocket_output/or_only_pockets/pocket2_vert.pqr --cpu 4 -o results/fold_pomonella_or13a_zephyria_orco/fold_pomonella_or13a_zephyria_orco_gnina_output/fold_pomonella_or13a_zephyria_orco_citral.sdf.gz --log results/fold_pomonella_or13a_zephyria_orco/fold_pomonella_or13a_zephyria_orco_gnina_output/fold_pomonella_or13a_zephyria_orco_citral.log
+Using random seed: 1798495213
+
+mode |  affinity  |  intramol  |    CNN     |   CNN
+     | (kcal/mol) | (kcal/mol) | pose score | affinity
+-----+------------+------------+------------+----------
+    1       11.14        0.05       0.6679      4.036
+    2        8.50        0.25       0.5789      4.156
+    3       -1.84        0.53       0.4581      4.394
+    4       17.72        0.00       0.4439      3.780
+    5        1.98        0.70       0.4297      4.186
+    6       -1.77        0.32       0.4139      4.219
+    7       15.03        1.27       0.3981      4.073
+    8        1.44        0.05       0.3662      4.074
+    9        0.92       -0.24       0.3562      4.004

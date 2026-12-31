@@ -1,0 +1,56 @@
+data_pocket100_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket   100:
+0  - Pocket Score                      : -0.0368
+1  - Drug Score                        : 0.0001
+2  - Number of alpha spheres           :    18
+3  - Mean alpha-sphere radius          : 4.0208
+4  - Mean alpha-sphere Solvent Acc.    : 0.4538
+5  - Mean B-factor of pocket residues  : 0.8330
+6  - Hydrophobicity Score              : 27.6000
+7  - Polarity Score                    :     6
+8  - Amino Acid based volume Score     : 3.6000
+9  - Pocket volume (Monte Carlo)       : 232.0324
+10  -Pocket volume (convex hull)       : 1.9679
+11 - Charge Score                      :     0
+12 - Local hydrophobic density Score   : 0.0000
+13 - Number of apolar alpha sphere     :     1
+14 - Proportion of apolar alpha sphere : 0.0556
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    2226     O   OG ?  SER      A 275 ?   17.702  -16.728    5.596  -1.48  0 275 A
+ATOM    6913     O    O ?  SER      B 415 ?   21.627  -14.935    5.768  -4.02  0 415 B
+ATOM    6957     O   OH ?  TYR      B 419 ?   22.411  -18.262   11.000  -2.95  0 419 B
+ATOM    6931     N  NE2 ?  HIS      B 417 ?   25.140  -18.418    8.456   0.00  0 417 B
+ATOM    2225     C   CB ?  SER      A 275 ?   17.001  -17.194    6.728   0.00  0 275 A
+ATOM    6919     O    O ?  CYS      B 416 ?   22.013  -13.450    8.881  -1.07  0 416 B
+ATOM    6901     O    O ?  TYR      B 414 ?   18.847  -12.928    8.005  -1.07  0 414 B
+ATOM    2233     C  CG2 ?  VAL      A 276 ?   17.695  -22.270    5.727   0.00  0 276 A
+ATOM    2201     C   CB ?  ALA      A 272 ?   19.261  -20.359   11.208   0.00  0 272 A
+ATOM    6954     C  CE1 ?  TYR      B 419 ?   21.164  -16.415   11.893   0.00  0 419 B
+ATOM    2195     O    O ?  ALA      A 271 ?   16.160  -17.588   10.274  -1.07  0 271 A
+ATOM    2198     C   CA ?  ALA      A 272 ?   18.157  -19.493   10.583   0.00  0 272 A
+ATOM    2200     O    O ?  ALA      A 272 ?   17.180  -20.341    8.547  -1.07  0 272 A
+ATOM    2260     O  OD2 ?  ASP      A 279 ?   17.848  -18.419    2.182  -0.81  0 279 A
+# 

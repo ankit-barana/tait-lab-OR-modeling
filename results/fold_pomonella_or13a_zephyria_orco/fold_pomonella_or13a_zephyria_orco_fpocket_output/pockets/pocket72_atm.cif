@@ -1,0 +1,60 @@
+data_pocket72_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket    72:
+0  - Pocket Score                      : -0.0151
+1  - Drug Score                        : 0.0002
+2  - Number of alpha spheres           :    17
+3  - Mean alpha-sphere radius          : 3.8270
+4  - Mean alpha-sphere Solvent Acc.    : 0.6082
+5  - Mean B-factor of pocket residues  : 0.7516
+6  - Hydrophobicity Score              : 28.2500
+7  - Polarity Score                    :     5
+8  - Amino Acid based volume Score     : 4.6250
+9  - Pocket volume (Monte Carlo)       : 244.5963
+10  -Pocket volume (convex hull)       : 7.7353
+11 - Charge Score                      :     1
+12 - Local hydrophobic density Score   : 3.0000
+13 - Number of apolar alpha sphere     :     4
+14 - Proportion of apolar alpha sphere : 0.2353
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    4461     C   CB ?  ASN      B 105 ?   32.011   12.558  -10.412   0.00  0 105 B
+ATOM    4470     C   CG ?  GLN      B 106 ?   34.257   13.069   -6.139   0.00  0 106 B
+ATOM    4460     O    O ?  ASN      B 105 ?   34.012   10.593   -8.879  -6.83  0 105 B
+ATOM    4473     N  NE2 ?  GLN      B 106 ?   35.516   15.115   -5.692   0.00  0 106 B
+ATOM    3664     C  CD1 ?  TYR      B 6 ?   33.524   12.984  -19.708   0.00  0 6 B
+ATOM    3859     C  CE1 ?  PHE      B 30 ?   29.362   15.429  -17.922   0.00  0 30 B
+ATOM    3695     C  CG2 ?  VAL      B 10 ?   29.128   11.937  -16.884   0.00  0 10 B
+ATOM    4433     O  OD1 ?  ASN      B 102 ?   29.425   15.008  -14.429  -3.62  0 102 B
+ATOM    3674     C   CB ?  VAL      B 7 ?   35.229   10.060  -13.550   0.00  0 7 B
+ATOM    3676     C  CG2 ?  VAL      B 7 ?   36.493   10.813  -13.995   0.00  0 7 B
+ATOM    3670     N    N ?  VAL      B 7 ?   34.531   10.072  -15.938  -0.42  0 7 B
+ATOM    4464     N  ND2 ?  ASN      B 105 ?   31.374   14.019  -12.225   0.00  0 105 B
+ATOM    3652     O    O ?  LYS      B 5 ?   37.654   11.758  -17.589   0.00  0 5 B
+ATOM    3659     C   CA ?  TYR      B 6 ?   35.146   10.720  -18.180   0.00  0 6 B
+ATOM    3673     O    O ?  VAL      B 7 ?   32.164    9.722  -14.660   0.00  0 7 B
+ATOM    3693     C   CB ?  VAL      B 10 ?   29.991   10.973  -17.709   0.00  0 10 B
+ATOM    4462     C   CG ?  ASN      B 105 ?   31.433   12.771  -11.802   0.00  0 105 B
+ATOM    4463     O  OD1 ?  ASN      B 105 ?   31.057   11.872  -12.520   0.00  0 105 B
+# 

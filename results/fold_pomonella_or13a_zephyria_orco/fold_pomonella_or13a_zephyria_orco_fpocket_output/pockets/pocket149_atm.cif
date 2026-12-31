@@ -1,0 +1,60 @@
+data_pocket149_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket   149:
+0  - Pocket Score                      : -0.1072
+1  - Drug Score                        : 0.0009
+2  - Number of alpha spheres           :    20
+3  - Mean alpha-sphere radius          : 3.9451
+4  - Mean alpha-sphere Solvent Acc.    : 0.5351
+5  - Mean B-factor of pocket residues  : 0.8349
+6  - Hydrophobicity Score              : -4.3750
+7  - Polarity Score                    :     8
+8  - Amino Acid based volume Score     : 4.3750
+9  - Pocket volume (Monte Carlo)       : 248.0741
+10  -Pocket volume (convex hull)       : 10.7582
+11 - Charge Score                      :     2
+12 - Local hydrophobic density Score   : 9.0000
+13 - Number of apolar alpha sphere     :    10
+14 - Proportion of apolar alpha sphere : 0.5000
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    13692    C   CA ?  SER      D 323 ?    5.002   -6.340   36.347   0.00  0 323 D
+ATOM    13716    C   CD ?  LYS      D 326 ?    4.005  -10.973   33.987   0.00  0 326 D
+ATOM    13695    C   CB ?  SER      D 323 ?    4.654   -6.318   37.840   0.00  0 323 D
+ATOM    13694    O    O ?  SER      D 323 ?    3.043   -6.042   34.998  -0.40  0 323 D
+ATOM    11985    C   CB ?  ASN      D 108 ?   -3.803  -10.202   32.738   0.00  0 108 D
+ATOM    11992    O    O ?  SER      D 109 ?   -3.119   -7.942   37.053   0.00  0 109 D
+ATOM    13720    C   CA ?  TYR      D 327 ?    0.275   -6.584   32.363   0.00  0 327 D
+ATOM    13726    C  CD2 ?  TYR      D 327 ?   -2.619   -5.964   33.763   0.00  0 327 D
+ATOM    13719    N    N ?  TYR      D 327 ?    1.710   -6.864   32.429   0.00  0 327 D
+ATOM    13723    C   CB ?  TYR      D 327 ?   -0.123   -5.634   33.495   0.00  0 327 D
+ATOM    13715    C   CG ?  LYS      D 326 ?    3.513  -10.106   32.832   0.00  0 326 D
+ATOM    13717    C   CE ?  LYS      D 326 ?    3.263  -12.309   33.978   0.00  0 326 D
+ATOM    11988    N  ND2 ?  ASN      D 108 ?   -2.704   -8.507   31.408  -1.09  0 108 D
+ATOM    13713    O    O ?  LYS      D 326 ?    1.689   -8.285   30.700   0.00  0 326 D
+ATOM    12002    C  CD2 ?  HIS      D 110 ?    0.565   -5.035   37.559   0.00  0 110 D
+ATOM    13757    C   CG ?  GLU      D 330 ?    0.558  -11.214   29.878   0.00  0 330 D
+ATOM    13760    O  OE2 ?  GLU      D 330 ?   -0.555  -13.051   28.783  -4.29  0 330 D
+ATOM    2946     N  NH2 ?  ARG      A 363 ?    0.688  -15.282   30.546  -0.84  0 363 A
+# 

@@ -1,0 +1,60 @@
+data_pocket18_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket    18:
+0  - Pocket Score                      : 0.0612
+1  - Drug Score                        : 0.0019
+2  - Number of alpha spheres           :    30
+3  - Mean alpha-sphere radius          : 3.7479
+4  - Mean alpha-sphere Solvent Acc.    : 0.5401
+5  - Mean B-factor of pocket residues  : 0.9583
+6  - Hydrophobicity Score              : 15.3750
+7  - Polarity Score                    :     4
+8  - Amino Acid based volume Score     : 4.2500
+9  - Pocket volume (Monte Carlo)       : 101.6344
+10  -Pocket volume (convex hull)       : 2.0357
+11 - Charge Score                      :     0
+12 - Local hydrophobic density Score   : 19.0000
+13 - Number of apolar alpha sphere     :    20
+14 - Proportion of apolar alpha sphere : 0.6667
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    4640     O    O ?  MET      B 128 ?   22.521   -0.296  -22.215   0.00  0 128 B
+ATOM    3704     O    O ?  ASP      B 12 ?   28.187    3.496  -20.577  -3.21  0 12 B
+ATOM    3716     C  CD2 ?  LEU      B 13 ?   24.041    5.044  -19.370   0.00  0 13 B
+ATOM    4639     C    C ?  MET      B 128 ?   23.359   -0.747  -21.437   0.00  0 128 B
+ATOM    3710     C   CA ?  LEU      B 13 ?   26.789    5.960  -20.666   0.00  0 13 B
+ATOM    3736     C   CB ?  ASN      B 16 ?   23.351    6.412  -24.028   0.00  0 16 B
+ATOM    3731     C   CD ?  PRO      B 15 ?   28.475    4.534  -24.336   0.00  0 15 B
+ATOM    3732     N    N ?  ASN      B 16 ?   25.366    6.193  -25.369   0.00  0 16 B
+ATOM    4677     C   CB ?  PHE      B 132 ?   22.093    1.320  -25.140   0.00  0 132 B
+ATOM    5377     O   OG ?  SER      B 218 ?   20.699    3.111  -20.070  -1.07  0 218 B
+ATOM    4641     C   CB ?  MET      B 128 ?   23.924    0.329  -19.244   0.00  0 128 B
+ATOM    4645     N    N ?  ARG      B 129 ?   24.485   -1.318  -21.877   0.00  0 129 B
+ATOM    3729     C   CB ?  PRO      B 15 ?   27.334    3.938  -26.345   0.00  0 15 B
+ATOM    3730     C   CG ?  PRO      B 15 ?   28.409    3.433  -25.390   0.00  0 15 B
+ATOM    4646     C   CA ?  ARG      B 129 ?   24.808   -1.436  -23.310   0.00  0 129 B
+ATOM    4650     C   CG ?  ARG      B 129 ?   27.266   -0.811  -23.164   0.00  0 129 B
+ATOM    4679     C  CD1 ?  PHE      B 132 ?   23.459    1.986  -27.175   0.00  0 132 B
+ATOM    4678     C   CG ?  PHE      B 132 ?   22.485    2.315  -26.211   0.00  0 132 B
+# 

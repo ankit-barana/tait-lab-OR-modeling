@@ -1,0 +1,58 @@
+data_pocket94_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket    94:
+0  - Pocket Score                      : -0.0305
+1  - Drug Score                        : 0.0001
+2  - Number of alpha spheres           :    19
+3  - Mean alpha-sphere radius          : 3.7693
+4  - Mean alpha-sphere Solvent Acc.    : 0.4790
+5  - Mean B-factor of pocket residues  : 0.7202
+6  - Hydrophobicity Score              : 25.1250
+7  - Polarity Score                    :     4
+8  - Amino Acid based volume Score     : 4.3750
+9  - Pocket volume (Monte Carlo)       : 156.1924
+10  -Pocket volume (convex hull)       : 1.9222
+11 - Charge Score                      :    -1
+12 - Local hydrophobic density Score   : 1.0000
+13 - Number of apolar alpha sphere     :     2
+14 - Proportion of apolar alpha sphere : 0.1053
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    11612    O  OD1 ?  ASN      D 63 ?  -46.383  -12.340  -11.783  -3.21  0 63 D
+ATOM    12370    N   NZ ?  LYS      D 157 ?  -48.995  -12.071  -11.592  -3.28  0 157 D
+ATOM    12386    C   CB ?  ALA      D 159 ?  -48.813   -9.259  -16.021   0.00  0 159 D
+ATOM    11601    O    O ?  LEU      D 62 ?  -44.969  -15.600  -13.559  -1.21  0 62 D
+ATOM    11628    O  OD2 ?  ASP      D 65 ?  -44.810  -14.553  -18.779  -2.69  0 65 D
+ATOM    12383    C   CA ?  ALA      D 159 ?  -47.495   -8.519  -16.291   0.00  0 159 D
+ATOM    11625    C   CB ?  ASP      D 65 ?  -43.347  -12.667  -18.687   0.00  0 65 D
+ATOM    12387    N    N ?  PHE      D 160 ?  -46.656   -9.167  -18.491   0.00  0 160 D
+ATOM    12390    O    O ?  PHE      D 160 ?  -47.952  -10.853  -20.485  -2.69  0 160 D
+ATOM    11629    N    N ?  GLU      D 66 ?  -42.038   -9.996  -17.344   0.00  0 66 D
+ATOM    11633    C   CB ?  GLU      D 66 ?  -43.199   -7.901  -16.799   0.00  0 66 D
+ATOM    12374    O    O ?  PHE      D 158 ?  -46.130   -7.872  -13.900   0.00  0 158 D
+ATOM    11607    C   CA ?  ASN      D 63 ?  -43.477  -13.312  -12.885   0.00  0 63 D
+ATOM    11621    N    N ?  ASP      D 65 ?  -41.674  -12.750  -16.896   0.00  0 65 D
+ATOM    11609    O    O ?  ASN      D 63 ?  -41.611  -11.840  -13.322  -1.07  0 63 D
+ATOM    11610    C   CB ?  ASN      D 63 ?  -43.964  -12.283  -11.855   0.00  0 63 D
+# 

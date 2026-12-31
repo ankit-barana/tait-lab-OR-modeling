@@ -1,0 +1,58 @@
+data_pocket64_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket    64:
+0  - Pocket Score                      : -0.0028
+1  - Drug Score                        : 0.0002
+2  - Number of alpha spheres           :    16
+3  - Mean alpha-sphere radius          : 4.0405
+4  - Mean alpha-sphere Solvent Acc.    : 0.5050
+5  - Mean B-factor of pocket residues  : 0.6270
+6  - Hydrophobicity Score              : 13.0000
+7  - Polarity Score                    :     5
+8  - Amino Acid based volume Score     : 4.5714
+9  - Pocket volume (Monte Carlo)       : 283.1946
+10  -Pocket volume (convex hull)       : 11.5772
+11 - Charge Score                      :     1
+12 - Local hydrophobic density Score   : 7.0000
+13 - Number of apolar alpha sphere     :     8
+14 - Proportion of apolar alpha sphere : 0.5000
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    2945     N  NH1 ?  ARG      A 363 ?    2.033  -16.903   31.277   0.00  0 363 A
+ATOM    2912     N  ND2 ?  ASN      A 360 ?    4.916  -17.778   27.629   0.00  0 360 A
+ATOM    1967     C  CG1 ?  ILE      A 242 ?    6.702  -22.181   28.382   0.00  0 242 A
+ATOM    1969     C  CD1 ?  ILE      A 242 ?    5.296  -22.511   27.870   0.00  0 242 A
+ATOM    2942     C   CD ?  ARG      A 363 ?    4.323  -15.105   30.999   0.00  0 363 A
+ATOM    2950     O    O ?  ASP      A 364 ?    8.138  -15.141   35.354  -2.14  0 364 A
+ATOM    13718    N   NZ ?  LYS      D 326 ?    3.790  -13.204   35.034   0.00  0 326 D
+ATOM    2960     C  CG1 ?  ILE      A 365 ?   10.143  -18.086   33.004   0.00  0 365 A
+ATOM    1960     O  OG1 ?  THR      A 241 ?    8.588  -18.627   27.425  -1.07  0 241 A
+ATOM    2956     C   CA ?  ILE      A 365 ?   10.017  -17.190   35.358   0.00  0 365 A
+ATOM    2961     C  CG2 ?  ILE      A 365 ?   10.477  -19.619   35.001   0.00  0 365 A
+ATOM    2940     C   CB ?  ARG      A 363 ?    6.613  -14.099   31.321   0.00  0 363 A
+ATOM    2909     C   CB ?  ASN      A 360 ?    6.317  -15.813   27.757   0.00  0 360 A
+ATOM    2908     O    O ?  ASN      A 360 ?    8.492  -14.122   28.139   0.00  0 360 A
+ATOM    1959     C   CB ?  THR      A 241 ?    9.958  -18.391   27.652   0.00  0 241 A
+ATOM    2962     C  CD1 ?  ILE      A 365 ?   10.863  -18.966   31.992   0.00  0 365 A
+# 

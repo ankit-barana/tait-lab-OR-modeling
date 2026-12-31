@@ -1,0 +1,60 @@
+data_pocket26_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket    26:
+0  - Pocket Score                      : 0.0529
+1  - Drug Score                        : 0.0019
+2  - Number of alpha spheres           :    29
+3  - Mean alpha-sphere radius          : 3.7551
+4  - Mean alpha-sphere Solvent Acc.    : 0.5285
+5  - Mean B-factor of pocket residues  : 0.9561
+6  - Hydrophobicity Score              : 15.3750
+7  - Polarity Score                    :     4
+8  - Amino Acid based volume Score     : 4.2500
+9  - Pocket volume (Monte Carlo)       : 100.6663
+10  -Pocket volume (convex hull)       : 1.6265
+11 - Charge Score                      :     0
+12 - Local hydrophobic density Score   : 19.0000
+13 - Number of apolar alpha sphere     :    20
+14 - Proportion of apolar alpha sphere : 0.6897
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    8427     C   CB ?  PHE      C 132 ?   -2.104   34.748    1.988   0.00  0 132 C
+ATOM    8429     C  CD1 ?  PHE      C 132 ?   -2.860   37.161    2.203   0.00  0 132 C
+ATOM    8400     C   CG ?  ARG      C 129 ?    2.792   36.701    4.754   0.00  0 129 C
+ATOM    8396     C   CA ?  ARG      C 129 ?    2.081   35.212    2.825   0.00  0 129 C
+ATOM    7479     C   CB ?  PRO      C 15 ?   -2.237   39.027    6.161   0.00  0 15 C
+ATOM    7480     C   CG ?  PRO      C 15 ?   -0.942   39.031    6.971   0.00  0 15 C
+ATOM    7481     C   CD ?  PRO      C 15 ?   -1.323   38.246    8.224   0.00  0 15 C
+ATOM    7454     O    O ?  ASP      C 12 ?    0.965   35.245    9.292  -2.14  0 12 C
+ATOM    7486     C   CB ?  ASN      C 16 ?   -5.011   34.600    6.471   0.00  0 16 C
+ATOM    7482     N    N ?  ASN      C 16 ?   -4.482   36.940    6.874  -1.09  0 16 C
+ATOM    8390     O    O ?  MET      C 128 ?    0.618   32.847    2.708  -2.14  0 128 C
+ATOM    8395     N    N ?  ARG      C 129 ?    2.450   33.918    3.425   0.00  0 129 C
+ATOM    8389     C    C ?  MET      C 128 ?    1.683   32.826    3.319   0.00  0 128 C
+ATOM    8391     C   CB ?  MET      C 128 ?    2.038   31.521    5.435   0.00  0 128 C
+ATOM    8428     C   CG ?  PHE      C 132 ?   -3.157   35.785    2.307   0.00  0 132 C
+ATOM    7466     C  CD2 ?  LEU      C 13 ?   -1.637   31.577    8.376   0.00  0 13 C
+ATOM    9127     O   OG ?  SER      C 218 ?   -1.968   29.952    4.819  -1.07  0 218 C
+ATOM    7460     C   CA ?  LEU      C 13 ?   -1.638   34.330    9.943   0.00  0 13 C
+# 

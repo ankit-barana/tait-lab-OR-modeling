@@ -1,0 +1,59 @@
+data_pocket70_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket    70:
+0  - Pocket Score                      : -0.0127
+1  - Drug Score                        : 0.0018
+2  - Number of alpha spheres           :    18
+3  - Mean alpha-sphere radius          : 4.0283
+4  - Mean alpha-sphere Solvent Acc.    : 0.6056
+5  - Mean B-factor of pocket residues  : 0.8522
+6  - Hydrophobicity Score              : 86.2857
+7  - Polarity Score                    :     3
+8  - Amino Acid based volume Score     : 6.1429
+9  - Pocket volume (Monte Carlo)       : 271.7084
+10  -Pocket volume (convex hull)       : 13.0754
+11 - Charge Score                      :     0
+12 - Local hydrophobic density Score   : 15.0000
+13 - Number of apolar alpha sphere     :    16
+14 - Proportion of apolar alpha sphere : 0.8889
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    1633     C   CA ?  PHE      A 200 ?   -2.594  -38.803  -31.645   0.00  0 200 A
+ATOM    485      S   SD ?  MET      A 57 ?    1.085  -37.217  -28.698   0.00  0 57 A
+ATOM    459      O   OH ?  TYR      A 53 ?    3.604  -39.605  -31.293   0.00  0 53 A
+ATOM    1639     C  CD2 ?  PHE      A 200 ?    0.406  -37.811  -32.872   0.00  0 200 A
+ATOM    1605     C  CD2 ?  LEU      A 196 ?   -0.807  -43.493  -36.127   0.00  0 196 A
+ATOM    1630     C  CG1 ?  VAL      A 199 ?   -3.562  -43.265  -30.329   0.00  0 199 A
+ATOM    1636     C   CB ?  PHE      A 200 ?   -2.036  -38.446  -33.026   0.00  0 200 A
+ATOM    1660     C   CG ?  TRP      A 203 ?   -1.058  -39.870  -26.138   0.00  0 203 A
+ATOM    1661     C  CD1 ?  TRP      A 203 ?    0.184  -39.343  -26.128   0.00  0 203 A
+ATOM    427      C  CZ3 ?  TRP      A 50 ?    6.207  -41.554  -26.587   0.00  0 50 A
+ATOM    456      C  CE1 ?  TYR      A 53 ?    4.890  -39.101  -29.319   0.00  0 53 A
+ATOM    428      C  CH2 ?  TRP      A 50 ?    5.074  -41.479  -25.771   0.00  0 50 A
+ATOM    1632     N    N ?  PHE      A 200 ?   -3.600  -39.853  -31.809   0.00  0 200 A
+ATOM    1601     O    O ?  LEU      A 196 ?   -3.602  -40.842  -34.549  -4.29  0 196 A
+ATOM    1659     C   CB ?  TRP      A 203 ?   -2.165  -39.491  -27.073   0.00  0 203 A
+ATOM    458      C   CZ ?  TYR      A 53 ?    4.727  -39.059  -30.717   0.00  0 53 A
+ATOM    1628     O    O ?  VAL      A 199 ?   -3.974  -40.142  -29.611  -1.07  0 199 A
+# 

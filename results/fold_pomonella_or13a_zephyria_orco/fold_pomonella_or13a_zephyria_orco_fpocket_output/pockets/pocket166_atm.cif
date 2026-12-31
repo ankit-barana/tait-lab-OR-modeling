@@ -1,0 +1,113 @@
+data_pocket166_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket   166:
+0  - Pocket Score                      : -0.1503
+1  - Drug Score                        : 0.0014
+2  - Number of alpha spheres           :   116
+3  - Mean alpha-sphere radius          : 3.8947
+4  - Mean alpha-sphere Solvent Acc.    : 0.4995
+5  - Mean B-factor of pocket residues  : 0.4479
+6  - Hydrophobicity Score              : 17.2105
+7  - Polarity Score                    :    11
+8  - Amino Acid based volume Score     : 4.1579
+9  - Pocket volume (Monte Carlo)       : 1173.8855
+10  -Pocket volume (convex hull)       : 707.2224
+11 - Charge Score                      :     1
+12 - Local hydrophobic density Score   : 20.6957
+13 - Number of apolar alpha sphere     :    46
+14 - Proportion of apolar alpha sphere : 0.3966
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    9361     C   CZ ?  TYR      C 247 ?   42.095   17.671   17.650   0.00  0 247 C
+ATOM    9387     O  OD1 ?  ASN      C 250 ?   35.891   23.811   18.212   0.00  0 250 C
+ATOM    9362     O   OH ?  TYR      C 247 ?   42.777   18.687   18.281   0.00  0 247 C
+ATOM    9359     C  CE1 ?  TYR      C 247 ?   41.444   17.909   16.417   0.00  0 247 C
+ATOM    9386     C   CG ?  ASN      C 250 ?   36.347   24.275   17.184   0.00  0 250 C
+ATOM    9388     N  ND2 ?  ASN      C 250 ?   37.289   25.193   17.237   0.00  0 250 C
+ATOM    9335     C  CD2 ?  LEU      C 244 ?   36.075   15.449   22.375   0.00  0 244 C
+ATOM    9897     N  NE2 ?  GLN      C 317 ?   32.194   15.788   24.610   0.00  0 317 C
+ATOM    9320     O    O ?  ALA      C 242 ?   31.171   12.343   20.450  -2.14  0 242 C
+ATOM    9333     C   CG ?  LEU      C 244 ?   35.607   14.133   23.008   0.00  0 244 C
+ATOM    9360     C  CE2 ?  TYR      C 247 ?   42.046   16.391   18.239   0.00  0 247 C
+ATOM    9381     N    N ?  ASN      C 250 ?   35.601   21.688   14.753  -1.51  0 250 C
+ATOM    9385     C   CB ?  ASN      C 250 ?   35.858   23.853   15.807   0.00  0 250 C
+ATOM    9310     C  CD2 ?  LEU      C 240 ?   26.519   19.007   21.157   0.00  0 240 C
+ATOM    9921     S   SD ?  MET      C 320 ?   26.414   20.671   25.598   0.00  0 320 C
+ATOM    9919     C   CB ?  MET      C 320 ?   24.781   18.449   25.940   0.00  0 320 C
+ATOM    9894     C   CG ?  GLN      C 317 ?   30.246   16.052   26.072   0.00  0 317 C
+ATOM    9306     O    O ?  LEU      C 240 ?   27.694   14.706   21.495  -0.40  0 240 C
+ATOM    9394     O   OG ?  SER      C 251 ?   31.347   22.505   18.946   0.00  0 251 C
+ATOM    9393     C   CB ?  SER      C 251 ?   30.711   21.852   17.858   0.00  0 251 C
+ATOM    9370     N   NE ?  ARG      C 248 ?   31.689   12.888   13.849   0.00  0 248 C
+ATOM    10680    C  CE1 ?  HIS      C 417 ?   28.364   13.027    8.776   0.00  0 417 C
+ATOM    9369     C   CD ?  ARG      C 248 ?   32.108   14.175   14.433   0.00  0 248 C
+ATOM    9380     C   CD ?  PRO      C 249 ?   35.211   17.861   12.165   0.00  0 249 C
+ATOM    9350     C  CG2 ?  THR      C 246 ?   35.624    9.088   14.734   0.00  0 246 C
+ATOM    9348     C   CB ?  THR      C 246 ?   35.523   10.473   15.365   0.00  0 246 C
+ATOM    6218     N   NZ ?  LYS      B 326 ?   34.163    8.381    8.239   0.00  0 326 B
+ATOM    10715    O  OD2 ?  ASP      C 420 ?   31.236    8.861   12.452  -4.29  0 420 C
+ATOM    9367     C   CB ?  ARG      C 248 ?   34.011   15.781   14.841   0.00  0 248 C
+ATOM    9325     O    O ?  SER      C 243 ?   34.258   11.176   19.087   0.00  0 243 C
+ATOM    9321     C   CB ?  ALA      C 242 ?   30.338   12.073   17.378   0.00  0 242 C
+ATOM    9411     C  CD1 ?  LEU      C 254 ?   30.268   20.375   12.164   0.00  0 254 C
+ATOM    9302     O  OE2 ?  GLU      C 239 ?   27.897   18.501   13.198  -1.07  0 239 C
+ATOM    9422     C  CE2 ?  PHE      C 255 ?   25.687   23.278   16.596   0.00  0 255 C
+ATOM    9392     O    O ?  SER      C 251 ?   29.692   23.898   15.518  -1.07  0 251 C
+ATOM    9308     C   CG ?  LEU      C 240 ?   25.611   18.333   20.129   0.00  0 240 C
+ATOM    9890     C   CA ?  GLN      C 317 ?   27.943   15.720   27.124   0.00  0 317 C
+ATOM    9893     C   CB ?  GLN      C 317 ?   29.112   15.064   26.376   0.00  0 317 C
+ATOM    9304     C   CA ?  LEU      C 240 ?   26.886   16.115   19.737   0.00  0 240 C
+ATOM    9366     O    O ?  ARG      C 248 ?   36.162   18.074   15.655   0.00  0 248 C
+ATOM    9375     C   CA ?  PRO      C 249 ?   36.024   19.721   13.427   0.00  0 249 C
+ATOM    9363     N    N ?  ARG      C 248 ?   36.411   15.349   15.334  -1.09  0 248 C
+ATOM    9357     C  CD1 ?  TYR      C 247 ?   40.761   16.860   15.778   0.00  0 247 C
+ATOM    9358     C  CD2 ?  TYR      C 247 ?   41.365   15.353   17.593   0.00  0 247 C
+ATOM    9356     C   CG ?  TYR      C 247 ?   40.720   15.579   16.361   0.00  0 247 C
+ATOM    9300     C   CD ?  GLU      C 239 ?   27.966   17.346   12.728   0.00  0 239 C
+ATOM    9412     C  CD2 ?  LEU      C 254 ?   28.671   20.847   10.298   0.00  0 254 C
+ATOM    9379     C   CG ?  PRO      C 249 ?   34.895   19.131   11.389   0.00  0 249 C
+ATOM    9410     C   CG ?  LEU      C 254 ?   29.652   21.459   11.297   0.00  0 254 C
+ATOM    9382     C   CA ?  ASN      C 250 ?   35.048   22.536   15.802   0.00  0 250 C
+ATOM    9331     O    O ?  LEU      C 244 ?   37.744   12.613   19.612  -0.81  0 244 C
+ATOM    9373     N  NH2 ?  ARG      C 248 ?   30.200   11.349   13.095  -1.09  0 248 C
+ATOM    10681    N  NE2 ?  HIS      C 417 ?   28.910   11.932    8.239  -0.17  0 417 C
+ATOM    10679    C  CD2 ?  HIS      C 417 ?   28.682   10.890    9.125   0.00  0 417 C
+ATOM    9368     C   CG ?  ARG      C 248 ?   33.613   14.401   14.284   0.00  0 248 C
+ATOM    9301     O  OE1 ?  GLU      C 239 ?   28.123   17.113   11.503  -2.55  0 239 C
+ATOM    9372     N  NH1 ?  ARG      C 248 ?   29.436   13.297   13.849   0.00  0 248 C
+ATOM    9389     N    N ?  SER      C 251 ?   32.733   22.317   16.562   0.00  0 251 C
+ATOM    9892     O    O ?  GLN      C 317 ?   25.784   15.188   26.284   0.00  0 317 C
+ATOM    9297     O    O ?  GLU      C 239 ?   28.827   15.213   17.911  -2.95  0 239 C
+ATOM    9298     C   CB ?  GLU      C 239 ?   27.663   16.518   15.148   0.00  0 239 C
+ATOM    9296     C    C ?  GLU      C 239 ?   27.719   15.523   17.481   0.00  0 239 C
+ATOM    9299     C   CG ?  GLU      C 239 ?   27.827   16.145   13.668   0.00  0 239 C
+ATOM    9390     C   CA ?  SER      C 251 ?   31.265   22.363   16.517   0.00  0 251 C
+ATOM    9303     N    N ?  LEU      C 240 ?   26.755   15.992   18.279   0.00  0 240 C
+ATOM    9352     C   CA ?  TYR      C 247 ?   38.527   14.292   15.936   0.00  0 247 C
+ATOM    9347     O    O ?  THR      C 246 ?   36.036   13.067   16.586  -2.14  0 246 C
+ATOM    9329     C   CA ?  LEU      C 244 ?   35.842   12.474   21.045   0.00  0 244 C
+ATOM    9377     O    O ?  PRO      C 249 ?   34.026   20.091   14.740  -3.21  0 249 C
+ATOM    9371     C   CZ ?  ARG      C 248 ?   30.447   12.516   13.598   0.00  0 248 C
+ATOM    9274     O    O ?  PRO      C 236 ?   24.631   17.656   16.724   0.00  0 236 C
+# 

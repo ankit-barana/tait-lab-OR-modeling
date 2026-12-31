@@ -1,0 +1,59 @@
+data_pocket67_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket    67:
+0  - Pocket Score                      : -0.0107
+1  - Drug Score                        : 0.0006
+2  - Number of alpha spheres           :    21
+3  - Mean alpha-sphere radius          : 3.8388
+4  - Mean alpha-sphere Solvent Acc.    : 0.4469
+5  - Mean B-factor of pocket residues  : 0.6807
+6  - Hydrophobicity Score              : 30.5714
+7  - Polarity Score                    :     5
+8  - Amino Acid based volume Score     : 5.1429
+9  - Pocket volume (Monte Carlo)       : 226.4069
+10  -Pocket volume (convex hull)       : 3.4862
+11 - Charge Score                      :     2
+12 - Local hydrophobic density Score   : 8.0000
+13 - Number of apolar alpha sphere     :     9
+14 - Proportion of apolar alpha sphere : 0.4286
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    7360     C   CA ?  LYS      B 473 ?  -21.445    0.163  -31.411   0.00  0 473 B
+ATOM    11099    O  OE1 ?  GLN      C 471 ?  -17.368    6.776  -29.372  -2.28  0 471 C
+ATOM    7364     C   CG ?  LYS      B 473 ?  -19.817    0.091  -33.344   0.00  0 473 B
+ATOM    7354     O    O ?  LEU      B 472 ?  -22.747    1.916  -29.651   0.00  0 472 B
+ATOM    7363     C   CB ?  LYS      B 473 ?  -20.089   -0.343  -31.903   0.00  0 473 B
+ATOM    7330     O    O ?  LEU      B 469 ?  -18.285    0.366  -28.843  -1.07  0 469 B
+ATOM    7355     C   CB ?  LEU      B 472 ?  -21.228    2.079  -27.096   0.00  0 472 B
+ATOM    6536     O   OH ?  TYR      B 366 ?  -16.058    7.060  -34.175   0.00  0 366 B
+ATOM    6565     C   CE ?  LYS      B 370 ?  -15.000    4.580  -36.077   0.00  0 370 B
+ATOM    7366     C   CE ?  LYS      B 473 ?  -18.225   -0.148  -35.255   0.00  0 473 B
+ATOM    6534     C  CE2 ?  TYR      B 366 ?  -15.483    5.936  -32.139   0.00  0 366 B
+ATOM    7334     C  CD2 ?  LEU      B 469 ?  -16.147    4.037  -27.167   0.00  0 469 B
+ATOM    11095    O    O ?  GLN      C 471 ?  -21.399    7.017  -28.131  -1.21  0 471 C
+ATOM    6556     O  OG1 ?  THR      B 369 ?  -14.556    1.293  -32.561  -2.14  0 369 B
+ATOM    7365     C   CD ?  LYS      B 473 ?  -18.487   -0.510  -33.796   0.00  0 473 B
+ATOM    6532     C  CD2 ?  TYR      B 366 ?  -14.505    5.537  -31.213   0.00  0 366 B
+ATOM    7331     C   CB ?  LEU      B 469 ?  -15.588    1.607  -27.560   0.00  0 469 B
+# 

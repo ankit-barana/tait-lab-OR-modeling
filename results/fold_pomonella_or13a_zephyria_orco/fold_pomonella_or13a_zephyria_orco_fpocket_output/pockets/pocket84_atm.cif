@@ -1,0 +1,56 @@
+data_pocket84_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket    84:
+0  - Pocket Score                      : -0.0232
+1  - Drug Score                        : 0.0002
+2  - Number of alpha spheres           :    15
+3  - Mean alpha-sphere radius          : 3.8898
+4  - Mean alpha-sphere Solvent Acc.    : 0.7000
+5  - Mean B-factor of pocket residues  : 0.0878
+6  - Hydrophobicity Score              : 34.3333
+7  - Polarity Score                    :     2
+8  - Amino Acid based volume Score     : 4.3333
+9  - Pocket volume (Monte Carlo)       : 127.1495
+10  -Pocket volume (convex hull)       : 0.3164
+11 - Charge Score                      :     0
+12 - Local hydrophobic density Score   : 6.0000
+13 - Number of apolar alpha sphere     :     7
+14 - Proportion of apolar alpha sphere : 0.4667
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    6017     C   CG ?  GLN      B 300 ?   55.377  -12.130   23.339   0.00  0 300 B
+ATOM    6021     N    N ?  THR      B 301 ?   51.656  -13.870   25.397  -1.09  0 301 B
+ATOM    6013     C   CA ?  GLN      B 300 ?   53.132  -13.264   23.629   0.00  0 300 B
+ATOM    6026     O  OG1 ?  THR      B 301 ?   52.025  -14.933   27.902  -0.54  0 301 B
+ATOM    6037     C  CE2 ?  PHE      B 302 ?   53.176   -8.018   24.041   0.00  0 302 B
+ATOM    6024     O    O ?  THR      B 301 ?   51.213  -12.213   28.124  -0.54  0 301 B
+ATOM    6038     C   CZ ?  PHE      B 302 ?   53.662   -6.958   24.832   0.00  0 302 B
+ATOM    6036     C  CE1 ?  PHE      B 302 ?   52.926   -6.536   25.952   0.00  0 302 B
+ATOM    6019     O  OE1 ?  GLN      B 300 ?   55.687   -9.737   23.246  -1.62  0 300 B
+ATOM    6016     C   CB ?  GLN      B 300 ?   53.861  -11.920   23.496   0.00  0 300 B
+ATOM    6018     C   CD ?  GLN      B 300 ?   56.185  -10.835   23.399   0.00  0 300 B
+ATOM    6035     C  CD2 ?  PHE      B 302 ?   51.964   -8.646   24.367   0.00  0 302 B
+ATOM    6034     C  CD1 ?  PHE      B 302 ?   51.715   -7.172   26.277   0.00  0 302 B
+ATOM    6033     C   CG ?  PHE      B 302 ?   51.226   -8.224   25.484   0.00  0 302 B
+# 

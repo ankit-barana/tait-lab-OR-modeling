@@ -1,0 +1,72 @@
+data_pocket112_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket   112:
+0  - Pocket Score                      : -0.0522
+1  - Drug Score                        : 0.0001
+2  - Number of alpha spheres           :    46
+3  - Mean alpha-sphere radius          : 4.0061
+4  - Mean alpha-sphere Solvent Acc.    : 0.4639
+5  - Mean B-factor of pocket residues  : 0.5269
+6  - Hydrophobicity Score              : 18.6429
+7  - Polarity Score                    :     8
+8  - Amino Acid based volume Score     : 4.2857
+9  - Pocket volume (Monte Carlo)       : 645.6594
+10  -Pocket volume (convex hull)       : 112.0001
+11 - Charge Score                      :     2
+12 - Local hydrophobic density Score   : 4.5714
+13 - Number of apolar alpha sphere     :     7
+14 - Proportion of apolar alpha sphere : 0.1522
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    11369    N    N ?  GLY      D 32 ?  -31.510  -19.063   30.391  -4.79  0 32 D
+ATOM    11140    C   CB ?  PRO      D 3 ?  -30.101  -15.956   37.460   0.00  0 3 D
+ATOM    11370    C   CA ?  GLY      D 32 ?  -32.271  -20.052   31.158   0.00  0 32 D
+ATOM    11137    C   CA ?  PRO      D 3 ?  -29.357  -17.276   37.721   0.00  0 3 D
+ATOM    11169    O   OH ?  TYR      D 6 ?  -27.026  -17.906   31.247  -0.40  0 6 D
+ATOM    11143    N    N ?  SER      D 4 ?  -27.213  -17.983   36.842   0.00  0 4 D
+ATOM    11365    O    O ?  THR      D 31 ?  -30.339  -20.581   29.215   0.00  0 31 D
+ATOM    11148    O   OG ?  SER      D 4 ?  -26.065  -19.087   34.565   0.00  0 4 D
+ATOM    11122    O    O ?  MET      D 1 ?  -31.436  -20.605   39.855  -2.95  0 1 D
+ATOM    11130    O    O ?  GLN      D 2 ?  -28.434  -19.548   39.049  -2.28  0 2 D
+ATOM    11346    O    O ?  ASN      D 29 ?  -25.929  -20.910   28.242   0.00  0 29 D
+ATOM    11167    C  CE2 ?  TYR      D 6 ?  -26.422  -15.676   31.930   0.00  0 6 D
+ATOM    11258    N  NH2 ?  ARG      D 18 ?  -31.111  -11.788   32.536  -2.35  0 18 D
+ATOM    11354    O    O ?  PHE      D 30 ?  -27.724  -16.700   29.087   0.00  0 30 D
+ATOM    11146    O    O ?  SER      D 4 ?  -25.484  -16.225   35.280  -1.07  0 4 D
+ATOM    11255    N   NE ?  ARG      D 18 ?  -31.418  -11.780   30.278  -0.42  0 18 D
+ATOM    11295    O   OH ?  TYR      D 22 ?  -36.629  -14.098   28.432  -1.62  0 22 D
+ATOM    11256    C   CZ ?  ARG      D 18 ?  -31.651  -11.260   31.475   0.00  0 18 D
+ATOM    11123    C   CB ?  MET      D 1 ?  -30.330  -23.356   39.333   0.00  0 1 D
+ATOM    11366    C   CB ?  THR      D 31 ?  -30.770  -17.851   27.463   0.00  0 31 D
+ATOM    11363    C   CA ?  THR      D 31 ?  -29.954  -18.259   28.694   0.00  0 31 D
+ATOM    11368    C  CG2 ?  THR      D 31 ?  -30.251  -16.585   26.781   0.00  0 31 D
+ATOM    11253    C   CG ?  ARG      D 18 ?  -31.461  -12.123   27.818   0.00  0 18 D
+ATOM    11373    N    N ?  GLY      D 33 ?  -33.829  -21.917   30.872   0.00  0 33 D
+ATOM    11125    S   SD ?  MET      D 1 ?  -29.726  -25.703   37.927   0.00  0 1 D
+ATOM    11224    C   CE ?  MET      D 14 ?  -28.556  -12.783   29.715   0.00  0 14 D
+ATOM    11283    N   NZ ?  LYS      D 21 ?  -34.765  -18.186   27.359  -1.26  0 21 D
+ATOM    11281    C   CD ?  LYS      D 21 ?  -33.444  -17.433   25.393   0.00  0 21 D
+ATOM    11372    O    O ?  GLY      D 32 ?  -33.668  -20.401   29.220  -0.40  0 32 D
+ATOM    11371    C    C ?  GLY      D 32 ?  -33.312  -20.808   30.325   0.00  0 32 D
+# 

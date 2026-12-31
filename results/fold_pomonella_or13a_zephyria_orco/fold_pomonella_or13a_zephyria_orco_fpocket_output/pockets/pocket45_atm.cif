@@ -1,0 +1,63 @@
+data_pocket45_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket    45:
+0  - Pocket Score                      : 0.0169
+1  - Drug Score                        : 0.0006
+2  - Number of alpha spheres           :    22
+3  - Mean alpha-sphere radius          : 3.9416
+4  - Mean alpha-sphere Solvent Acc.    : 0.6524
+5  - Mean B-factor of pocket residues  : 0.3221
+6  - Hydrophobicity Score              : 12.6667
+7  - Polarity Score                    :     3
+8  - Amino Acid based volume Score     : 3.0000
+9  - Pocket volume (Monte Carlo)       : 349.2097
+10  -Pocket volume (convex hull)       : 13.7229
+11 - Charge Score                      :     1
+12 - Local hydrophobic density Score   : 5.0000
+13 - Number of apolar alpha sphere     :     6
+14 - Proportion of apolar alpha sphere : 0.2727
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    13149    C   CB ?  ALA      D 252 ?   -0.391    9.524   44.909   0.00  0 252 D
+ATOM    13182    C   CZ ?  ARG      D 256 ?   -5.687   11.576   47.009   0.00  0 256 D
+ATOM    13184    N  NH2 ?  ARG      D 256 ?   -5.737   10.731   47.999   0.00  0 256 D
+ATOM    13183    N  NH1 ?  ARG      D 256 ?   -5.495   12.837   47.289   0.00  0 256 D
+ATOM    13181    N   NE ?  ARG      D 256 ?   -5.829   11.152   45.759   0.00  0 256 D
+ATOM    13154    C   CB ?  ALA      D 253 ?   -0.619   14.213   42.173   0.00  0 253 D
+ATOM    13138    N  ND2 ?  ASN      D 250 ?    3.626   13.048   47.017   0.00  0 250 D
+ATOM    13150    N    N ?  ALA      D 253 ?   -0.697   11.806   42.525   0.00  0 253 D
+ATOM    13135    C   CB ?  ASN      D 250 ?    3.495   13.185   44.598   0.00  0 250 D
+ATOM    13151    C   CA ?  ALA      D 253 ?   -1.456   12.942   42.002   0.00  0 253 D
+ATOM    13147    C    C ?  ALA      D 252 ?   -1.262   10.636   42.810   0.00  0 252 D
+ATOM    13180    C   CD ?  ARG      D 256 ?   -5.778   11.991   44.546   0.00  0 256 D
+ATOM    13153    O    O ?  ALA      D 253 ?   -2.994   13.113   40.162  -2.14  0 253 D
+ATOM    13178    C   CB ?  ARG      D 256 ?   -5.921   12.073   42.049   0.00  0 256 D
+ATOM    13177    O    O ?  ARG      D 256 ?   -7.972   12.426   39.590  -1.07  0 256 D
+ATOM    13186    C   CA ?  SER      D 257 ?   -6.350   13.895   37.906   0.00  0 257 D
+ATOM    13209    C   CB ?  ALA      D 260 ?  -10.572   15.048   39.077   0.00  0 260 D
+ATOM    13148    O    O ?  ALA      D 252 ?   -2.468   10.449   42.651   0.00  0 252 D
+ATOM    13185    N    N ?  SER      D 257 ?   -5.907   12.930   38.924   0.00  0 257 D
+ATOM    13176    C    C ?  ARG      D 256 ?   -6.760   12.275   39.696   0.00  0 256 D
+ATOM    13189    C   CB ?  SER      D 257 ?   -5.145   14.634   37.314   0.00  0 257 D
+# 

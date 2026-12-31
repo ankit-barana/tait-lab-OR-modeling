@@ -1,0 +1,48 @@
+HEADER
+HEADER This is a pqr format file writen by the programm fpocket.                 
+HEADER It represent the voronoi vertices of a single pocket found by the         
+HEADER algorithm.                                                                
+HEADER                                                                           
+HEADER Information about the pocket   131:
+HEADER 0  - Pocket Score                      : -0.0713
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of V. Vertices             :    26
+HEADER 3  - Mean alpha-sphere radius          : 4.0105
+HEADER 4  - Mean alpha-sphere SA              : 0.5924
+HEADER 5  - Mean B-factor                     : 0.7392
+HEADER 6  - Hydrophobicity Score              : 37.0714
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Volume Score                      : 4.3571
+HEADER 9  - Real volume (approximation)       : 319.5297
+HEADER 10 - Charge Score                      :     0
+HEADER 11 - Local hydrophobic density Score   : 2.0000
+HEADER 12 - Number of apolar alpha sphere     :     3
+HEADER 13 - Proportion of apolar alpha sphere : 0.1154
+ATOM      1    O STP   131     -45.467  -3.979  -2.900    0.00     4.14
+ATOM      2    C STP   131     -47.433  -4.713  -3.601    0.00     3.78
+ATOM      3    C STP   131     -47.932  -3.369  -4.380    0.00     4.12
+ATOM      4    O STP   131     -48.666  -5.221  -3.270    0.00     3.44
+ATOM      5    O STP   131     -49.786  -2.022  -2.671    0.00     3.42
+ATOM      6    O STP   131     -49.054  -3.033  -2.065    0.00     3.66
+ATOM      7    C STP   131     -47.904  -3.394  -4.184    0.00     4.20
+ATOM      8    O STP   131     -47.760  -3.698  -3.712    0.00     4.26
+ATOM      9    O STP   131     -47.873  -3.254  -4.370    0.00     4.15
+ATOM     10    O STP   131     -47.764  -3.208  -3.949    0.00     4.37
+ATOM     11    O STP   131     -47.617  -3.111  -3.657    0.00     4.54
+ATOM     12    O STP   131     -48.671  -2.285  -2.905    0.00     4.02
+ATOM     13    O STP   131     -48.096  -2.529  -2.927    0.00     4.39
+ATOM     14    O STP   131     -47.458  -2.285  -2.286    0.00     4.19
+ATOM     15    O STP   131     -47.057  -1.317  -2.898    0.00     4.60
+ATOM     16    O STP   131     -44.151  -1.803  -1.488    0.00     4.29
+ATOM     17    O STP   131     -45.100  -1.716  -1.943    0.00     4.70
+ATOM     18    O STP   131     -47.466  -0.579  -2.054    0.00     3.66
+ATOM     19    O STP   131     -45.366  -1.127  -1.980    0.00     4.47
+ATOM     20    O STP   131     -45.149   0.271  -1.648    0.00     3.59
+ATOM     21    O STP   131     -44.440  -2.049   0.345    0.00     3.44
+ATOM     22    O STP   131     -45.055  -1.885  -0.730    0.00     3.96
+ATOM     23    O STP   131     -46.109  -2.663  -0.800    0.00     3.63
+ATOM     24    O STP   131     -45.998  -2.635  -0.872    0.00     3.72
+ATOM     25    O STP   131     -43.748  -1.862  -1.136    0.00     4.08
+ATOM     26    O STP   131     -44.304  -2.033   0.206    0.00     3.47
+TER
+END

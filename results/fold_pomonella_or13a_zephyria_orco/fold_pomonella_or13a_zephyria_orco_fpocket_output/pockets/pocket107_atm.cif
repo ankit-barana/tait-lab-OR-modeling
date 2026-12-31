@@ -1,0 +1,57 @@
+data_pocket107_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket   107:
+0  - Pocket Score                      : -0.0440
+1  - Drug Score                        : 0.0027
+2  - Number of alpha spheres           :    15
+3  - Mean alpha-sphere radius          : 4.0072
+4  - Mean alpha-sphere Solvent Acc.    : 0.7224
+5  - Mean B-factor of pocket residues  : 0.9548
+6  - Hydrophobicity Score              : 72.0000
+7  - Polarity Score                    :     1
+8  - Amino Acid based volume Score     : 4.6000
+9  - Pocket volume (Monte Carlo)       : 229.2057
+10  -Pocket volume (convex hull)       : 3.7642
+11 - Charge Score                      :     0
+12 - Local hydrophobic density Score   : 11.0000
+13 - Number of apolar alpha sphere     :    12
+14 - Proportion of apolar alpha sphere : 0.8000
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    12242    C  CG2 ?  VAL      D 140 ?  -38.433   -2.644   16.397   0.00  0 140 D
+ATOM    12221    C  CD2 ?  LEU      D 137 ?  -37.072    3.586   18.812   0.00  0 137 D
+ATOM    12240    C   CB ?  VAL      D 140 ?  -38.873   -1.378   15.647   0.00  0 140 D
+ATOM    12241    C  CG1 ?  VAL      D 140 ?  -40.380   -1.217   15.884   0.00  0 140 D
+ATOM    12219    C   CG ?  LEU      D 137 ?  -35.802    2.843   19.240   0.00  0 137 D
+ATOM    12215    C   CA ?  LEU      D 137 ?  -35.247    1.324   17.246   0.00  0 137 D
+ATOM    12210    C   CB ?  MET      D 136 ?  -33.295   -2.539   18.730   0.00  0 136 D
+ATOM    12187    O    O ?  THR      D 133 ?  -32.252    1.189   19.562  -1.07  0 133 D
+ATOM    12190    C  CG2 ?  THR      D 133 ?  -32.310    2.099   22.825   0.00  0 133 D
+ATOM    12214    N    N ?  LEU      D 137 ?  -34.260    0.283   17.542   0.00  0 137 D
+ATOM    12209    O    O ?  MET      D 136 ?  -35.290   -1.321   16.365   0.00  0 136 D
+ATOM    12185    C   CA ?  THR      D 133 ?  -30.893    0.528   21.411   0.00  0 133 D
+ATOM    12181    C  CE1 ?  PHE      D 132 ?  -31.054   -4.377   23.045   0.00  0 132 D
+ATOM    12189    O  OG1 ?  THR      D 133 ?  -30.568    0.846   23.792  -1.48  0 133 D
+ATOM    12208    C    C ?  MET      D 136 ?  -34.348   -0.959   17.064   0.00  0 136 D
+# 

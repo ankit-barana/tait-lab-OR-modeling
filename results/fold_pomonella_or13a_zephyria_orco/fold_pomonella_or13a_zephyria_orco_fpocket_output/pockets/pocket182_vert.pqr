@@ -1,0 +1,69 @@
+HEADER
+HEADER This is a pqr format file writen by the programm fpocket.                 
+HEADER It represent the voronoi vertices of a single pocket found by the         
+HEADER algorithm.                                                                
+HEADER                                                                           
+HEADER Information about the pocket   182:
+HEADER 0  - Pocket Score                      : -0.3028
+HEADER 1  - Drug Score                        : 0.0441
+HEADER 2  - Number of V. Vertices             :    47
+HEADER 3  - Mean alpha-sphere radius          : 4.1138
+HEADER 4  - Mean alpha-sphere SA              : 0.5769
+HEADER 5  - Mean B-factor                     : 0.8660
+HEADER 6  - Hydrophobicity Score              : 76.6154
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Volume Score                      : 4.7692
+HEADER 9  - Real volume (approximation)       : 707.5441
+HEADER 10 - Charge Score                      :     0
+HEADER 11 - Local hydrophobic density Score   : 36.6667
+HEADER 12 - Number of apolar alpha sphere     :    39
+HEADER 13 - Proportion of apolar alpha sphere : 0.8298
+ATOM      1    C STP   182     -16.316 -14.833  -2.800    0.00     3.85
+ATOM      2    C STP   182     -16.172 -14.280  -3.315    0.00     4.01
+ATOM      3    C STP   182     -16.162 -13.992  -3.490    0.00     4.06
+ATOM      4    C STP   182     -21.112  -9.691  -6.646    0.00     3.93
+ATOM      5    C STP   182     -21.201  -9.620  -6.615    0.00     3.85
+ATOM      6    C STP   182     -21.089  -9.663  -6.580    0.00     3.90
+ATOM      7    C STP   182     -19.407  -8.818  -5.396    0.00     3.66
+ATOM      8    C STP   182     -16.333 -15.110  -4.525    0.00     4.57
+ATOM      9    C STP   182     -16.333 -15.107  -4.527    0.00     4.57
+ATOM     10    C STP   182     -14.746 -13.954  -5.819    0.00     3.75
+ATOM     11    C STP   182     -16.120 -13.714  -6.301    0.00     4.64
+ATOM     12    C STP   182     -14.838 -13.997  -5.483    0.00     3.88
+ATOM     13    C STP   182     -15.829 -13.899  -5.363    0.00     4.54
+ATOM     14    C STP   182     -16.860  -4.961  -3.321    0.00     4.46
+ATOM     15    C STP   182     -16.160 -13.591  -6.384    0.00     4.61
+ATOM     16    C STP   182     -16.123 -12.088  -7.273    0.00     4.15
+ATOM     17    C STP   182     -16.621 -11.875  -7.183    0.00     4.55
+ATOM     18    C STP   182     -16.134 -13.713  -6.332    0.00     4.64
+ATOM     19    C STP   182     -17.034  -7.038  -2.494    0.00     4.38
+ATOM     20    C STP   182     -17.233  -8.466  -2.892    0.00     4.56
+ATOM     21    C STP   182     -17.223  -8.401  -2.950    0.00     4.60
+ATOM     22    C STP   182     -14.305  -9.130  -3.074    0.00     4.07
+ATOM     23    O STP   182     -13.779  -7.384  -3.214    0.00     4.41
+ATOM     24    O STP   182     -13.804  -8.839  -2.888    0.00     3.94
+ATOM     25    C STP   182     -15.514  -9.963  -3.192    0.00     4.43
+ATOM     26    C STP   182     -16.672  -9.495  -2.706    0.00     4.22
+ATOM     27    C STP   182     -15.825  -9.785  -3.369    0.00     4.60
+ATOM     28    C STP   182     -21.116 -11.569  -8.060    0.00     4.43
+ATOM     29    O STP   182     -18.835  -8.773  -3.111    0.00     3.57
+ATOM     30    C STP   182     -17.461  -9.537  -2.115    0.00     3.89
+ATOM     31    C STP   182     -17.788  -9.617  -1.690    0.00     3.67
+ATOM     32    C STP   182     -17.623  -9.309  -2.130    0.00     3.95
+ATOM     33    C STP   182     -15.389 -13.887  -6.750    0.00     3.99
+ATOM     34    C STP   182     -16.585 -14.170  -6.590    0.00     4.63
+ATOM     35    O STP   182     -18.543  -8.710  -2.964    0.00     3.75
+ATOM     36    O STP   182     -18.806  -8.785  -3.061    0.00     3.58
+ATOM     37    C STP   182     -17.939  -9.221  -2.206    0.00     3.82
+ATOM     38    C STP   182     -15.909 -13.225  -3.613    0.00     4.00
+ATOM     39    C STP   182     -15.671 -11.469  -3.635    0.00     4.14
+ATOM     40    C STP   182     -15.687 -12.912  -4.388    0.00     4.16
+ATOM     41    C STP   182     -15.089 -11.365  -2.581    0.00     3.42
+ATOM     42    C STP   182     -15.341 -10.678  -3.231    0.00     4.14
+ATOM     43    O STP   182     -18.364  -8.176  -2.498    0.00     3.66
+ATOM     44    O STP   182     -18.489  -8.691  -2.931    0.00     3.78
+ATOM     45    C STP   182     -17.972  -8.583  -2.778    0.00     4.12
+ATOM     46    C STP   182     -18.032  -8.729  -2.647    0.00     4.01
+ATOM     47    O STP   182     -18.454  -8.691  -2.926    0.00     3.80
+TER
+END

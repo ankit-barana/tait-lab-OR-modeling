@@ -1,0 +1,66 @@
+data_pocket44_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket    44:
+0  - Pocket Score                      : 0.0212
+1  - Drug Score                        : 0.0005
+2  - Number of alpha spheres           :    28
+3  - Mean alpha-sphere radius          : 4.1193
+4  - Mean alpha-sphere Solvent Acc.    : 0.6459
+5  - Mean B-factor of pocket residues  : 0.8210
+6  - Hydrophobicity Score              : 15.1667
+7  - Polarity Score                    :     4
+8  - Amino Acid based volume Score     : 5.1667
+9  - Pocket volume (Monte Carlo)       : 290.4084
+10  -Pocket volume (convex hull)       : 7.7342
+11 - Charge Score                      :     2
+12 - Local hydrophobic density Score   : 6.0000
+13 - Number of apolar alpha sphere     :     7
+14 - Proportion of apolar alpha sphere : 0.2500
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    3301     C   CD ?  ARG      A 408 ?    9.151   -6.980    2.719   0.00  0 408 A
+ATOM    3299     C   CB ?  ARG      A 408 ?    7.886   -7.598    4.807   0.00  0 408 A
+ATOM    7090     O    O ?  GLN      B 437 ?    9.293   -0.536    2.952  -3.35  0 437 B
+ATOM    3300     C   CG ?  ARG      A 408 ?    7.833   -7.500    3.273   0.00  0 408 A
+ATOM    7092     C   CG ?  GLN      B 437 ?   10.610   -1.950    6.951   0.00  0 437 B
+ATOM    7088     C   CA ?  GLN      B 437 ?   10.949   -0.966    4.626   0.00  0 437 B
+ATOM    6878     C   CE ?  MET      B 410 ?   12.112   -4.126    6.043   0.00  0 410 B
+ATOM    3264     O    O ?  MET      A 404 ?    9.332   -6.733    9.391  -2.14  0 404 A
+ATOM    3295     N    N ?  ARG      A 408 ?    6.536   -7.989    6.818  -1.09  0 408 A
+ATOM    3289     O    O ?  GLN      A 407 ?    4.357   -7.507    7.025   0.00  0 407 A
+ATOM    3296     C   CA ?  ARG      A 408 ?    6.523   -8.033    5.358   0.00  0 408 A
+ATOM    7095     N  NE2 ?  GLN      B 437 ?    9.955   -2.723    9.177   0.00  0 437 B
+ATOM    7093     C   CD ?  GLN      B 437 ?   10.105   -1.700    8.369   0.00  0 437 B
+ATOM    14589    C    C ?  GLN      D 437 ?    1.792   -1.373   11.801   0.00  0 437 D
+ATOM    3293     O  OE1 ?  GLN      A 407 ?    6.244   -4.523   11.491  -1.07  0 407 A
+ATOM    14596    N    N ?  LYS      D 438 ?    1.524   -2.657   12.022   0.00  0 438 D
+ATOM    14590    O    O ?  GLN      D 437 ?    1.218   -0.718   10.930  -3.62  0 437 D
+ATOM    14591    C   CB ?  GLN      D 437 ?    4.228   -0.993   12.152   0.00  0 437 D
+ATOM    14594    O  OE1 ?  GLN      D 437 ?    6.952   -1.265   11.514  -2.14  0 437 D
+ATOM    14600    C   CB ?  LYS      D 438 ?    0.883   -4.826   11.093   0.00  0 438 D
+ATOM    14597    C   CA ?  LYS      D 438 ?    0.454   -3.373   11.337   0.00  0 438 D
+ATOM    14601    C   CG ?  LYS      D 438 ?   -0.072   -5.506   10.110   0.00  0 438 D
+ATOM    3290     C   CB ?  GLN      A 407 ?    5.694   -6.637    9.731   0.00  0 407 A
+ATOM    3288     C    C ?  GLN      A 407 ?    5.440   -7.802    7.534   0.00  0 407 A
+# 

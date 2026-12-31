@@ -1,0 +1,64 @@
+data_pocket174_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket   174:
+0  - Pocket Score                      : -0.1735
+1  - Drug Score                        : 0.0004
+2  - Number of alpha spheres           :    31
+3  - Mean alpha-sphere radius          : 3.8955
+4  - Mean alpha-sphere Solvent Acc.    : 0.4177
+5  - Mean B-factor of pocket residues  : 0.4782
+6  - Hydrophobicity Score              : 19.6250
+7  - Polarity Score                    :     4
+8  - Amino Acid based volume Score     : 3.3750
+9  - Pocket volume (Monte Carlo)       : 411.9327
+10  -Pocket volume (convex hull)       : 39.9257
+11 - Charge Score                      :     1
+12 - Local hydrophobic density Score   : 8.0000
+13 - Number of apolar alpha sphere     :     9
+14 - Proportion of apolar alpha sphere : 0.2903
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    9826     C  CG2 ?  THR      C 308 ?   36.167    7.051   31.102   0.00  0 308 C
+ATOM    9812     C   CB ?  ASN      C 306 ?   34.845   10.135   35.879   0.00  0 306 C
+ATOM    9821     C   CA ?  THR      C 308 ?   33.768    6.301   31.422   0.00  0 308 C
+ATOM    9811     O    O ?  ASN      C 306 ?   35.175    7.447   34.710  -4.29  0 306 C
+ATOM    9852     C    C ?  GLY      C 312 ?   33.123    9.284   25.922   0.00  0 312 C
+ATOM    9857     O    O ?  LEU      C 313 ?   31.180   10.231   28.861  -5.36  0 313 C
+ATOM    9853     O    O ?  GLY      C 312 ?   33.893   10.246   25.852  -2.55  0 312 C
+ATOM    9868     C  CG2 ?  THR      C 314 ?   33.630   14.196   29.367   0.00  0 314 C
+ATOM    9856     C    C ?  LEU      C 313 ?   31.320   11.084   27.982   0.00  0 313 C
+ATOM    9816     N    N ?  GLY      C 307 ?   33.365    6.825   35.916   0.00  0 307 C
+ATOM    9809     C   CA ?  ASN      C 306 ?   34.623    8.795   36.593   0.00  0 306 C
+ATOM    9814     O  OD1 ?  ASN      C 306 ?   33.821   11.256   37.750  -5.09  0 306 C
+ATOM    9804     O    O ?  VAL      C 305 ?   34.764    6.879   38.586  -1.21  0 305 C
+ATOM    9875     C   CD ?  ARG      C 315 ?   27.242   12.710   35.709   0.00  0 315 C
+ATOM    9878     N  NH1 ?  ARG      C 315 ?   26.645   12.203   38.510   0.00  0 315 C
+ATOM    9873     C   CB ?  ARG      C 315 ?   28.489   13.050   33.523   0.00  0 315 C
+ATOM    9815     N  ND2 ?  ASN      C 306 ?   34.989   12.505   36.378  -3.45  0 306 C
+ATOM    9869     N    N ?  ARG      C 315 ?   29.753   12.965   31.422  -2.19  0 315 C
+ATOM    9863     C   CA ?  THR      C 314 ?   31.453   12.898   29.651   0.00  0 314 C
+ATOM    9866     C   CB ?  THR      C 314 ?   32.159   14.249   29.793   0.00  0 314 C
+ATOM    9819     O    O ?  GLY      C 307 ?   31.807    6.832   33.367  -1.48  0 307 C
+ATOM    9813     C   CG ?  ASN      C 306 ?   34.524   11.337   36.759   0.00  0 306 C
+# 

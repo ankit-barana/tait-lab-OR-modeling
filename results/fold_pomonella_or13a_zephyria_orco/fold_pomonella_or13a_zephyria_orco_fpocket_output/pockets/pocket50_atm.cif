@@ -1,0 +1,59 @@
+data_pocket50_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket    50:
+0  - Pocket Score                      : 0.0131
+1  - Drug Score                        : 0.0063
+2  - Number of alpha spheres           :    19
+3  - Mean alpha-sphere radius          : 3.7118
+4  - Mean alpha-sphere Solvent Acc.    : 0.5594
+5  - Mean B-factor of pocket residues  : 0.8087
+6  - Hydrophobicity Score              : 69.1667
+7  - Polarity Score                    :     0
+8  - Amino Acid based volume Score     : 3.8333
+9  - Pocket volume (Monte Carlo)       : 212.9523
+10  -Pocket volume (convex hull)       : 7.7822
+11 - Charge Score                      :     0
+12 - Local hydrophobic density Score   : 18.0000
+13 - Number of apolar alpha sphere     :    19
+14 - Proportion of apolar alpha sphere : 1.0000
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    14085    O    O ?  GLY      D 373 ?  -40.746   10.455   -7.818   0.00  0 373 D
+ATOM    14073    C  CG2 ?  ILE      D 371 ?  -37.691    8.855   -8.816   0.00  0 371 D
+ATOM    14084    C    C ?  GLY      D 373 ?  -41.117   11.588   -8.127   0.00  0 373 D
+ATOM    14092    C  CG2 ?  VAL      D 374 ?  -40.613   14.131   -5.059   0.00  0 374 D
+ATOM    14157    C  CD1 ?  ILE      D 382 ?  -35.562    8.694   -3.331   0.00  0 382 D
+ATOM    14091    C  CG1 ?  VAL      D 374 ?  -42.016   12.884   -3.448   0.00  0 374 D
+ATOM    14133    C  CE1 ?  PHE      D 379 ?  -40.459   10.107    0.351   0.00  0 379 D
+ATOM    14135    C   CZ ?  PHE      D 379 ?  -41.578   10.798   -0.144   0.00  0 379 D
+ATOM    14130    C   CG ?  PHE      D 379 ?  -41.285    8.042   -0.656   0.00  0 379 D
+ATOM    14132    C  CD2 ?  PHE      D 379 ?  -42.403    8.742   -1.141   0.00  0 379 D
+ATOM    14083    C   CA ?  GLY      D 373 ?  -41.030   12.091   -9.562   0.00  0 373 D
+ATOM    14086    N    N ?  VAL      D 374 ?  -41.642   12.431   -7.233   0.00  0 374 D
+ATOM    14124    C   CB ?  ALA      D 378 ?  -39.597    8.076   -5.838   0.00  0 378 D
+ATOM    14087    C   CA ?  VAL      D 374 ?  -41.868   12.062   -5.829   0.00  0 374 D
+ATOM    14131    C  CD1 ?  PHE      D 379 ?  -40.315    8.731    0.097   0.00  0 379 D
+ATOM    14125    N    N ?  PHE      D 379 ?  -40.086    6.477   -3.141  -1.09  0 379 D
+ATOM    14134    C  CE2 ?  PHE      D 379 ?  -42.551   10.115   -0.887   0.00  0 379 D
+# 

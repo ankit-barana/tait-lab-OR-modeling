@@ -1,0 +1,58 @@
+data_pocket150_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket   150:
+0  - Pocket Score                      : -0.1073
+1  - Drug Score                        : 0.0001
+2  - Number of alpha spheres           :    20
+3  - Mean alpha-sphere radius          : 4.0749
+4  - Mean alpha-sphere Solvent Acc.    : 0.6005
+5  - Mean B-factor of pocket residues  : 0.2811
+6  - Hydrophobicity Score              : -21.0000
+7  - Polarity Score                    :     3
+8  - Amino Acid based volume Score     : 3.7500
+9  - Pocket volume (Monte Carlo)       : 370.7937
+10  -Pocket volume (convex hull)       : 26.8798
+11 - Charge Score                      :     1
+12 - Local hydrophobic density Score   : 8.0000
+13 - Number of apolar alpha sphere     :     9
+14 - Proportion of apolar alpha sphere : 0.4500
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    11133    C   CD ?  GLN      D 2 ?  -27.674  -17.909   44.414   0.00  0 2 D
+ATOM    11142    C   CD ?  PRO      D 3 ?  -30.491  -16.625   39.733   0.00  0 3 D
+ATOM    11135    N  NE2 ?  GLN      D 2 ?  -27.982  -17.331   45.557   0.00  0 2 D
+ATOM    11141    C   CG ?  PRO      D 3 ?  -30.339  -15.385   38.857   0.00  0 3 D
+ATOM    11132    C   CG ?  GLN      D 2 ?  -28.817  -18.367   43.501   0.00  0 2 D
+ATOM    11139    O    O ?  PRO      D 3 ?  -27.236  -16.363   38.394  -2.14  0 3 D
+ATOM    11156    C   CE ?  LYS      D 5 ?  -24.108  -12.082   41.261   0.00  0 5 D
+ATOM    11134    O  OE1 ?  GLN      D 2 ?  -26.509  -18.091   44.123   0.00  0 2 D
+ATOM    11157    N   NZ ?  LYS      D 5 ?  -23.370  -11.383   42.342   0.00  0 5 D
+ATOM    11149    N    N ?  LYS      D 5 ?  -24.420  -16.108   37.271   0.00  0 5 D
+ATOM    11144    C   CA ?  SER      D 4 ?  -25.759  -18.081   36.768   0.00  0 4 D
+ATOM    11131    C   CB ?  GLN      D 2 ?  -28.358  -18.592   42.048   0.00  0 2 D
+ATOM    11130    O    O ?  GLN      D 2 ?  -28.434  -19.548   39.049  -2.28  0 2 D
+ATOM    11154    C   CG ?  LYS      D 5 ?  -23.977  -13.573   39.223   0.00  0 5 D
+ATOM    11153    C   CB ?  LYS      D 5 ?  -23.029  -14.293   38.241   0.00  0 5 D
+ATOM    11155    C   CD ?  LYS      D 5 ?  -23.188  -12.938   40.376   0.00  0 5 D
+# 

@@ -1,0 +1,57 @@
+data_pocket129_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket   129:
+0  - Pocket Score                      : -0.0704
+1  - Drug Score                        : 0.0010
+2  - Number of alpha spheres           :    18
+3  - Mean alpha-sphere radius          : 3.8570
+4  - Mean alpha-sphere Solvent Acc.    : 0.4099
+5  - Mean B-factor of pocket residues  : 0.5577
+6  - Hydrophobicity Score              : 20.0000
+7  - Polarity Score                    :     2
+8  - Amino Acid based volume Score     : 3.6667
+9  - Pocket volume (Monte Carlo)       : 257.2036
+10  -Pocket volume (convex hull)       : 8.4830
+11 - Charge Score                      :     1
+12 - Local hydrophobic density Score   : 14.0000
+13 - Number of apolar alpha sphere     :    15
+14 - Proportion of apolar alpha sphere : 0.8333
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    5690     O   OG ?  SER      B 257 ?   32.658  -18.297   -2.201  -1.48  0 257 B
+ATOM    5662     C  CD2 ?  LEU      B 254 ?   31.596  -17.122    2.500   0.00  0 254 B
+ATOM    5696     C   CG ?  LEU      B 258 ?   30.773  -14.282   -3.524   0.00  0 258 B
+ATOM    5520     N   NZ ?  LYS      B 235 ?   26.614  -17.526    3.096   0.00  0 235 B
+ATOM    5698     C  CD2 ?  LEU      B 258 ?   29.441  -14.058   -4.254   0.00  0 258 B
+ATOM    5659     C   CB ?  LEU      B 254 ?   33.932  -16.220    2.184   0.00  0 254 B
+ATOM    5526     C   CG ?  PRO      B 236 ?   30.983  -10.715    1.928   0.00  0 236 B
+ATOM    5697     C  CD1 ?  LEU      B 258 ?   30.895  -13.236   -2.431   0.00  0 258 B
+ATOM    5527     C   CD ?  PRO      B 236 ?   29.554  -10.783    2.453   0.00  0 236 B
+ATOM    5495     O    O ?  GLY      B 232 ?   27.874   -9.908   -0.282  -4.43  0 232 B
+ATOM    5516     C   CB ?  LYS      B 235 ?   26.862  -12.535    3.397   0.00  0 235 B
+ATOM    5658     O    O ?  LEU      B 254 ?   33.827  -15.935   -1.197   0.00  0 254 B
+ATOM    5518     C   CD ?  LYS      B 235 ?   26.735  -15.040    3.181   0.00  0 235 B
+ATOM    5517     C   CG ?  LYS      B 235 ?   27.155  -13.874    4.082   0.00  0 235 B
+ATOM    5657     C    C ?  LEU      B 254 ?   34.589  -15.791   -0.239   0.00  0 254 B
+# 

@@ -1,0 +1,73 @@
+data_pocket151_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket   151:
+0  - Pocket Score                      : -0.1075
+1  - Drug Score                        : 0.0038
+2  - Number of alpha spheres           :    37
+3  - Mean alpha-sphere radius          : 4.1789
+4  - Mean alpha-sphere Solvent Acc.    : 0.5898
+5  - Mean B-factor of pocket residues  : 0.7715
+6  - Hydrophobicity Score              : 24.5833
+7  - Polarity Score                    :     7
+8  - Amino Acid based volume Score     : 4.4167
+9  - Pocket volume (Monte Carlo)       : 549.4391
+10  -Pocket volume (convex hull)       : 78.8245
+11 - Charge Score                      :     1
+12 - Local hydrophobic density Score   : 22.1600
+13 - Number of apolar alpha sphere     :    25
+14 - Proportion of apolar alpha sphere : 0.6757
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    8611     C  CG2 ?  VAL      C 156 ?  -29.882   32.914  -25.127   0.00  0 156 C
+ATOM    8593     O    O ?  GLU      C 154 ?  -26.673   35.302  -23.953   0.00  0 154 C
+ATOM    8608     O    O ?  VAL      C 156 ?  -29.813   32.511  -21.723  -4.69  0 156 C
+ATOM    8630     C  CE2 ?  PHE      C 158 ?  -28.974   27.207  -24.026   0.00  0 158 C
+ATOM    10362    C   CB ?  TYR      C 377 ?  -21.432   27.824  -24.560   0.00  0 377 C
+ATOM    8631     C   CZ ?  PHE      C 158 ?  -29.124   27.330  -25.416   0.00  0 158 C
+ATOM    10365    C  CD2 ?  TYR      C 377 ?  -22.870   26.545  -22.922   0.00  0 377 C
+ATOM    10367    C  CE2 ?  TYR      C 377 ?  -23.282   25.349  -22.310   0.00  0 377 C
+ATOM    10311    O    O ?  LYS      C 370 ?  -21.834   22.134  -27.019   0.00  0 370 C
+ATOM    10363    C   CG ?  TYR      C 377 ?  -21.880   26.528  -23.926   0.00  0 377 C
+ATOM    10358    N    N ?  TYR      C 377 ?  -20.037   29.817  -24.401  -2.19  0 377 C
+ATOM    10356    C  CG1 ?  VAL      C 376 ?  -20.232   33.467  -23.236   0.00  0 376 C
+ATOM    10359    C   CA ?  TYR      C 377 ?  -20.427   28.596  -23.698   0.00  0 377 C
+ATOM    10364    C  CD1 ?  TYR      C 377 ?  -21.294   25.306  -24.310   0.00  0 377 C
+ATOM    10350    N  ND2 ?  ASN      C 375 ?  -20.131   27.625  -28.719  -0.84  0 375 C
+ATOM    10368    C   CZ ?  TYR      C 377 ?  -22.697   24.134  -22.710   0.00  0 377 C
+ATOM    7902     N  ND2 ?  ASN      C 68 ?  -29.706   21.628  -24.079  -0.17  0 68 C
+ATOM    10391    O  OG1 ?  THR      C 380 ?  -19.603   30.820  -20.058   0.00  0 380 C
+ATOM    8789     N   NZ ?  LYS      C 178 ?  -29.058   30.109  -19.039   0.00  0 178 C
+ATOM    8578     O    O ?  PHE      C 152 ?  -22.023   37.021  -23.543  -3.21  0 152 C
+ATOM    8587     C   CA ?  GLY      C 153 ?  -22.822   36.540  -26.168   0.00  0 153 C
+ATOM    10369    O   OH ?  TYR      C 377 ?  -23.099   22.969  -22.118   0.00  0 377 C
+ATOM    10314    C   CD ?  LYS      C 370 ?  -25.538   19.808  -23.992   0.00  0 370 C
+ATOM    7900     C   CG ?  ASN      C 68 ?  -29.202   21.381  -22.887   0.00  0 68 C
+ATOM    10355    C   CB ?  VAL      C 376 ?  -19.930   33.029  -24.673   0.00  0 376 C
+ATOM    8590     N    N ?  GLU      C 154 ?  -25.230   36.275  -26.160  -1.26  0 154 C
+ATOM    10390    C   CB ?  THR      C 380 ?  -19.451   29.537  -19.490   0.00  0 380 C
+ATOM    10392    C  CG2 ?  THR      C 380 ?  -20.211   29.552  -18.170   0.00  0 380 C
+ATOM    10312    C   CB ?  LYS      C 370 ?  -23.332   20.565  -25.027   0.00  0 370 C
+ATOM    7899     C   CB ?  ASN      C 68 ?  -29.346   22.461  -21.841   0.00  0 68 C
+ATOM    10366    C  CE1 ?  TYR      C 377 ?  -21.702   24.108  -23.705   0.00  0 377 C
+# 

@@ -1,0 +1,55 @@
+data_pocket114_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket   114:
+0  - Pocket Score                      : -0.0546
+1  - Drug Score                        : 0.0013
+2  - Number of alpha spheres           :    17
+3  - Mean alpha-sphere radius          : 3.9957
+4  - Mean alpha-sphere Solvent Acc.    : 0.4979
+5  - Mean B-factor of pocket residues  : 0.8912
+6  - Hydrophobicity Score              : 71.8333
+7  - Polarity Score                    :     0
+8  - Amino Acid based volume Score     : 3.8333
+9  - Pocket volume (Monte Carlo)       : 156.8123
+10  -Pocket volume (convex hull)       : 1.3064
+11 - Charge Score                      :     0
+12 - Local hydrophobic density Score   : 16.0000
+13 - Number of apolar alpha sphere     :    17
+14 - Proportion of apolar alpha sphere : 1.0000
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    11023    C  CG1 ?  VAL      C 462 ?  -14.018   15.696  -15.415   0.00  0 462 C
+ATOM    11056    C   CG ?  PHE      C 466 ?  -15.374   14.573  -21.511   0.00  0 466 C
+ATOM    11031    C  CG2 ?  VAL      C 463 ?   -9.841   13.612  -17.897   0.00  0 463 C
+ATOM    11055    C   CB ?  PHE      C 466 ?  -15.466   13.764  -20.234   0.00  0 466 C
+ATOM    10431    C  CD2 ?  LEU      C 385 ?  -13.231   20.425  -17.479   0.00  0 385 C
+ATOM    11058    C  CD2 ?  PHE      C 466 ?  -16.371   15.518  -21.817   0.00  0 466 C
+ATOM    11061    C   CZ ?  PHE      C 466 ?  -15.266   16.026  -23.921   0.00  0 466 C
+ATOM    11059    C  CE1 ?  PHE      C 466 ?  -14.268   15.080  -23.624   0.00  0 466 C
+ATOM    11057    C  CD1 ?  PHE      C 466 ?  -14.323   14.353  -22.425   0.00  0 466 C
+ATOM    11026    C   CA ?  VAL      C 463 ?  -12.031   12.345  -18.004   0.00  0 463 C
+ATOM    10271    C   CA ?  ALA      C 365 ?  -18.404   16.644  -17.933   0.00  0 365 C
+ATOM    10300    C   CB ?  ALA      C 368 ?  -17.258   19.225  -21.090   0.00  0 368 C
+ATOM    11060    C  CE2 ?  PHE      C 466 ?  -16.319   16.246  -23.018   0.00  0 466 C
+# 

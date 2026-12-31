@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pqr format file writen by the programm fpocket.                 
+HEADER It represent the voronoi vertices of a single pocket found by the         
+HEADER algorithm.                                                                
+HEADER                                                                           
+HEADER Information about the pocket    94:
+HEADER 0  - Pocket Score                      : -0.0305
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of V. Vertices             :    19
+HEADER 3  - Mean alpha-sphere radius          : 3.7693
+HEADER 4  - Mean alpha-sphere SA              : 0.4790
+HEADER 5  - Mean B-factor                     : 0.7202
+HEADER 6  - Hydrophobicity Score              : 25.1250
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Volume Score                      : 4.3750
+HEADER 9  - Real volume (approximation)       : 156.1924
+HEADER 10 - Charge Score                      :    -1
+HEADER 11 - Local hydrophobic density Score   : 1.0000
+HEADER 12 - Number of apolar alpha sphere     :     2
+HEADER 13 - Proportion of apolar alpha sphere : 0.1053
+ATOM      1    O STP    94     -48.100 -13.456 -15.545    0.00     4.28
+ATOM      2    O STP    94     -46.870 -12.798 -15.772    0.00     4.05
+ATOM      3    O STP    94     -46.180 -12.270 -15.784    0.00     4.01
+ATOM      4    O STP    94     -46.056 -12.220 -15.772    0.00     4.00
+ATOM      5    O STP    94     -46.144 -12.138 -16.065    0.00     3.87
+ATOM      6    O STP    94     -47.524 -12.551 -17.197    0.00     3.73
+ATOM      7    O STP    94     -46.292 -12.187 -16.107    0.00     3.86
+ATOM      8    O STP    94     -45.120 -11.176 -15.958    0.00     3.58
+ATOM      9    O STP    94     -44.885 -10.602 -15.545    0.00     3.42
+ATOM     10    O STP    94     -44.742 -11.516 -15.652    0.00     3.53
+ATOM     11    O STP    94     -44.441 -10.682 -14.824    0.00     3.41
+ATOM     12    O STP    94     -44.449 -10.712 -14.960    0.00     3.47
+ATOM     13    O STP    94     -46.096 -12.507 -15.690    0.00     3.92
+ATOM     14    O STP    94     -46.033 -12.239 -15.761    0.00     3.99
+ATOM     15    C STP    94     -46.014 -12.187 -15.755    0.00     3.99
+ATOM     16    C STP    94     -45.104 -11.344 -15.641    0.00     3.76
+ATOM     17    O STP    94     -44.972 -11.044 -15.376    0.00     3.69
+ATOM     18    O STP    94     -45.291 -11.095 -14.814    0.00     3.45
+ATOM     19    O STP    94     -45.427 -11.209 -15.071    0.00     3.61
+TER
+END

@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pqr format file writen by the programm fpocket.                 
+HEADER It represent the voronoi vertices of a single pocket found by the         
+HEADER algorithm.                                                                
+HEADER                                                                           
+HEADER Information about the pocket    76:
+HEADER 0  - Pocket Score                      : -0.0181
+HEADER 1  - Drug Score                        : 0.0010
+HEADER 2  - Number of V. Vertices             :    16
+HEADER 3  - Mean alpha-sphere radius          : 4.1315
+HEADER 4  - Mean alpha-sphere SA              : 0.5667
+HEADER 5  - Mean B-factor                     : 0.8040
+HEADER 6  - Hydrophobicity Score              : 70.5000
+HEADER 7  - Polarity Score                    :     1
+HEADER 8  - Volume Score                      : 4.6667
+HEADER 9  - Real volume (approximation)       : 265.4005
+HEADER 10 - Charge Score                      :     0
+HEADER 11 - Local hydrophobic density Score   : 15.0000
+HEADER 12 - Number of apolar alpha sphere     :    16
+HEADER 13 - Proportion of apolar alpha sphere : 1.0000
+ATOM      1    C STP    76      -2.461  -6.760 -45.901    0.00     4.49
+ATOM      2    C STP    76      -2.579  -6.547 -45.368    0.00     4.04
+ATOM      3    C STP    76      -2.361  -6.027 -44.755    0.00     3.53
+ATOM      4    C STP    76      -2.008  -5.962 -45.120    0.00     3.81
+ATOM      5    C STP    76       1.504  -4.908 -44.364    0.00     4.27
+ATOM      6    C STP    76       1.843  -5.911 -44.616    0.00     4.60
+ATOM      7    C STP    76      -2.460  -6.895 -46.054    0.00     4.63
+ATOM      8    C STP    76       0.619  -4.444 -44.606    0.00     4.05
+ATOM      9    C STP    76       0.573  -4.589 -44.706    0.00     4.06
+ATOM     10    C STP    76       0.677  -4.480 -44.606    0.00     4.07
+ATOM     11    C STP    76      -0.250  -3.622 -43.748    0.00     3.42
+ATOM     12    C STP    76       2.107  -6.107 -45.083    0.00     4.39
+ATOM     13    C STP    76      -0.136  -5.137 -46.024    0.00     3.74
+ATOM     14    C STP    76      -0.067  -5.840 -45.516    0.00     4.36
+ATOM     15    C STP    76       0.685  -5.864 -45.191    0.00     4.36
+ATOM     16    C STP    76       0.093  -5.638 -45.399    0.00     4.30
+TER
+END

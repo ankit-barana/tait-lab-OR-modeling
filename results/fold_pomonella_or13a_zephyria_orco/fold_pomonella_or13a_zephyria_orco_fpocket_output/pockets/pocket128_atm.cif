@@ -1,0 +1,57 @@
+data_pocket128_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket   128:
+0  - Pocket Score                      : -0.0694
+1  - Drug Score                        : 0.0001
+2  - Number of alpha spheres           :    18
+3  - Mean alpha-sphere radius          : 3.9008
+4  - Mean alpha-sphere Solvent Acc.    : 0.5465
+5  - Mean B-factor of pocket residues  : 0.5593
+6  - Hydrophobicity Score              : 15.6667
+7  - Polarity Score                    :     4
+8  - Amino Acid based volume Score     : 4.3333
+9  - Pocket volume (Monte Carlo)       : 296.1266
+10  -Pocket volume (convex hull)       : 11.2904
+11 - Charge Score                      :    -1
+12 - Local hydrophobic density Score   : 3.0000
+13 - Number of apolar alpha sphere     :     4
+14 - Proportion of apolar alpha sphere : 0.2222
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    8598     O  OE2 ?  GLU      C 154 ?  -28.803   34.728  -29.135   0.00  0 154 C
+ATOM    8596     C   CD ?  GLU      C 154 ?  -28.105   35.710  -29.479   0.00  0 154 C
+ATOM    8597     O  OE1 ?  GLU      C 154 ?  -28.069   36.188  -30.631   0.00  0 154 C
+ATOM    8730     O  OE1 ?  GLU      C 171 ?  -33.320   40.485  -26.028   0.00  0 171 C
+ATOM    8610     C  CG1 ?  VAL      C 156 ?  -31.430   34.820  -25.511   0.00  0 156 C
+ATOM    8594     C   CB ?  GLU      C 154 ?  -27.513   35.920  -26.987   0.00  0 154 C
+ATOM    8603     C   CB ?  SER      C 155 ?  -28.548   38.305  -21.881   0.00  0 155 C
+ATOM    8602     O    O ?  SER      C 155 ?  -30.867   36.894  -22.616   0.00  0 155 C
+ATOM    8735     O    O ?  ILE      C 172 ?  -31.615   38.805  -20.118  -1.88  0 172 C
+ATOM    8754     N   NE ?  ARG      C 174 ?  -25.938   41.276  -22.476  -4.12  0 174 C
+ATOM    8757     N  NH2 ?  ARG      C 174 ?  -25.841   40.639  -24.665   0.00  0 174 C
+ATOM    8595     C   CG ?  GLU      C 154 ?  -27.205   36.370  -28.429   0.00  0 154 C
+ATOM    8599     N    N ?  SER      C 155 ?  -27.900   37.182  -23.969  -4.37  0 155 C
+ATOM    8728     C   CG ?  GLU      C 171 ?  -33.974   38.514  -24.862   0.00  0 171 C
+ATOM    8591     C   CA ?  GLU      C 154 ?  -26.630   36.635  -25.961   0.00  0 154 C
+# 

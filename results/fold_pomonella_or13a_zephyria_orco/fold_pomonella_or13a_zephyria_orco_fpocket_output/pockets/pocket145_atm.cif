@@ -1,0 +1,63 @@
+data_pocket145_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket   145:
+0  - Pocket Score                      : -0.1029
+1  - Drug Score                        : 0.0000
+2  - Number of alpha spheres           :    19
+3  - Mean alpha-sphere radius          : 3.9416
+4  - Mean alpha-sphere Solvent Acc.    : 0.4905
+5  - Mean B-factor of pocket residues  : 0.3425
+6  - Hydrophobicity Score              : -0.7778
+7  - Polarity Score                    :     5
+8  - Amino Acid based volume Score     : 3.0000
+9  - Pocket volume (Monte Carlo)       : 384.3718
+10  -Pocket volume (convex hull)       : 29.4256
+11 - Charge Score                      :     2
+12 - Local hydrophobic density Score   : 0.0000
+13 - Number of apolar alpha sphere     :     1
+14 - Proportion of apolar alpha sphere : 0.0526
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    3022     C   CB ?  SER      A 374 ?   20.882  -33.836   49.949   0.00  0 374 A
+ATOM    2044     N  NH2 ?  ARG      A 252 ?   22.079  -35.255   41.865   0.00  0 252 A
+ATOM    2043     N  NH1 ?  ARG      A 252 ?   24.017  -34.142   41.891   0.00  0 252 A
+ATOM    3023     O   OG ?  SER      A 374 ?   22.127  -34.203   50.505   0.00  0 374 A
+ATOM    3005     O    O ?  ASN      A 372 ?   22.454  -30.301   47.556   0.00  0 372 A
+ATOM    2042     C   CZ ?  ARG      A 252 ?   22.769  -34.198   41.525   0.00  0 252 A
+ATOM    2041     N   NE ?  ARG      A 252 ?   22.203  -33.219   40.825   0.00  0 252 A
+ATOM    3008     O  OD1 ?  ASN      A 372 ?   22.768  -28.418   43.748  -2.14  0 372 A
+ATOM    3003     C   CA ?  ASN      A 372 ?   22.207  -28.146   46.544   0.00  0 372 A
+ATOM    3000     O    O ?  ALA      A 371 ?   19.590  -27.796   47.475  -0.95  0 371 A
+ATOM    2995     O  OG1 ?  THR      A 370 ?   17.483  -26.131   42.589   0.00  0 370 A
+ATOM    2035     C   CA ?  ARG      A 252 ?   21.755  -28.796   38.423   0.00  0 252 A
+ATOM    2033     O    O ?  GLY      A 251 ?   20.110  -27.575   36.598  -3.21  0 251 A
+ATOM    2045     N    N ?  GLY      A 253 ?   21.680  -26.459   39.124  -1.09  0 253 A
+ATOM    2018     O    O ?  ARG      A 249 ?   16.776  -28.661   36.362  -3.62  0 249 A
+ATOM    2034     N    N ?  ARG      A 252 ?   21.584  -29.201   37.020   0.00  0 252 A
+ATOM    2039     C   CG ?  ARG      A 252 ?   21.925  -31.101   39.552   0.00  0 252 A
+ATOM    2029     O    O ?  GLY      A 250 ?   19.205  -31.195   34.982  -2.95  0 250 A
+ATOM    2040     C   CD ?  ARG      A 252 ?   22.864  -31.975   40.387   0.00  0 252 A
+ATOM    2994     C   CB ?  THR      A 370 ?   17.047  -26.630   43.832   0.00  0 370 A
+ATOM    2996     C  CG2 ?  THR      A 370 ?   15.644  -27.204   43.618   0.00  0 370 A
+# 

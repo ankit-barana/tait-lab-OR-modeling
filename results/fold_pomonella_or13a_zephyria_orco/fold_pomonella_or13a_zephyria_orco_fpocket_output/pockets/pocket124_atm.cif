@@ -1,0 +1,73 @@
+data_pocket124_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket   124:
+0  - Pocket Score                      : -0.0664
+1  - Drug Score                        : 0.0009
+2  - Number of alpha spheres           :    27
+3  - Mean alpha-sphere radius          : 3.9163
+4  - Mean alpha-sphere Solvent Acc.    : 0.6346
+5  - Mean B-factor of pocket residues  : 0.8837
+6  - Hydrophobicity Score              : 24.0000
+7  - Polarity Score                    :     8
+8  - Amino Acid based volume Score     : 3.6923
+9  - Pocket volume (Monte Carlo)       : 441.9485
+10  -Pocket volume (convex hull)       : 68.8623
+11 - Charge Score                      :     1
+12 - Local hydrophobic density Score   : 6.0000
+13 - Number of apolar alpha sphere     :     7
+14 - Proportion of apolar alpha sphere : 0.2593
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    8282     C   CA ?  ALA      C 114 ?   17.097   28.534   18.288   0.00  0 114 C
+ATOM    8243     C   CB ?  SER      C 109 ?   12.941   27.419   23.074   0.00  0 109 C
+ATOM    8285     C   CB ?  ALA      C 114 ?   17.459   29.456   19.460   0.00  0 114 C
+ATOM    8308     O  OD2 ?  ASP      C 117 ?   11.802   27.267   17.566   0.00  0 117 C
+ATOM    8245     N    N ?  HIS      C 110 ?   15.294   25.336   22.613   0.00  0 110 C
+ATOM    8228     C   CB ?  VAL      C 107 ?    6.698   26.228   20.693   0.00  0 107 C
+ATOM    8224     N    N ?  VAL      C 107 ?    5.564   26.657   22.851  -1.09  0 107 C
+ATOM    8227     O    O ?  VAL      C 107 ?    8.232   26.536   23.530  -4.02  0 107 C
+ATOM    8210     O    O ?  ASN      C 105 ?    3.102   30.091   23.062  -1.62  0 105 C
+ATOM    8310     C   CA ?  ALA      C 118 ?   13.933   31.182   13.700   0.00  0 118 C
+ATOM    8309     N    N ?  ALA      C 118 ?   14.217   29.855   14.240  -1.09  0 118 C
+ATOM    8313     C   CB ?  ALA      C 118 ?   14.906   32.179   14.344   0.00  0 118 C
+ATOM    8306     C   CG ?  ASP      C 117 ?   12.165   27.121   16.376   0.00  0 117 C
+ATOM    8230     C  CG2 ?  VAL      C 107 ?    5.395   26.608   19.973   0.00  0 107 C
+ATOM    8196     O    O ?  TRP      C 104 ?    2.959   28.533   19.637   0.00  0 104 C
+ATOM    7425     C  CG1 ?  VAL      C 7 ?    3.480   33.881   21.346   0.00  0 7 C
+ATOM    7428     C   CA ?  GLY      C 8 ?    2.574   31.785   17.491   0.00  0 8 C
+ATOM    8199     C  CD1 ?  TRP      C 104 ?    4.311   27.480   16.913   0.00  0 104 C
+ATOM    8341     C   CB ?  HIS      C 121 ?    9.880   30.541   12.467   0.00  0 121 C
+ATOM    8307     O  OD1 ?  ASP      C 117 ?   11.390   26.689   15.503  -1.07  0 117 C
+ATOM    8304     O    O ?  ASP      C 117 ?   12.530   28.826   13.157   0.00  0 117 C
+ATOM    8303     C    C ?  ASP      C 117 ?   13.477   28.772   13.943   0.00  0 117 C
+ATOM    9980     O   OH ?  TYR      C 327 ?   13.495   23.928   18.322  -1.07  0 327 C
+ATOM    8342     C   CG ?  HIS      C 121 ?    8.644   31.248   12.923   0.00  0 121 C
+ATOM    8343     N  ND1 ?  HIS      C 121 ?    7.425   30.659   13.211   0.00  0 121 C
+ATOM    8305     C   CB ?  ASP      C 117 ?   13.644   27.326   16.033   0.00  0 117 C
+ATOM    8284     O    O ?  ALA      C 114 ?   16.344   29.751   16.359  -3.21  0 114 C
+ATOM    8201     N  NE1 ?  TRP      C 104 ?    5.424   26.721   16.581  -3.28  0 104 C
+ATOM    9197     N  NE2 ?  GLN      C 226 ?    8.414   25.931   13.540   0.00  0 226 C
+ATOM    8229     C  CG1 ?  VAL      C 107 ?    7.366   25.133   19.863   0.00  0 107 C
+ATOM    8344     C  CD2 ?  HIS      C 121 ?    8.512   32.598   13.140   0.00  0 121 C
+# 

@@ -1,0 +1,59 @@
+data_pocket55_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket    55:
+0  - Pocket Score                      : 0.0083
+1  - Drug Score                        : 0.0001
+2  - Number of alpha spheres           :    17
+3  - Mean alpha-sphere radius          : 4.0160
+4  - Mean alpha-sphere Solvent Acc.    : 0.5710
+5  - Mean B-factor of pocket residues  : 0.7669
+6  - Hydrophobicity Score              : -1.8571
+7  - Polarity Score                    :     6
+8  - Amino Acid based volume Score     : 4.7143
+9  - Pocket volume (Monte Carlo)       : 304.9232
+10  -Pocket volume (convex hull)       : 15.4342
+11 - Charge Score                      :     2
+12 - Local hydrophobic density Score   : 1.0000
+13 - Number of apolar alpha sphere     :     2
+14 - Proportion of apolar alpha sphere : 0.1176
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    11981    N    N ?  ASN      D 108 ?   -6.169  -10.802   32.537  -1.09  0 108 D
+ATOM    13760    O  OE2 ?  GLU      D 330 ?   -0.555  -13.051   28.783  -4.29  0 330 D
+ATOM    11985    C   CB ?  ASN      D 108 ?   -3.803  -10.202   32.738   0.00  0 108 D
+ATOM    2946     N  NH2 ?  ARG      A 363 ?    0.688  -15.282   30.546  -0.84  0 363 A
+ATOM    11986    C   CG ?  ASN      D 108 ?   -3.815   -9.182   31.604   0.00  0 108 D
+ATOM    11987    O  OD1 ?  ASN      D 108 ?   -4.781   -8.990   30.895  -1.07  0 108 D
+ATOM    13755    O    O ?  GLU      D 330 ?   -2.769   -9.883   27.096  -3.21  0 330 D
+ATOM    13797    N  ND1 ?  HIS      D 334 ?   -6.974  -12.092   27.976  -4.37  0 334 D
+ATOM    13799    C  CE1 ?  HIS      D 334 ?   -7.882  -13.072   28.052   0.00  0 334 D
+ATOM    13824    N  NH1 ?  ARG      D 337 ?   -5.104  -16.241   25.231   0.00  0 337 D
+ATOM    11968    O    O ?  GLN      D 106 ?   -8.668  -14.014   30.452   0.00  0 106 D
+ATOM    11969    C   CB ?  GLN      D 106 ?   -9.485  -16.254   32.142   0.00  0 106 D
+ATOM    11976    C    C ?  VAL      D 107 ?   -7.344  -11.234   32.920   0.00  0 107 D
+ATOM    13825    N  NH2 ?  ARG      D 337 ?   -3.191  -15.263   24.647  -6.56  0 337 D
+ATOM    11967    C    C ?  GLN      D 106 ?   -9.258  -13.823   31.517   0.00  0 106 D
+ATOM    11977    O    O ?  VAL      D 107 ?   -7.633  -11.383   34.108  -1.21  0 107 D
+ATOM    11974    N    N ?  VAL      D 107 ?   -9.152  -12.705   32.228  -0.84  0 107 D
+# 

@@ -1,0 +1,76 @@
+data_pocket153_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket   153:
+0  - Pocket Score                      : -0.1122
+1  - Drug Score                        : 0.0328
+2  - Number of alpha spheres           :    48
+3  - Mean alpha-sphere radius          : 4.0661
+4  - Mean alpha-sphere Solvent Acc.    : 0.5925
+5  - Mean B-factor of pocket residues  : 0.9388
+6  - Hydrophobicity Score              : 51.4615
+7  - Polarity Score                    :     6
+8  - Amino Acid based volume Score     : 4.3846
+9  - Pocket volume (Monte Carlo)       : 423.4193
+10  -Pocket volume (convex hull)       : 41.2882
+11 - Charge Score                      :     1
+12 - Local hydrophobic density Score   : 24.4615
+13 - Number of apolar alpha sphere     :    26
+14 - Proportion of apolar alpha sphere : 0.5417
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    10464    O    O ?  ALA      C 390 ?   -7.330   24.145   -6.786  -1.48  0 390 C
+ATOM    10494    C   CA ?  HIS      C 394 ?   -5.057   23.585   -3.973   0.00  0 394 C
+ATOM    10488    C  CD1 ?  PHE      C 393 ?   -3.003   22.319   -8.144   0.00  0 393 C
+ATOM    10497    C   CB ?  HIS      C 394 ?   -6.009   24.780   -3.814   0.00  0 394 C
+ATOM    8421     C  CD1 ?  LEU      C 131 ?   -1.052   28.896   -1.704   0.00  0 131 C
+ATOM    8448     C  CD2 ?  LEU      C 134 ?   -0.108   31.110   -6.370   0.00  0 134 C
+ATOM    10538    C   CZ ?  PHE      C 398 ?    0.424   25.604   -1.157   0.00  0 398 C
+ATOM    10537    C  CE2 ?  PHE      C 398 ?   -0.926   25.224   -1.188   0.00  0 398 C
+ATOM    10500    C  CD2 ?  HIS      C 394 ?   -4.375   26.141   -2.346   0.00  0 394 C
+ATOM    8455     C  CG2 ?  VAL      C 135 ?   -4.254   30.578   -3.000   0.00  0 135 C
+ATOM    10498    C   CG ?  HIS      C 394 ?   -5.632   25.773   -2.746   0.00  0 394 C
+ATOM    10526    C  CG2 ?  ILE      C 397 ?   -0.887   22.235   -3.660   0.00  0 397 C
+ATOM    10490    C  CE1 ?  PHE      C 393 ?   -1.626   22.211   -8.396   0.00  0 393 C
+ATOM    10499    N  ND1 ?  HIS      C 394 ?   -6.529   26.504   -1.987  -3.28  0 394 C
+ATOM    10467    C   CA ?  GLN      C 391 ?   -9.901   24.183   -5.731   0.00  0 391 C
+ATOM    10471    C   CG ?  GLN      C 391 ?  -11.830   25.868   -5.643   0.00  0 391 C
+ATOM    9066     O  OD1 ?  ASN      C 210 ?  -11.287   29.348   -3.244  -3.21  0 210 C
+ATOM    8478     C  CG2 ?  THR      C 138 ?   -6.462   32.191   -9.385   0.00  0 138 C
+ATOM    8476     C   CB ?  THR      C 138 ?   -5.960   33.141   -8.298   0.00  0 138 C
+ATOM    8477     O  OG1 ?  THR      C 138 ?   -4.553   33.146   -8.393  -1.48  0 138 C
+ATOM    10466    N    N ?  GLN      C 391 ?   -9.535   24.275   -7.148   0.00  0 391 C
+ATOM    10439    O    O ?  TYR      C 387 ?  -11.441   25.364   -9.105   0.00  0 387 C
+ATOM    10465    C   CB ?  ALA      C 390 ?   -7.951   25.590   -9.682   0.00  0 390 C
+ATOM    10463    C    C ?  ALA      C 390 ?   -8.272   24.219   -7.570   0.00  0 390 C
+ATOM    9067     N  ND2 ?  ASN      C 210 ?  -10.916   31.213   -4.329  -2.19  0 210 C
+ATOM    10446    C   CZ ?  TYR      C 387 ?  -12.857   29.750   -7.314   0.00  0 387 C
+ATOM    10445    C  CE2 ?  TYR      C 387 ?  -12.025   30.191   -8.358   0.00  0 387 C
+ATOM    10443    C  CD2 ?  TYR      C 387 ?  -12.038   29.505   -9.584   0.00  0 387 C
+ATOM    8479     N    N ?  THR      C 139 ?   -8.477   34.674   -7.000   0.00  0 139 C
+ATOM    9065     C   CG ?  ASN      C 210 ?  -10.926   30.508   -3.219   0.00  0 210 C
+ATOM    8454     C  CG1 ?  VAL      C 135 ?   -6.582   31.396   -2.793   0.00  0 135 C
+ATOM    8452     O    O ?  VAL      C 135 ?   -6.839   33.917   -4.736  -1.07  0 135 C
+ATOM    8484     O  OG1 ?  THR      C 139 ?   -9.483   33.529   -4.607   0.00  0 139 C
+ATOM    8450     C   CA ?  VAL      C 135 ?   -4.858   32.822   -4.003   0.00  0 135 C
+# 

@@ -1,0 +1,55 @@
+data_pocket87_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket    87:
+0  - Pocket Score                      : -0.0271
+1  - Drug Score                        : 0.0012
+2  - Number of alpha spheres           :    15
+3  - Mean alpha-sphere radius          : 4.1155
+4  - Mean alpha-sphere Solvent Acc.    : 0.5402
+5  - Mean B-factor of pocket residues  : 0.8159
+6  - Hydrophobicity Score              : 70.5000
+7  - Polarity Score                    :     1
+8  - Amino Acid based volume Score     : 4.6667
+9  - Pocket volume (Monte Carlo)       : 261.3252
+10  -Pocket volume (convex hull)       : 5.2512
+11 - Charge Score                      :     0
+12 - Local hydrophobic density Score   : 14.0000
+13 - Number of apolar alpha sphere     :    15
+14 - Proportion of apolar alpha sphere : 1.0000
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    10384    C  CE2 ?  PHE      C 379 ?  -13.279   31.932  -25.644   0.00  0 379 C
+ATOM    10357    C  CG2 ?  VAL      C 376 ?  -19.483   34.268  -25.458   0.00  0 376 C
+ATOM    10344    C   CA ?  ASN      C 375 ?  -17.588   30.273  -27.967   0.00  0 375 C
+ATOM    10351    N    N ?  VAL      C 376 ?  -18.622   31.507  -26.135  -1.09  0 376 C
+ATOM    10345    C    C ?  ASN      C 375 ?  -17.702   30.617  -26.468   0.00  0 375 C
+ATOM    10339    O    O ?  VAL      C 374 ?  -15.739   30.272  -30.082   0.00  0 374 C
+ATOM    8579     C   CB ?  PHE      C 152 ?  -18.949   37.997  -24.205   0.00  0 152 C
+ATOM    8580     C   CG ?  PHE      C 152 ?  -17.810   38.996  -24.191   0.00  0 152 C
+ATOM    8581     C  CD1 ?  PHE      C 152 ?  -17.361   39.579  -25.389   0.00  0 152 C
+ATOM    10382    C  CD2 ?  PHE      C 379 ?  -14.292   31.710  -24.695   0.00  0 379 C
+ATOM    8582     C  CD2 ?  PHE      C 152 ?  -17.203   39.365  -22.977   0.00  0 152 C
+ATOM    8554     C  CG1 ?  ILE      C 149 ?  -17.421   34.842  -20.608   0.00  0 149 C
+ATOM    10352    C   CA ?  VAL      C 376 ?  -18.854   31.927  -24.735   0.00  0 376 C
+# 

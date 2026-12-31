@@ -1,0 +1,68 @@
+data_pocket24_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket    24:
+0  - Pocket Score                      : 0.0555
+1  - Drug Score                        : 0.0054
+2  - Number of alpha spheres           :    34
+3  - Mean alpha-sphere radius          : 3.7962
+4  - Mean alpha-sphere Solvent Acc.    : 0.5256
+5  - Mean B-factor of pocket residues  : 0.8811
+6  - Hydrophobicity Score              : 46.7500
+7  - Polarity Score                    :     4
+8  - Amino Acid based volume Score     : 3.7500
+9  - Pocket volume (Monte Carlo)       : 360.9449
+10  -Pocket volume (convex hull)       : 27.8155
+11 - Charge Score                      :     0
+12 - Local hydrophobic density Score   : 18.8000
+13 - Number of apolar alpha sphere     :    20
+14 - Proportion of apolar alpha sphere : 0.5882
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    14794    C   CG ?  TYR      D 465 ?  -24.345    0.102  -12.470   0.00  0 465 D
+ATOM    14002    O  OG1 ?  THR      D 362 ?  -24.635   -4.127   -8.877  -2.55  0 362 D
+ATOM    14003    C  CG2 ?  THR      D 362 ?  -25.731   -3.960  -10.946   0.00  0 362 D
+ATOM    14796    C  CD2 ?  TYR      D 465 ?  -23.783   -0.431  -13.650   0.00  0 465 D
+ATOM    14793    C   CB ?  TYR      D 465 ?  -23.581    1.138  -11.674   0.00  0 465 D
+ATOM    14767    C   CB ?  ALA      D 461 ?  -19.219    0.435   -7.329   0.00  0 461 D
+ATOM    14766    O    O ?  ALA      D 461 ?  -21.466    2.050   -9.259  -1.07  0 461 D
+ATOM    14765    C    C ?  ALA      D 461 ?  -21.085    1.991   -8.093   0.00  0 461 D
+ATOM    14750    C  CG2 ?  VAL      D 458 ?  -19.142   -1.651   -1.384   0.00  0 458 D
+ATOM    14743    O   OG ?  SER      D 457 ?  -15.164   -0.211   -2.238  -2.55  0 457 D
+ATOM    14741    O    O ?  SER      D 457 ?  -17.526    1.575   -4.664  -1.48  0 457 D
+ATOM    14769    C   CA ?  VAL      D 462 ?  -23.381    2.316   -7.237   0.00  0 462 D
+ATOM    13998    C   CA ?  THR      D 362 ?  -26.740   -2.938   -8.845   0.00  0 362 D
+ATOM    13971    O  OG1 ?  THR      D 358 ?  -21.158   -6.117   -3.649  -0.40  0 358 D
+ATOM    14749    C  CG1 ?  VAL      D 458 ?  -21.368   -0.685   -1.799   0.00  0 458 D
+ATOM    13972    C  CG2 ?  THR      D 358 ?  -21.450   -5.832   -5.966   0.00  0 358 D
+ATOM    14747    O    O ?  VAL      D 458 ?  -20.894    1.449   -4.298  -1.07  0 458 D
+ATOM    14768    N    N ?  VAL      D 462 ?  -21.933    2.115   -7.064   0.00  0 462 D
+ATOM    14745    C   CA ?  VAL      D 458 ?  -19.304    0.411   -2.845   0.00  0 458 D
+ATOM    14744    N    N ?  VAL      D 458 ?  -17.946    0.902   -2.565   0.00  0 458 D
+ATOM    14740    C    C ?  SER      D 457 ?  -17.159    1.444   -3.498   0.00  0 457 D
+ATOM    14774    C  CG2 ?  VAL      D 462 ?  -24.056    0.899   -5.255   0.00  0 462 D
+ATOM    13969    O    O ?  THR      D 358 ?  -24.712   -5.134   -6.295   0.00  0 358 D
+ATOM    13967    C   CA ?  THR      D 358 ?  -23.435   -5.777   -4.375   0.00  0 358 D
+ATOM    13993    C   CB ?  LEU      D 361 ?  -26.079   -1.959   -4.385   0.00  0 361 D
+ATOM    13995    C  CD1 ?  LEU      D 361 ?  -24.795   -1.635   -2.255   0.00  0 361 D
+# 

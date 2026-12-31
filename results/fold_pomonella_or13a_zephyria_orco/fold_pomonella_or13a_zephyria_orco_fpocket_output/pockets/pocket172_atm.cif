@@ -1,0 +1,76 @@
+data_pocket172_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket   172:
+0  - Pocket Score                      : -0.1681
+1  - Drug Score                        : 0.0294
+2  - Number of alpha spheres           :    47
+3  - Mean alpha-sphere radius          : 4.0548
+4  - Mean alpha-sphere Solvent Acc.    : 0.5862
+5  - Mean B-factor of pocket residues  : 0.9378
+6  - Hydrophobicity Score              : 51.4615
+7  - Polarity Score                    :     6
+8  - Amino Acid based volume Score     : 4.3846
+9  - Pocket volume (Monte Carlo)       : 422.8390
+10  -Pocket volume (convex hull)       : 49.6873
+11 - Charge Score                      :     1
+12 - Local hydrophobic density Score   : 24.4615
+13 - Number of apolar alpha sphere     :    26
+14 - Proportion of apolar alpha sphere : 0.5532
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    4704     C  CG1 ?  VAL      B 135 ?   14.989    1.904  -26.915   0.00  0 135 B
+ATOM    6748     C   CG ?  HIS      B 394 ?   11.760    1.330  -22.252   0.00  0 394 B
+ATOM    6749     N  ND1 ?  HIS      B 394 ?   12.281    2.483  -22.814   0.00  0 394 B
+ATOM    6747     C   CB ?  HIS      B 394 ?   10.294    0.979  -22.200   0.00  0 394 B
+ATOM    4705     C  CG2 ?  VAL      B 135 ?   15.389   -0.019  -25.415   0.00  0 135 B
+ATOM    6750     C  CD2 ?  HIS      B 394 ?   12.822    0.590  -21.798   0.00  0 394 B
+ATOM    6776     C  CG2 ?  ILE      B 397 ?   11.042   -2.848  -18.017   0.00  0 397 B
+ATOM    6744     C   CA ?  HIS      B 394 ?    9.851    0.174  -20.970   0.00  0 394 B
+ATOM    6738     C  CD1 ?  PHE      B 393 ?    7.461   -3.999  -21.210   0.00  0 393 B
+ATOM    6740     C  CE1 ?  PHE      B 393 ?    7.870   -5.226  -20.665   0.00  0 393 B
+ATOM    6714     O    O ?  ALA      B 390 ?    7.504    0.169  -23.757   0.00  0 390 B
+ATOM    5316     O  OD1 ?  ASN      B 210 ?   11.218    5.350  -27.596  -0.40  0 210 B
+ATOM    5317     N  ND2 ?  ASN      B 210 ?   11.960    4.326  -29.383  -0.42  0 210 B
+ATOM    5315     C   CG ?  ASN      B 210 ?   12.161    5.047  -28.304   0.00  0 210 B
+ATOM    6715     C   CB ?  ALA      B 390 ?    6.424   -1.202  -26.552   0.00  0 390 B
+ATOM    4700     C   CA ?  VAL      B 135 ?   15.995   -0.228  -27.864   0.00  0 135 B
+ATOM    4726     C   CB ?  THR      B 138 ?   13.139   -2.074  -30.714   0.00  0 138 B
+ATOM    4727     O  OG1 ?  THR      B 138 ?   13.732   -3.230  -30.167  -1.48  0 138 B
+ATOM    4698     C  CD2 ?  LEU      B 134 ?   15.572   -5.325  -25.770   0.00  0 134 B
+ATOM    4671     C  CD1 ?  LEU      B 131 ?   16.523   -1.653  -22.137   0.00  0 131 B
+ATOM    6788     C   CZ ?  PHE      B 398 ?   15.351   -2.405  -18.765   0.00  0 398 B
+ATOM    6787     C  CE2 ?  PHE      B 398 ?   14.467   -1.357  -19.066   0.00  0 398 B
+ATOM    6717     C   CA ?  GLN      B 391 ?    6.988    2.838  -24.361   0.00  0 391 B
+ATOM    4734     O  OG1 ?  THR      B 139 ?   13.987    2.973  -30.652  -1.07  0 139 B
+ATOM    4702     O    O ?  VAL      B 135 ?   15.372    0.832  -29.901  -1.07  0 135 B
+ATOM    4728     C  CG2 ?  THR      B 138 ?   11.636   -2.343  -30.753   0.00  0 138 B
+ATOM    4729     N    N ?  THR      B 139 ?   13.767    0.663  -32.286   0.00  0 139 B
+ATOM    6721     C   CG ?  GLN      B 391 ?    7.273    4.349  -26.410   0.00  0 391 B
+ATOM    6696     C   CZ ?  TYR      B 387 ?    8.366    3.981  -30.610   0.00  0 387 B
+ATOM    6716     N    N ?  GLN      B 391 ?    6.363    1.662  -24.981   0.00  0 391 B
+ATOM    6689     O    O ?  TYR      B 387 ?    5.042    1.899  -27.587   0.00  0 387 B
+ATOM    6695     C  CE2 ?  TYR      B 387 ?    8.402    2.668  -31.109   0.00  0 387 B
+ATOM    6693     C  CD2 ?  TYR      B 387 ?    7.207    1.938  -31.208   0.00  0 387 B
+ATOM    6713     C    C ?  ALA      B 390 ?    6.649    0.412  -24.605   0.00  0 390 B
+# 

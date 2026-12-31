@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pqr format file writen by the programm fpocket.                 
+HEADER It represent the voronoi vertices of a single pocket found by the         
+HEADER algorithm.                                                                
+HEADER                                                                           
+HEADER Information about the pocket   126:
+HEADER 0  - Pocket Score                      : -0.0677
+HEADER 1  - Drug Score                        : 0.0004
+HEADER 2  - Number of V. Vertices             :    19
+HEADER 3  - Mean alpha-sphere radius          : 3.8567
+HEADER 4  - Mean alpha-sphere SA              : 0.4624
+HEADER 5  - Mean B-factor                     : 0.6834
+HEADER 6  - Hydrophobicity Score              : 30.5714
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Volume Score                      : 5.1429
+HEADER 9  - Real volume (approximation)       : 241.2750
+HEADER 10 - Charge Score                      :     2
+HEADER 11 - Local hydrophobic density Score   : 8.0000
+HEADER 12 - Number of apolar alpha sphere     :     9
+HEADER 13 - Proportion of apolar alpha sphere : 0.4737
+ATOM      1    O STP   126     -25.314  12.094 -24.441    0.00     4.02
+ATOM      2    O STP   126     -25.312  11.990 -24.440    0.00     3.99
+ATOM      3    O STP   126     -25.214  12.538 -24.320    0.00     4.07
+ATOM      4    O STP   126     -25.166  12.663 -24.262    0.00     4.08
+ATOM      5    C STP   126     -25.561  12.270 -24.522    0.00     4.09
+ATOM      6    O STP   126     -26.025  12.268 -24.672    0.00     4.18
+ATOM      7    C STP   126     -25.668  14.979 -24.954    0.00     3.83
+ATOM      8    O STP   126     -24.986  11.122 -24.063    0.00     3.62
+ATOM      9    C STP   126     -23.598  13.151 -22.954    0.00     3.48
+ATOM     10    O STP   126     -24.199  12.720 -23.118    0.00     3.59
+ATOM     11    C STP   126     -23.865  13.009 -23.027    0.00     3.54
+ATOM     12    C STP   126     -26.284  14.799 -25.096    0.00     3.99
+ATOM     13    C STP   126     -27.987  15.013 -26.301    0.00     4.69
+ATOM     14    O STP   126     -23.774  13.220 -23.151    0.00     3.54
+ATOM     15    C STP   126     -25.435  15.069 -24.871    0.00     3.77
+ATOM     16    C STP   126     -25.411  14.972 -24.876    0.00     3.78
+ATOM     17    C STP   126     -25.278  14.965 -24.928    0.00     3.68
+ATOM     18    O STP   126     -24.526  13.344 -24.230    0.00     3.86
+ATOM     19    O STP   126     -23.557  13.212 -22.978    0.00     3.48
+TER
+END

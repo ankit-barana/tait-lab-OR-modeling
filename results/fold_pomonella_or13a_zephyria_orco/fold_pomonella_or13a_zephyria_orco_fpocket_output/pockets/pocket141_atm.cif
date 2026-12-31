@@ -1,0 +1,59 @@
+data_pocket141_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket   141:
+0  - Pocket Score                      : -0.0881
+1  - Drug Score                        : 0.0004
+2  - Number of alpha spheres           :    18
+3  - Mean alpha-sphere radius          : 3.9542
+4  - Mean alpha-sphere Solvent Acc.    : 0.5703
+5  - Mean B-factor of pocket residues  : 0.8904
+6  - Hydrophobicity Score              : -3.0000
+7  - Polarity Score                    :     7
+8  - Amino Acid based volume Score     : 4.0000
+9  - Pocket volume (Monte Carlo)       : 176.4389
+10  -Pocket volume (convex hull)       : 4.6814
+11 - Charge Score                      :     1
+12 - Local hydrophobic density Score   : 8.0000
+13 - Number of apolar alpha sphere     :     9
+14 - Proportion of apolar alpha sphere : 0.5000
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    6217     C   CE ?  LYS      B 326 ?   33.202    7.594    7.431   0.00  0 326 B
+ATOM    6215     C   CG ?  LYS      B 326 ?   31.962    5.418    7.238   0.00  0 326 B
+ATOM    4485     C   CB ?  ASN      B 108 ?   32.519    5.828   -0.152   0.00  0 108 B
+ATOM    4492     O    O ?  SER      B 109 ?   36.413    2.912    0.603   0.00  0 109 B
+ATOM    6216     C   CD ?  LYS      B 326 ?   33.105    6.154    7.943   0.00  0 326 B
+ATOM    6220     C   CA ?  TYR      B 327 ?   31.335    2.140    3.664   0.00  0 327 B
+ATOM    4488     N  ND2 ?  ASN      B 108 ?   30.878    4.305    0.760   0.00  0 108 B
+ATOM    6257     C   CG ?  GLU      B 330 ?   29.318    7.187    4.213   0.00  0 330 B
+ATOM    6219     N    N ?  TYR      B 327 ?   31.343    2.331    5.117  -1.09  0 327 B
+ATOM    6226     C  CD2 ?  TYR      B 327 ?   32.840    1.480    0.825   0.00  0 327 B
+ATOM    6213     O    O ?  LYS      B 326 ?   29.828    3.994    5.093   0.00  0 326 B
+ATOM    6256     C   CB ?  GLU      B 330 ?   29.078    6.373    2.926   0.00  0 330 B
+ATOM    6223     C   CB ?  TYR      B 327 ?   32.348    1.060    3.274   0.00  0 327 B
+ATOM    6195     C   CB ?  SER      B 323 ?   36.410    0.855    8.280   0.00  0 323 B
+ATOM    6194     O    O ?  SER      B 323 ?   33.645    1.081    6.511  -0.40  0 323 B
+ATOM    6192     C   CA ?  SER      B 323 ?   34.913    1.061    8.545   0.00  0 323 B
+ATOM    4502     C  CD2 ?  HIS      B 110 ?   36.255   -0.242    4.099   0.00  0 110 B
+# 

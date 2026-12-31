@@ -1,0 +1,59 @@
+data_pocket102_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket   102:
+0  - Pocket Score                      : -0.0409
+1  - Drug Score                        : 0.0017
+2  - Number of alpha spheres           :    23
+3  - Mean alpha-sphere radius          : 3.8063
+4  - Mean alpha-sphere Solvent Acc.    : 0.3993
+5  - Mean B-factor of pocket residues  : 0.5499
+6  - Hydrophobicity Score              : 23.6250
+7  - Polarity Score                    :     3
+8  - Amino Acid based volume Score     : 4.0000
+9  - Pocket volume (Monte Carlo)       : 247.2301
+10  -Pocket volume (convex hull)       : 12.9715
+11 - Charge Score                      :     0
+12 - Local hydrophobic density Score   : 19.0000
+13 - Number of apolar alpha sphere     :    20
+14 - Proportion of apolar alpha sphere : 0.8696
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    13190    O   OG ?  SER      D 257 ?   -4.349   13.781   36.519  -0.40  0 257 D
+ATOM    13196    C   CG ?  LEU      D 258 ?   -5.804   10.211   33.978   0.00  0 258 D
+ATOM    13197    C  CD1 ?  LEU      D 258 ?   -4.780    9.084   33.966   0.00  0 258 D
+ATOM    13158    O    O ?  LEU      D 254 ?   -3.430   11.236   37.353  -2.14  0 254 D
+ATOM    13026    C   CG ?  PRO      D 236 ?   -0.518    6.252   33.748   0.00  0 236 D
+ATOM    13159    C   CB ?  LEU      D 254 ?   -0.049   11.248   37.675   0.00  0 254 D
+ATOM    13157    C    C ?  LEU      D 254 ?   -2.536   10.908   38.134   0.00  0 254 D
+ATOM    13018    C   CD ?  LYS      D 235 ?    1.294   11.019   30.286   0.00  0 235 D
+ATOM    13198    C  CD2 ?  LEU      D 258 ?   -6.471   10.256   32.597   0.00  0 258 D
+ATOM    13020    N   NZ ?  LYS      D 235 ?    1.387   13.480   30.696   0.00  0 235 D
+ATOM    12995    O    O ?  GLY      D 232 ?   -2.643    6.021   30.443  -1.88  0 232 D
+ATOM    13162    C  CD2 ?  LEU      D 254 ?    0.454   12.453   35.523   0.00  0 254 D
+ATOM    13027    C   CD ?  PRO      D 236 ?    0.098    6.468   32.371   0.00  0 236 D
+ATOM    13016    C   CB ?  LYS      D 235 ?    1.315    8.510   30.014   0.00  0 235 D
+ATOM    13163    N    N ?  PHE      D 255 ?   -2.639    9.833   38.912   0.00  0 255 D
+ATOM    13017    C   CG ?  LYS      D 235 ?    2.083    9.732   30.533   0.00  0 235 D
+ATOM    13052    O  OE2 ?  GLU      D 239 ?    3.162    9.742   35.352  -2.14  0 239 D
+# 

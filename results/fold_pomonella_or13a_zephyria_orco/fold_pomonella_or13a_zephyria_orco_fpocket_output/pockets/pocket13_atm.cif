@@ -1,0 +1,58 @@
+data_pocket13_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket    13:
+0  - Pocket Score                      : 0.0728
+1  - Drug Score                        : 0.0009
+2  - Number of alpha spheres           :    15
+3  - Mean alpha-sphere radius          : 3.4719
+4  - Mean alpha-sphere Solvent Acc.    : 0.3820
+5  - Mean B-factor of pocket residues  : 0.8220
+6  - Hydrophobicity Score              : 30.2857
+7  - Polarity Score                    :     5
+8  - Amino Acid based volume Score     : 5.1429
+9  - Pocket volume (Monte Carlo)       : 74.1400
+10  -Pocket volume (convex hull)       : 0.4146
+11 - Charge Score                      :     2
+12 - Local hydrophobic density Score   : 10.0000
+13 - Number of apolar alpha sphere     :    11
+14 - Proportion of apolar alpha sphere : 0.7333
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    7005     C   CD ?  LYS      B 426 ?   23.064   -8.631   17.849   0.00  0 426 B
+ATOM    7004     C   CG ?  LYS      B 426 ?   23.252   -8.115   16.425   0.00  0 426 B
+ATOM    6944     C  CZ3 ?  TRP      B 418 ?   18.973  -11.303   15.209   0.00  0 418 B
+ATOM    7003     C   CB ?  LYS      B 426 ?   22.792   -6.650   16.367   0.00  0 426 B
+ATOM    6942     C  CE3 ?  TRP      B 418 ?   19.972  -10.887   14.308   0.00  0 418 B
+ATOM    7002     O    O ?  LYS      B 426 ?   21.292   -4.590   14.233  -3.21  0 426 B
+ATOM    3239     C   CG ?  PHE      A 401 ?   16.258   -7.783   12.997   0.00  0 401 A
+ATOM    7038     C   CG ?  GLN      B 430 ?   17.929   -4.282   14.744   0.00  0 430 B
+ATOM    3240     C  CD1 ?  PHE      A 401 ?   16.882   -8.979   12.604   0.00  0 401 A
+ATOM    7041     N  NE2 ?  GLN      B 430 ?   17.631   -5.219   16.968  -3.28  0 430 B
+ATOM    3238     C   CB ?  PHE      A 401 ?   15.674   -7.641   14.381   0.00  0 401 A
+ATOM    7031     C  CG1 ?  VAL      B 429 ?   20.182   -6.661   10.155   0.00  0 429 B
+ATOM    3213     C   CG ?  LYS      A 398 ?   18.939  -11.149   18.530   0.00  0 398 A
+ATOM    3207     O   OG ?  SER      A 397 ?   18.543   -5.656   19.392  -1.48  0 397 A
+ATOM    3209     C   CA ?  LYS      A 398 ?   16.715   -9.902   18.161   0.00  0 398 A
+ATOM    3208     N    N ?  LYS      A 398 ?   16.876   -8.889   19.219   0.00  0 398 A
+# 

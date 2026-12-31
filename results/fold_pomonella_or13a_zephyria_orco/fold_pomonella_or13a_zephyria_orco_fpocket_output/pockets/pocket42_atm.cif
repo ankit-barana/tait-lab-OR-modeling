@@ -1,0 +1,74 @@
+data_pocket42_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket    42:
+0  - Pocket Score                      : 0.0223
+1  - Drug Score                        : 0.0020
+2  - Number of alpha spheres           :    48
+3  - Mean alpha-sphere radius          : 3.7719
+4  - Mean alpha-sphere Solvent Acc.    : 0.4348
+5  - Mean B-factor of pocket residues  : 0.6887
+6  - Hydrophobicity Score              : -0.4286
+7  - Polarity Score                    :     6
+8  - Amino Acid based volume Score     : 4.1429
+9  - Pocket volume (Monte Carlo)       : 438.3279
+10  -Pocket volume (convex hull)       : 105.3793
+11 - Charge Score                      :     1
+12 - Local hydrophobic density Score   : 7.3333
+13 - Number of apolar alpha sphere     :     9
+14 - Proportion of apolar alpha sphere : 0.1875
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    3206     C   CB ?  SER      A 397 ?   17.994   -6.241   20.551   0.00  0 397 A
+ATOM    3169     C   CG ?  LYS      A 393 ?   19.136   -4.596   25.542   0.00  0 393 A
+ATOM    14514    C  CG2 ?  THR      D 427 ?   14.043   -4.271   24.330   0.00  0 427 D
+ATOM    3167     O    O ?  LYS      A 393 ?   17.930   -7.105   23.788   0.00  0 393 A
+ATOM    14513    O  OG1 ?  THR      D 427 ?   15.155   -2.705   25.657  -3.21  0 427 D
+ATOM    14540    O  OE1 ?  GLN      D 430 ?   14.758   -1.080   21.009  -6.43  0 430 D
+ATOM    6984     O  OE2 ?  GLU      B 423 ?   23.383   -5.720   21.005  -6.83  0 423 B
+ATOM    3170     C   CD ?  LYS      A 393 ?   20.049   -3.431   25.960   0.00  0 393 A
+ATOM    3179     C  CG2 ?  VAL      A 394 ?   22.375   -9.001   24.094   0.00  0 394 A
+ATOM    6981     C   CG ?  GLU      B 423 ?   25.688   -6.101   21.532   0.00  0 423 B
+ATOM    3172     N   NZ ?  LYS      A 393 ?   20.866   -1.158   25.230  -1.01  0 393 A
+ATOM    3171     C   CE ?  LYS      A 393 ?   20.064   -2.354   24.867   0.00  0 393 A
+ATOM    7013     O  OG1 ?  THR      B 427 ?   22.980   -1.881   17.805  -0.81  0 427 B
+ATOM    3207     O   OG ?  SER      A 397 ?   18.543   -5.656   19.392  -1.48  0 397 A
+ATOM    10790    O  OE1 ?  GLN      C 430 ?   17.384    0.560   18.335  -1.48  0 430 C
+ATOM    7040     O  OE1 ?  GLN      B 430 ?   18.291   -3.139   16.842  -1.07  0 430 B
+ATOM    6982     C   CD ?  GLU      B 423 ?   24.241   -6.573   21.301   0.00  0 423 B
+ATOM    14503    C   CB ?  LYS      D 426 ?   14.295    2.217   25.802   0.00  0 426 D
+ATOM    10764    C  CG2 ?  THR      C 427 ?   16.780    3.343   22.284   0.00  0 427 C
+ATOM    14508    N    N ?  THR      D 427 ?   13.201   -0.713   25.394  -1.09  0 427 D
+ATOM    10791    N  NE2 ?  GLN      C 430 ?   18.663   -0.146   16.716  -2.19  0 430 C
+ATOM    7014     C  CG2 ?  THR      B 427 ?   22.177    0.001   16.659   0.00  0 427 B
+ATOM    10763    O  OG1 ?  THR      C 427 ?   19.099    2.993   22.177  -6.43  0 427 C
+ATOM    10753    C   CB ?  LYS      C 426 ?   22.183    3.883   18.268   0.00  0 426 C
+ATOM    10758    N    N ?  THR      C 427 ?   19.467    4.475   19.796   0.00  0 427 C
+ATOM    14541    N  NE2 ?  GLN      D 430 ?   15.239    0.957   20.384  -1.09  0 430 D
+ATOM    10731    C   CG ?  GLU      C 423 ?   25.224    1.970   23.054   0.00  0 423 C
+ATOM    10734    O  OE2 ?  GLU      C 423 ?   23.541    0.737   21.881   0.00  0 423 C
+ATOM    10732    C   CD ?  GLU      C 423 ?   24.745    1.071   21.904   0.00  0 423 C
+ATOM    6980     C   CB ?  GLU      B 423 ?   26.125   -5.042   20.506   0.00  0 423 B
+ATOM    10733    O  OE1 ?  GLU      C 423 ?   25.579    0.760   21.025  -6.83  0 423 C
+ATOM    14484    O  OE2 ?  GLU      D 423 ?   18.976    0.341   26.635  -1.07  0 423 D
+# 

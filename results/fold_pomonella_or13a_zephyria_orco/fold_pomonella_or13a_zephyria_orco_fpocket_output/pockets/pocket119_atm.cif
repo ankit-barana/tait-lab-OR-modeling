@@ -1,0 +1,67 @@
+data_pocket119_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket   119:
+0  - Pocket Score                      : -0.0625
+1  - Drug Score                        : 0.0007
+2  - Number of alpha spheres           :    21
+3  - Mean alpha-sphere radius          : 4.0315
+4  - Mean alpha-sphere Solvent Acc.    : 0.6251
+5  - Mean B-factor of pocket residues  : 0.7350
+6  - Hydrophobicity Score              : 26.1667
+7  - Polarity Score                    :     7
+8  - Amino Acid based volume Score     : 4.4167
+9  - Pocket volume (Monte Carlo)       : 425.0591
+10  -Pocket volume (convex hull)       : 29.4881
+11 - Charge Score                      :     1
+12 - Local hydrophobic density Score   : 5.0000
+13 - Number of apolar alpha sphere     :     6
+14 - Proportion of apolar alpha sphere : 0.2857
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    4870     N   NZ ?  LYS      B 157 ?   -8.035   16.678  -47.361   0.00  0 157 B
+ATOM    5055     C  CE2 ?  PHE      B 180 ?   -2.053   23.087  -47.194   0.00  0 180 B
+ATOM    4104     C  CD1 ?  LEU      B 62 ?   -4.917   22.581  -44.379   0.00  0 62 B
+ATOM    5053     C  CD2 ?  PHE      B 180 ?   -1.904   21.989  -46.334   0.00  0 180 B
+ATOM    4083     O  OD1 ?  ASN      B 59 ?   -3.496   16.820  -43.854  -4.69  0 59 B
+ATOM    4113     N  ND2 ?  ASN      B 63 ?   -6.599   17.338  -43.548  -2.19  0 63 B
+ATOM    4102     C   CB ?  LEU      B 62 ?   -6.814   21.393  -43.265   0.00  0 62 B
+ATOM    5047     C   CA ?  PHE      B 180 ?    0.055   19.644  -45.093   0.00  0 180 B
+ATOM    5043     O    O ?  SER      B 179 ?    0.386   16.935  -45.643  -4.02  0 179 B
+ATOM    5079     O    O ?  TRP      B 183 ?    2.570   20.522  -51.839  -3.62  0 183 B
+ATOM    5057     N    N ?  TYR      B 181 ?    1.515   20.284  -46.937   0.00  0 181 B
+ATOM    5060     O    O ?  TYR      B 181 ?    1.216   22.021  -49.111  -2.55  0 181 B
+ATOM    4995     C   CG ?  PRO      B 173 ?    0.447   14.271  -51.191   0.00  0 173 B
+ATOM    4996     C   CD ?  PRO      B 173 ?   -0.939   13.758  -50.826   0.00  0 173 B
+ATOM    5102     C   CB ?  ALA      B 185 ?    3.759   16.486  -51.299   0.00  0 185 B
+ATOM    5061     C   CB ?  TYR      B 181 ?    3.487   19.914  -48.364   0.00  0 181 B
+ATOM    5108     C   CG ?  MET      B 186 ?   -0.803   14.259  -54.939   0.00  0 186 B
+ATOM    5096     O  OD1 ?  ASN      B 184 ?    0.676   17.566  -55.459  -3.21  0 184 B
+ATOM    5110     C   CE ?  MET      B 186 ?   -3.499   13.609  -54.790   0.00  0 186 B
+ATOM    5109     S   SD ?  MET      B 186 ?   -2.286   14.246  -55.971   0.00  0 186 B
+ATOM    5064     C  CD2 ?  TYR      B 181 ?    3.710   17.605  -47.349   0.00  0 181 B
+ATOM    4112     O  OD1 ?  ASN      B 63 ?   -8.377   16.848  -44.722  -4.29  0 63 B
+ATOM    4101     O    O ?  LEU      B 62 ?   -9.706   20.272  -43.234  -2.69  0 62 B
+ATOM    5098     N    N ?  ALA      B 185 ?    2.882   17.705  -53.197   0.00  0 185 B
+ATOM    5091     C   CA ?  ASN      B 184 ?    2.160   19.668  -54.399   0.00  0 184 B
+# 

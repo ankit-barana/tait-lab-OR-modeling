@@ -1,0 +1,58 @@
+data_pocket116_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket   116:
+0  - Pocket Score                      : -0.0557
+1  - Drug Score                        : 0.0001
+2  - Number of alpha spheres           :    19
+3  - Mean alpha-sphere radius          : 3.7791
+4  - Mean alpha-sphere Solvent Acc.    : 0.4795
+5  - Mean B-factor of pocket residues  : 0.7117
+6  - Hydrophobicity Score              : 25.1250
+7  - Polarity Score                    :     4
+8  - Amino Acid based volume Score     : 4.3750
+9  - Pocket volume (Monte Carlo)       : 158.4983
+10  -Pocket volume (convex hull)       : 1.8940
+11 - Charge Score                      :    -1
+12 - Local hydrophobic density Score   : 1.0000
+13 - Number of apolar alpha sphere     :     2
+14 - Proportion of apolar alpha sphere : 0.1053
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    7857     C   CA ?  ASN      C 63 ?  -36.605   26.097  -14.998   0.00  0 63 C
+ATOM    7879     N    N ?  GLU      C 66 ?  -36.407   22.112  -19.131  -1.09  0 66 C
+ATOM    8633     C   CA ?  ALA      C 159 ?  -37.129   27.036  -22.051   0.00  0 159 C
+ATOM    8624     O    O ?  PHE      C 158 ?  -34.674   27.392  -20.677   0.00  0 158 C
+ATOM    7883     C   CB ?  GLU      C 66 ?  -35.168   23.297  -20.885   0.00  0 66 C
+ATOM    7878     O  OD2 ?  ASP      C 65 ?  -41.542   23.556  -17.715   0.00  0 65 C
+ATOM    8636     C   CB ?  ALA      C 159 ?  -38.042   28.261  -21.939   0.00  0 159 C
+ATOM    8637     N    N ?  PHE      C 160 ?  -38.515   25.049  -22.359  -2.19  0 160 C
+ATOM    8640     O    O ?  PHE      C 160 ?  -41.403   24.913  -22.741  -4.69  0 160 C
+ATOM    7862     O  OD1 ?  ASN      C 63 ?  -36.552   29.026  -16.406  -3.21  0 63 C
+ATOM    7860     C   CB ?  ASN      C 63 ?  -35.504   27.080  -15.427   0.00  0 63 C
+ATOM    7851     O    O ?  LEU      C 62 ?  -39.198   26.935  -14.327  -5.09  0 62 C
+ATOM    8620     N   NZ ?  LYS      C 157 ?  -37.378   31.216  -17.632  -2.77  0 157 C
+ATOM    7859     O    O ?  ASN      C 63 ?  -35.061   24.305  -15.498   0.00  0 63 C
+ATOM    7875     C   CB ?  ASP      C 65 ?  -39.574   22.408  -18.422   0.00  0 65 C
+ATOM    7871     N    N ?  ASP      C 65 ?  -37.835   22.193  -16.707   0.00  0 65 C
+# 

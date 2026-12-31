@@ -1,0 +1,59 @@
+data_pocket65_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket    65:
+0  - Pocket Score                      : -0.0077
+1  - Drug Score                        : 0.0008
+2  - Number of alpha spheres           :    17
+3  - Mean alpha-sphere radius          : 3.9891
+4  - Mean alpha-sphere Solvent Acc.    : 0.6532
+5  - Mean B-factor of pocket residues  : 0.3262
+6  - Hydrophobicity Score              : 12.6667
+7  - Polarity Score                    :     3
+8  - Amino Acid based volume Score     : 3.0000
+9  - Pocket volume (Monte Carlo)       : 283.3902
+10  -Pocket volume (convex hull)       : 6.9927
+11 - Charge Score                      :     1
+12 - Local hydrophobic density Score   : 4.0000
+13 - Number of apolar alpha sphere     :     5
+14 - Proportion of apolar alpha sphere : 0.2941
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    9400     N    N ?  ALA      C 253 ?   31.913   25.935   14.139  -2.19  0 253 C
+ATOM    9388     N  ND2 ?  ASN      C 250 ?   37.289   25.193   17.237   0.00  0 250 C
+ATOM    9404     C   CB ?  ALA      C 253 ?   33.373   25.654   12.211   0.00  0 253 C
+ATOM    9433     N  NH1 ?  ARG      C 256 ?   33.428   32.497   14.270  -0.59  0 256 C
+ATOM    9399     C   CB ?  ALA      C 252 ?   31.909   27.098   17.242   0.00  0 252 C
+ATOM    9385     C   CB ?  ASN      C 250 ?   35.858   23.853   15.807   0.00  0 250 C
+ATOM    9401     C   CA ?  ALA      C 253 ?   32.044   26.230   12.714   0.00  0 253 C
+ATOM    9397     C    C ?  ALA      C 252 ?   31.041   26.566   14.925   0.00  0 252 C
+ATOM    9436     C   CA ?  SER      C 257 ?   28.240   27.766    7.924   0.00  0 257 C
+ATOM    9427     O    O ?  ARG      C 256 ?   27.533   30.056    9.290  -2.14  0 256 C
+ATOM    9435     N    N ?  SER      C 257 ?   28.375   27.989    9.371   0.00  0 257 C
+ATOM    9459     C   CB ?  ALA      C 260 ?   27.964   31.901    6.220   0.00  0 260 C
+ATOM    9428     C   CB ?  ARG      C 256 ?   29.617   29.814   11.738   0.00  0 256 C
+ATOM    9426     C    C ?  ARG      C 256 ?   28.013   29.130    9.937   0.00  0 256 C
+ATOM    9430     C   CD ?  ARG      C 256 ?   31.103   31.131   13.253   0.00  0 256 C
+ATOM    9403     O    O ?  ALA      C 253 ?   30.398   26.365   10.967  -2.14  0 253 C
+ATOM    9439     C   CB ?  SER      C 257 ?   28.917   26.448    7.525   0.00  0 257 C
+# 
