@@ -63,13 +63,3 @@ else
 	echo 
 	echo "fpocket installation complete! Please close and reopen the terminal."
 fi
-
-
-
-# GNINA INSTALLATION
-
-
-# install softwares needed to find the binding site centroid coordinates - pymol?
-# ? can you just pass the results of centroidofmass ligand from pymol into GNINA
-# install software needed to find te binding site closest to the centroid, unless there is it must be done mannually 
-# install Gnina
