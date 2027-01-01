@@ -1,0 +1,63 @@
+data_pocket168_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket   168:
+0  - Pocket Score                      : -0.1618
+1  - Drug Score                        : 0.0095
+2  - Number of alpha spheres           :    22
+3  - Mean alpha-sphere radius          : 4.0373
+4  - Mean alpha-sphere Solvent Acc.    : 0.5347
+5  - Mean B-factor of pocket residues  : 0.6006
+6  - Hydrophobicity Score              : 56.2000
+7  - Polarity Score                    :     3
+8  - Amino Acid based volume Score     : 4.3000
+9  - Pocket volume (Monte Carlo)       : 449.9753
+10  -Pocket volume (convex hull)       : 40.3743
+11 - Charge Score                      :    -1
+12 - Local hydrophobic density Score   : 19.0000
+13 - Number of apolar alpha sphere     :    20
+14 - Proportion of apolar alpha sphere : 0.9091
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    3561     C  CE2 ?  PHE      A 442 ?  -17.487   -7.888  -29.882   0.00  0 442 A
+ATOM    3528     C  CD2 ?  LEU      A 438 ?  -15.920   -8.242  -26.319   0.00  0 438 A
+ATOM    3559     C  CD2 ?  PHE      A 442 ?  -18.489   -8.782  -29.480   0.00  0 442 A
+ATOM    3536     C  CD2 ?  LEU      A 439 ?  -17.428  -14.081  -27.342   0.00  0 439 A
+ATOM    626      C  CD1 ?  ILE      A 76 ?  -19.377  -12.897  -31.675   0.00  0 76 A
+ATOM    604      C  CE1 ?  PHE      A 73 ?  -11.729  -12.930  -35.133   0.00  0 73 A
+ATOM    599      O    O ?  PHE      A 73 ?  -14.884  -15.151  -36.309  -2.14  0 73 A
+ATOM    3560     C  CE1 ?  PHE      A 442 ?  -18.480   -7.759  -32.105   0.00  0 442 A
+ATOM    3562     C   CZ ?  PHE      A 442 ?  -17.475   -7.386  -31.198   0.00  0 442 A
+ATOM    3557     C   CG ?  PHE      A 442 ?  -19.477   -9.183  -30.391   0.00  0 442 A
+ATOM    606      C   CZ ?  PHE      A 73 ?  -11.024  -13.429  -34.025   0.00  0 73 A
+ATOM    2471     C   CE ?  MET      A 305 ?  -12.210  -17.309  -26.830   0.00  0 305 A
+ATOM    646      C  CG2 ?  THR      A 79 ?  -13.601  -17.671  -32.461   0.00  0 79 A
+ATOM    653      C  CG2 ?  THR      A 80 ?  -16.936  -17.649  -28.091   0.00  0 80 A
+ATOM    3558     C  CD1 ?  PHE      A 442 ?  -19.478   -8.658  -31.702   0.00  0 442 A
+ATOM    3599     O  OE1 ?  GLU      A 446 ?  -20.977  -13.175  -35.514  -4.29  0 446 A
+ATOM    624      C  CG1 ?  ILE      A 76 ?  -18.731  -14.264  -31.798   0.00  0 76 A
+ATOM    644      C   CB ?  THR      A 79 ?  -14.916  -18.313  -32.895   0.00  0 79 A
+ATOM    610      O    O ?  GLY      A 74 ?  -18.692  -15.025  -37.441  -0.40  0 74 A
+ATOM    622      O    O ?  ILE      A 76 ?  -18.312  -18.148  -31.024   0.00  0 76 A
+ATOM    605      C  CE2 ?  PHE      A 73 ?  -10.656  -14.782  -33.978   0.00  0 73 A
+# 

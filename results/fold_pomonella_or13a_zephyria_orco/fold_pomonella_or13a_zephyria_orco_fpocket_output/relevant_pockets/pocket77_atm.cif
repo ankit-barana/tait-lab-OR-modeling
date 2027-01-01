@@ -1,0 +1,64 @@
+data_pocket77_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket    77:
+0  - Pocket Score                      : -0.0185
+1  - Drug Score                        : 0.0027
+2  - Number of alpha spheres           :    30
+3  - Mean alpha-sphere radius          : 3.8675
+4  - Mean alpha-sphere Solvent Acc.    : 0.4855
+5  - Mean B-factor of pocket residues  : 0.5706
+6  - Hydrophobicity Score              : 38.0000
+7  - Polarity Score                    :     3
+8  - Amino Acid based volume Score     : 4.0000
+9  - Pocket volume (Monte Carlo)       : 269.9134
+10  -Pocket volume (convex hull)       : 10.0824
+11 - Charge Score                      :     0
+12 - Local hydrophobic density Score   : 20.0000
+13 - Number of apolar alpha sphere     :    21
+14 - Proportion of apolar alpha sphere : 0.7000
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    1340     C  CG2 ?  THR      A 164 ?  -20.067  -45.933  -38.535   0.00  0 164 A
+ATOM    1364     O  OD2 ?  ASP      A 167 ?  -23.097  -42.856  -44.247  -0.81  0 167 A
+ATOM    1381     O    O ?  GLY      A 170 ?  -20.570  -45.636  -47.412   0.00  0 170 A
+ATOM    1379     C   CA ?  GLY      A 170 ?  -22.474  -46.504  -46.234   0.00  0 170 A
+ATOM    1408     C   CB ?  ILE      A 174 ?  -20.198  -38.992  -42.555   0.00  0 174 A
+ATOM    1427     C   CE ?  LYS      A 176 ?  -14.824  -42.395  -41.007   0.00  0 176 A
+ATOM    1304     C  CD1 ?  LEU      A 160 ?  -17.107  -42.142  -36.888   0.00  0 160 A
+ATOM    1411     C  CD1 ?  ILE      A 174 ?  -22.337  -40.425  -42.429   0.00  0 174 A
+ATOM    1393     O    O ?  VAL      A 172 ?  -20.297  -40.988  -46.114  -1.21  0 172 A
+ATOM    1330     C   CB ?  LEU      A 163 ?  -22.274  -41.065  -37.601   0.00  0 163 A
+ATOM    1410     C  CG2 ?  ILE      A 174 ?  -20.535  -38.181  -41.288   0.00  0 174 A
+ATOM    1332     C  CD1 ?  LEU      A 163 ?  -21.211  -38.833  -37.153   0.00  0 163 A
+ATOM    1360     O    O ?  ASP      A 167 ?  -24.869  -46.376  -43.035  -1.48  0 167 A
+ATOM    1361     C   CB ?  ASP      A 167 ?  -24.578  -43.547  -42.515   0.00  0 167 A
+ATOM    1425     C   CG ?  LYS      A 176 ?  -15.395  -40.280  -39.841   0.00  0 176 A
+ATOM    1407     O    O ?  ILE      A 174 ?  -17.098  -38.427  -42.672  -4.29  0 174 A
+ATOM    1335     C   CA ?  THR      A 164 ?  -22.560  -45.507  -38.427   0.00  0 164 A
+ATOM    1329     O    O ?  LEU      A 163 ?  -24.178  -43.371  -39.137  -1.07  0 163 A
+ATOM    1337     O    O ?  THR      A 164 ?  -24.121  -47.112  -39.248  -0.95  0 164 A
+ATOM    1404     N    N ?  ILE      A 174 ?  -19.024  -38.873  -44.734  -2.19  0 174 A
+ATOM    1334     N    N ?  THR      A 164 ?  -22.641  -44.209  -37.738   0.00  0 164 A
+ATOM    1328     C    C ?  LEU      A 163 ?  -23.446  -43.234  -38.161   0.00  0 163 A
+# 

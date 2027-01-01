@@ -72,12 +72,36 @@ for f in results/*/*fpocket_output/pockets/pocket*_atm.cif; do
     ' "$f")
     
     # extract chain ids
-    chains=$(awk -v c="$column" '/^(ATOM)/ {print $c}' "$f" | sort -u | tr -d '\n')
+    chains=$(awk -v c="$column" '
+        /^(ATOM)/ {
+            print $c
+        }
+    ' "$f" | sort -u | tr -d '\n')
+
+    # extract number of alpha spheres
+    alpha_spheres=$(awk -F':' '
+        /Number of alpha spheres/ {
+            gsub(/ /, "", $2)
+            print $2
+            exit
+        }
+    ' "$f")
+
+    # extract volume #volume
+    volume=$(awk -F':' '
+        /Pocket volume \(Monte Carlo\)/ {
+            gsub(/ /, "", $2)
+            print $2
+            exit
+        }
+    ' "$f")
     
-    if [ "$chains" = "$chain_label" ]; then
+    if [ "$chains" = "$chain_label" ] && awk -v alpha_spheres="$alpha_spheres" -v volume="$volume" 'BEGIN {exit !(alpha_spheres < 140 && volume < 800)}'; then
         output_directory="$(dirname "$(dirname "$f")")/or_only_pockets"
         mkdir -p "$output_directory"
         cp "$f" "${f%_atm.cif}_vert.pqr" "$output_directory/"
         echo "Saved $f into $output_directory"
     fi
 done
+
+

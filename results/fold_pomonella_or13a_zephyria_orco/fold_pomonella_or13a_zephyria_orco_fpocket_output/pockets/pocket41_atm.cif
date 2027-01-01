@@ -15,7 +15,7 @@ Information about the pocket    41:
 6  - Hydrophobicity Score              : -1.3750
 7  - Polarity Score                    :     4
 8  - Amino Acid based volume Score     : 3.0000
-9  - Pocket volume (Monte Carlo)       : 287.4032
+9  - Pocket volume (Monte Carlo)       : 278.7440
 10  -Pocket volume (convex hull)       : 12.6195
 11 - Charge Score                      :    -1
 12 - Local hydrophobic density Score   : 11.0000

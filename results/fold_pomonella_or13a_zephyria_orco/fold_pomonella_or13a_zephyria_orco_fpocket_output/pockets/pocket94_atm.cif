@@ -15,7 +15,7 @@ Information about the pocket    94:
 6  - Hydrophobicity Score              : 25.1250
 7  - Polarity Score                    :     4
 8  - Amino Acid based volume Score     : 4.3750
-9  - Pocket volume (Monte Carlo)       : 156.1924
+9  - Pocket volume (Monte Carlo)       : 152.7430
 10  -Pocket volume (convex hull)       : 1.9222
 11 - Charge Score                      :    -1
 12 - Local hydrophobic density Score   : 1.0000

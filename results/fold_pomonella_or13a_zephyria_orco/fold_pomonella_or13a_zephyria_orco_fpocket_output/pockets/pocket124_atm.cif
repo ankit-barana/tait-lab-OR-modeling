@@ -15,7 +15,7 @@ Information about the pocket   124:
 6  - Hydrophobicity Score              : 24.0000
 7  - Polarity Score                    :     8
 8  - Amino Acid based volume Score     : 3.6923
-9  - Pocket volume (Monte Carlo)       : 441.9485
+9  - Pocket volume (Monte Carlo)       : 438.3548
 10  -Pocket volume (convex hull)       : 68.8623
 11 - Charge Score                      :     1
 12 - Local hydrophobic density Score   : 6.0000

@@ -1,0 +1,61 @@
+data_pocket155_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket   155:
+0  - Pocket Score                      : -0.1147
+1  - Drug Score                        : 0.0022
+2  - Number of alpha spheres           :    19
+3  - Mean alpha-sphere radius          : 3.8686
+4  - Mean alpha-sphere Solvent Acc.    : 0.6081
+5  - Mean B-factor of pocket residues  : 0.8355
+6  - Hydrophobicity Score              : 56.6667
+7  - Polarity Score                    :     4
+8  - Amino Acid based volume Score     : 4.3333
+9  - Pocket volume (Monte Carlo)       : 281.7579
+10  -Pocket volume (convex hull)       : 10.2471
+11 - Charge Score                      :     0
+12 - Local hydrophobic density Score   : 8.4000
+13 - Number of apolar alpha sphere     :    10
+14 - Proportion of apolar alpha sphere : 0.5263
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    2434     O   OG ?  SER      A 300 ?   -8.390  -13.992  -16.377  -1.07  0 300 A
+ATOM    2399     O    O ?  PHE      A 296 ?   -6.049  -15.377  -16.370   0.00  0 296 A
+ATOM    2408     C   CA ?  MET      A 297 ?   -4.475  -14.653  -18.528   0.00  0 297 A
+ATOM    3451     C  CD2 ?  LEU      A 428 ?   -7.053  -13.195  -13.575   0.00  0 428 A
+ATOM    3378     C   CB ?  SER      A 418 ?   -1.517  -10.570  -10.331   0.00  0 418 A
+ATOM    2400     C   CB ?  PHE      A 296 ?   -3.590  -15.149  -14.118   0.00  0 296 A
+ATOM    2403     C  CD2 ?  PHE      A 296 ?   -2.846  -14.576  -11.786   0.00  0 296 A
+ATOM    2379     C  CD1 ?  LEU      A 293 ?    0.885  -12.228  -15.877   0.00  0 293 A
+ATOM    2411     C   CB ?  MET      A 297 ?   -3.285  -14.266  -19.413   0.00  0 297 A
+ATOM    2412     C   CG ?  MET      A 297 ?   -2.494  -13.079  -18.853   0.00  0 297 A
+ATOM    2414     C   CE ?  MET      A 297 ?   -2.097  -11.615  -21.184   0.00  0 297 A
+ATOM    3504     O   OH ?  TYR      A 435 ?   -9.111   -9.346  -20.500   0.00  0 435 A
+ATOM    3472     C  CG2 ?  THR      A 431 ?  -10.379   -9.527  -17.097   0.00  0 431 A
+ATOM    2407     N    N ?  MET      A 297 ?   -4.003  -15.233  -17.271   0.00  0 297 A
+ATOM    2398     C    C ?  PHE      A 296 ?   -4.829  -15.543  -16.280   0.00  0 296 A
+ATOM    2410     O    O ?  MET      A 297 ?   -6.507  -15.218  -19.677  -4.29  0 297 A
+ATOM    2441     C  CG2 ?  VAL      A 301 ?   -8.913  -14.631  -22.342   0.00  0 301 A
+ATOM    2433     C   CB ?  SER      A 300 ?   -9.278  -14.119  -17.459   0.00  0 300 A
+ATOM    3379     O   OG ?  SER      A 418 ?   -2.486  -11.061   -9.430  -2.55  0 418 A
+# 

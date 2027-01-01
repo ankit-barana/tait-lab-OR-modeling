@@ -15,7 +15,7 @@ Information about the pocket   110:
 6  - Hydrophobicity Score              : -9.2000
 7  - Polarity Score                    :     3
 8  - Amino Acid based volume Score     : 3.4000
-9  - Pocket volume (Monte Carlo)       : 272.8982
+9  - Pocket volume (Monte Carlo)       : 270.0336
 10  -Pocket volume (convex hull)       : 8.1439
 11 - Charge Score                      :    -2
 12 - Local hydrophobic density Score   : 3.0000

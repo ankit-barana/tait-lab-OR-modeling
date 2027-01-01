@@ -15,7 +15,7 @@ Information about the pocket   165:
 6  - Hydrophobicity Score              : 5.4615
 7  - Polarity Score                    :     7
 8  - Amino Acid based volume Score     : 3.0000
-9  - Pocket volume (Monte Carlo)       : 577.1319
+9  - Pocket volume (Monte Carlo)       : 547.4377
 10  -Pocket volume (convex hull)       : 44.2181
 11 - Charge Score                      :    -2
 12 - Local hydrophobic density Score   : 0.0000

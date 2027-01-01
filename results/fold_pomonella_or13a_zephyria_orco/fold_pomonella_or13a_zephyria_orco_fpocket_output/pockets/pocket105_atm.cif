@@ -15,7 +15,7 @@ Information about the pocket   105:
 6  - Hydrophobicity Score              : 47.5000
 7  - Polarity Score                    :     2
 8  - Amino Acid based volume Score     : 4.0000
-9  - Pocket volume (Monte Carlo)       : 227.7152
+9  - Pocket volume (Monte Carlo)       : 232.8167
 10  -Pocket volume (convex hull)       : 5.2889
 11 - Charge Score                      :     2
 12 - Local hydrophobic density Score   : 16.0000

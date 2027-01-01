@@ -15,7 +15,7 @@ Information about the pocket    34:
 6  - Hydrophobicity Score              : 15.4444
 7  - Polarity Score                    :     5
 8  - Amino Acid based volume Score     : 4.3333
-9  - Pocket volume (Monte Carlo)       : 138.7861
+9  - Pocket volume (Monte Carlo)       : 140.2531
 10  -Pocket volume (convex hull)       : 2.8561
 11 - Charge Score                      :     1
 12 - Local hydrophobic density Score   : 15.0000

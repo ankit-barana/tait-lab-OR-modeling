@@ -15,7 +15,7 @@ Information about the pocket   157:
 6  - Hydrophobicity Score              : 47.4167
 7  - Polarity Score                    :     6
 8  - Amino Acid based volume Score     : 4.2500
-9  - Pocket volume (Monte Carlo)       : 400.9410
+9  - Pocket volume (Monte Carlo)       : 410.7675
 10  -Pocket volume (convex hull)       : 39.5418
 11 - Charge Score                      :     1
 12 - Local hydrophobic density Score   : 24.6923

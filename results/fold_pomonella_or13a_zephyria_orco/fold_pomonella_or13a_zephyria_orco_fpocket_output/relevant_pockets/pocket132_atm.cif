@@ -1,0 +1,62 @@
+data_pocket132_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket   132:
+0  - Pocket Score                      : -0.0753
+1  - Drug Score                        : 0.0002
+2  - Number of alpha spheres           :    20
+3  - Mean alpha-sphere radius          : 4.0743
+4  - Mean alpha-sphere Solvent Acc.    : 0.6218
+5  - Mean B-factor of pocket residues  : 0.6071
+6  - Hydrophobicity Score              : 2.2000
+7  - Polarity Score                    :     8
+8  - Amino Acid based volume Score     : 3.9000
+9  - Pocket volume (Monte Carlo)       : 322.9468
+10  -Pocket volume (convex hull)       : 13.5944
+11 - Charge Score                      :    -1
+12 - Local hydrophobic density Score   : 2.0000
+13 - Number of apolar alpha sphere     :     3
+14 - Proportion of apolar alpha sphere : 0.1500
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    2545     N  ND2 ?  ASN      A 315 ?  -32.065  -25.125  -31.455   0.00  0 315 A
+ATOM    2538     N    N ?  ASN      A 315 ?  -29.840  -25.271  -27.979  -2.19  0 315 A
+ATOM    2542     C   CB ?  ASN      A 315 ?  -30.467  -26.342  -30.096   0.00  0 315 A
+ATOM    3574     O   OH ?  TYR      A 443 ?  -27.408  -18.326  -30.329  -0.81  0 443 A
+ATOM    2521     O    O ?  THR      A 312 ?  -27.284  -20.787  -27.243  -2.14  0 312 A
+ATOM    2533     C   CB ?  LYS      A 314 ?  -30.985  -22.468  -27.027   0.00  0 314 A
+ATOM    2535     C   CD ?  LYS      A 314 ?  -31.878  -20.114  -27.226   0.00  0 314 A
+ATOM    3608     O  OE1 ?  GLU      A 447 ?  -29.815  -17.119  -30.964   0.00  0 447 A
+ATOM    2529     N    N ?  LYS      A 314 ?  -28.634  -23.075  -26.565  -1.09  0 314 A
+ATOM    2526     C   CA ?  GLY      A 313 ?  -26.187  -23.213  -26.443   0.00  0 313 A
+ATOM    2540     C    C ?  ASN      A 315 ?  -28.951  -27.574  -28.438   0.00  0 315 A
+ATOM    2546     N    N ?  MET      A 316 ?  -28.096  -27.395  -27.453  -1.09  0 316 A
+ATOM    662      O  OE2 ?  GLU      A 81 ?  -18.940  -26.156  -31.069   0.00  0 81 A
+ATOM    630      O    O ?  SER      A 77 ?  -18.858  -21.541  -30.781  -1.07  0 77 A
+ATOM    632      O   OG ?  SER      A 77 ?  -21.862  -21.001  -33.163   0.00  0 77 A
+ATOM    631      C   CB ?  SER      A 77 ?  -21.839  -20.369  -31.905   0.00  0 77 A
+ATOM    2501     O  OE1 ?  GLN      A 309 ?  -20.748  -23.648  -27.211  -4.69  0 309 A
+ATOM    2551     C   CG ?  MET      A 316 ?  -24.823  -27.108  -26.889   0.00  0 316 A
+ATOM    2547     C   CA ?  MET      A 316 ?  -27.012  -28.341  -27.214   0.00  0 316 A
+ATOM    2541     O    O ?  ASN      A 315 ?  -28.828  -28.515  -29.224  -2.28  0 315 A
+# 

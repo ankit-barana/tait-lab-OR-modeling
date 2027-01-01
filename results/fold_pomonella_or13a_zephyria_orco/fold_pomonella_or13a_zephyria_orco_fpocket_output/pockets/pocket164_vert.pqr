@@ -13,7 +13,7 @@ HEADER 5  - Mean B-factor                     : 0.3004
 HEADER 6  - Hydrophobicity Score              : 26.5833
 HEADER 7  - Polarity Score                    :     5
 HEADER 8  - Volume Score                      : 3.0000
-HEADER 9  - Real volume (approximation)       : 601.0655
+HEADER 9  - Real volume (approximation)       : 590.9692
 HEADER 10 - Charge Score                      :     1
 HEADER 11 - Local hydrophobic density Score   : 19.8261
 HEADER 12 - Number of apolar alpha sphere     :    23

@@ -7,7 +7,7 @@ set -euo pipefail #exit on error
 shopt -s nullglob # expeands unmatched globs (*, ?, etc) to nothing intesad of a literal string if nothing is found. 
 
 cd "$(dirname "$0")"
-bash other_scripts/convert2pdbqt.sh
+# bash other_scripts/convert2pdbqt.sh
 
 # define path to the receptors and ligands
 receptors=(receptors/pdbs/*.pdb)

@@ -15,7 +15,7 @@ Information about the pocket   108:
 6  - Hydrophobicity Score              : 49.7059
 7  - Polarity Score                    :     6
 8  - Amino Acid based volume Score     : 3.8824
-9  - Pocket volume (Monte Carlo)       : 778.5555
+9  - Pocket volume (Monte Carlo)       : 807.8937
 10  -Pocket volume (convex hull)       : 191.2320
 11 - Charge Score                      :     0
 12 - Local hydrophobic density Score   : 26.1702

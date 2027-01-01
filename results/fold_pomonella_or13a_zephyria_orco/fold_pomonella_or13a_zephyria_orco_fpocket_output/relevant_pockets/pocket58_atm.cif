@@ -1,0 +1,65 @@
+data_pocket58_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket    58:
+0  - Pocket Score                      : 0.0030
+1  - Drug Score                        : 0.0061
+2  - Number of alpha spheres           :    27
+3  - Mean alpha-sphere radius          : 4.0277
+4  - Mean alpha-sphere Solvent Acc.    : 0.5672
+5  - Mean B-factor of pocket residues  : 0.6345
+6  - Hydrophobicity Score              : 31.4444
+7  - Polarity Score                    :     5
+8  - Amino Acid based volume Score     : 5.1111
+9  - Pocket volume (Monte Carlo)       : 450.4327
+10  -Pocket volume (convex hull)       : 44.8870
+11 - Charge Score                      :     3
+12 - Local hydrophobic density Score   : 14.2105
+13 - Number of apolar alpha sphere     :    19
+14 - Proportion of apolar alpha sphere : 0.7037
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    12       O    O ?  LEU      A 2 ?   15.702  -40.489  -10.837  -2.14  0 2 A
+ATOM    13       C   CB ?  LEU      A 2 ?   13.250  -40.265  -12.886   0.00  0 2 A
+ATOM    6        C   CG ?  MET      A 1 ?   16.758  -44.253  -12.852   0.00  0 1 A
+ATOM    8        C   CE ?  MET      A 1 ?   16.136  -46.545  -11.393   0.00  0 1 A
+ATOM    35       N  ND2 ?  ASN      A 4 ?   11.344  -41.790   -7.083   0.00  0 4 A
+ATOM    15       C  CD1 ?  LEU      A 2 ?   11.140  -40.967  -14.051   0.00  0 2 A
+ATOM    9        N    N ?  LEU      A 2 ?   15.409  -41.175  -13.586  -1.09  0 2 A
+ATOM    209      N   NZ ?  LYS      A 24 ?    8.758  -40.185   -9.240  -2.61  0 24 A
+ATOM    32       C   CB ?  ASN      A 4 ?   13.378  -40.523   -7.400   0.00  0 4 A
+ATOM    31       O    O ?  ASN      A 4 ?   14.993  -40.169   -5.077  -1.21  0 4 A
+ATOM    273      N   NZ ?  LYS      A 32 ?   19.777  -42.990   -9.307  -1.93  0 32 A
+ATOM    272      C   CE ?  LYS      A 32 ?   19.215  -41.617   -9.383   0.00  0 32 A
+ATOM    7        S   SD ?  MET      A 1 ?   17.500  -45.397  -11.657   0.00  0 1 A
+ATOM    50       C   CE ?  LYS      A 6 ?   13.138  -43.804   -1.911   0.00  0 6 A
+ATOM    14       C   CG ?  LEU      A 2 ?   12.542  -40.412  -14.245   0.00  0 2 A
+ATOM    393      C   CG ?  TYR      A 47 ?   12.984  -39.273  -19.699   0.00  0 47 A
+ATOM    395      C  CD2 ?  TYR      A 47 ?   11.812  -39.992  -19.380   0.00  0 47 A
+ATOM    264      C  CD2 ?  LEU      A 31 ?   16.320  -38.573  -16.913   0.00  0 31 A
+ATOM    2        C   CA ?  MET      A 1 ?   17.203  -42.454  -14.607   0.00  0 1 A
+ATOM    1        N    N ?  MET      A 1 ?   18.203  -42.064  -15.630  -1.09  0 1 A
+ATOM    362      O    O ?  CYS      A 43 ?   16.374  -42.237  -21.111  -1.88  0 43 A
+ATOM    363      C   CB ?  CYS      A 43 ?   17.621  -44.906  -19.721   0.00  0 43 A
+ATOM    392      C   CB ?  TYR      A 47 ?   14.023  -39.904  -20.590   0.00  0 47 A
+# 

@@ -1,0 +1,60 @@
+data_pocket35_atm
+# 
+loop_
+_struct.pdbx_descriptor
+This is a mmcif format file writen by the programm fpocket.                 
+It represents the atoms contacted by the voronoi vertices of the pocket.  
+                                                                           
+Information about the pocket    35:
+0  - Pocket Score                      : 0.0409
+1  - Drug Score                        : 0.0009
+2  - Number of alpha spheres           :    18
+3  - Mean alpha-sphere radius          : 3.8862
+4  - Mean alpha-sphere Solvent Acc.    : 0.6604
+5  - Mean B-factor of pocket residues  : 0.8383
+6  - Hydrophobicity Score              : -11.6667
+7  - Polarity Score                    :     5
+8  - Amino Acid based volume Score     : 4.8333
+9  - Pocket volume (Monte Carlo)       : 264.6622
+10  -Pocket volume (convex hull)       : 12.2383
+11 - Charge Score                      :    -1
+12 - Local hydrophobic density Score   : 7.3333
+13 - Number of apolar alpha sphere     :     9
+14 - Proportion of apolar alpha sphere : 0.5000
+# 
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+ATOM    2135     C  CG2 ?  ILE      A 264 ?   21.251  -15.525   21.653   0.00  0 264 A
+ATOM    2141     C   CB ?  ARG      A 265 ?   21.048  -21.094   21.946   0.00  0 265 A
+ATOM    2138     C   CA ?  ARG      A 265 ?   20.383  -20.023   21.072   0.00  0 265 A
+ATOM    2174     O  OD2 ?  ASP      A 268 ?   21.923  -16.650   18.348  -0.81  0 268 A
+ATOM    2108     C   CG ?  ARG      A 261 ?   24.359  -18.371   26.156   0.00  0 261 A
+ATOM    2106     O    O ?  ARG      A 261 ?   21.246  -18.986   24.626  -1.07  0 261 A
+ATOM    2143     C   CD ?  ARG      A 265 ?   22.185  -23.348   22.029   0.00  0 265 A
+ATOM    2137     N    N ?  ARG      A 265 ?   20.028  -18.882   21.932  -1.09  0 265 A
+ATOM    2077     O    O ?  ASP      A 258 ?   20.884  -20.263   29.421   0.00  0 258 A
+ATOM    2109     C   CD ?  ARG      A 261 ?   25.676  -18.877   26.754   0.00  0 261 A
+ATOM    2075     C   CA ?  ASP      A 258 ?   22.373  -19.847   31.263   0.00  0 258 A
+ATOM    2080     O  OD1 ?  ASP      A 258 ?   24.938  -20.950   32.035  -4.29  0 258 A
+ATOM    2107     C   CB ?  ARG      A 261 ?   23.246  -18.315   27.209   0.00  0 261 A
+ATOM    2142     C   CG ?  ARG      A 265 ?   21.667  -22.234   21.119   0.00  0 265 A
+ATOM    2122     O  OE2 ?  GLU      A 262 ?   20.247  -23.788   25.148   0.00  0 262 A
+ATOM    2114     N    N ?  GLU      A 262 ?   20.398  -19.769   26.544  -1.09  0 262 A
+ATOM    2105     C    C ?  ARG      A 261 ?   21.167  -18.936   25.848   0.00  0 261 A
+ATOM    2118     C   CB ?  GLU      A 262 ?   19.140  -21.824   26.976   0.00  0 262 A
+# 

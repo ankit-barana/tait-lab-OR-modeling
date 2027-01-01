@@ -15,7 +15,7 @@ Information about the pocket    81:
 6  - Hydrophobicity Score              : 34.3333
 7  - Polarity Score                    :     2
 8  - Amino Acid based volume Score     : 4.3333
-9  - Pocket volume (Monte Carlo)       : 150.8029
+9  - Pocket volume (Monte Carlo)       : 149.1059
 10  -Pocket volume (convex hull)       : 0.9724
 11 - Charge Score                      :     0
 12 - Local hydrophobic density Score   : 10.0000

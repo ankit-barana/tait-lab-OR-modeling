@@ -15,7 +15,7 @@ Information about the pocket    32:
 6  - Hydrophobicity Score              : 24.2500
 7  - Polarity Score                    :     6
 8  - Amino Acid based volume Score     : 3.5000
-9  - Pocket volume (Monte Carlo)       : 363.6566
+9  - Pocket volume (Monte Carlo)       : 355.8418
 10  -Pocket volume (convex hull)       : 45.0646
 11 - Charge Score                      :     1
 12 - Local hydrophobic density Score   : 13.0000
